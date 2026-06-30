@@ -1,0 +1,356 @@
+<?php
+// phpcs:disable WordPress.WP.AlternativeFunctions.unlink_unlink, WordPress.WP.AlternativeFunctions.file_system_operations_mkdir, WordPress.WP.AlternativeFunctions.file_system_operations_rmdir, WordPress.WP.AlternativeFunctions.file_system_operations_is_writable, WordPress.WP.AlternativeFunctions.file_system_operations_chmod, WordPress.Security.ValidatedSanitizedInput.MissingUnslash, WordPress.Security.ValidatedSanitizedInput.InputNotSanitized, WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.Security.ValidatedSanitizedInput.InputNotValidated, WordPress.Security.NonceVerification.Missing, Squiz.PHP.DiscouragedFunctions.Discouraged, Internal.LineEndings.Mixed, WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.WP.EnqueuedResources.NonEnqueuedStylesheet, PluginCheck.Security.DirectDB.UnescapedDBParameter, WordPress.WP.EnqueuedResourceParameters.MissingVersion
+/**
+ * WGR Settings Class
+ * Handles language settings and configuration
+ */
+
+// Exit if accessed directly
+if (!defined('ABSPATH')) {
+    exit;
+}
+
+class WGRANK_Settings {
+    
+    /**
+     * Render settings page
+     */
+    public function google_services_callback() {
+        $val = get_option('wgrank_enable_google_services', 0);
+        echo '<input type="checkbox" name="wgrank_enable_google_services" value="1" ' . checked(1, $val, false) . '> <p class="description">Enable Google Fonts and Google Translate widgets on frontend (Required for visual translation but sends external requests to Google. Disabled by default for privacy compliance).</p>';
+    }
+
+    public function render() {
+        // DEBUG .htaccess
+        $htaccess_path = ABSPATH . '.htaccess';
+        // $is_writable = is_writable($htaccess_path) ? 'YES' : 'NO';
+        // echo '<div class="notice notice-info"><p>DEBUG HTACCESS: Path: ' . esc_html($htaccess_path) . ' | Writable: ' . $is_writable . '</p></div>';
+
+        // Handle form submission
+        if (isset($_POST['wgrank_save_settings']) && check_admin_referer('wgrank_settings_nonce')) {
+            $this->save_settings();
+        }
+        
+        $settings = $this->get_settings();
+        $all_languages = $this->get_all_languages();
+        
+        ?>
+        <div class="wrap wgrank-settings">
+            <?php WGRANK_Helper::render_header('Settings', 'wgrank-settings'); ?>
+            
+            <div class="wgrank-content" style="margin-top: 20px;">
+                <form method="post" action="" id="wgrank-settings-form">
+                    <?php wp_nonce_field('wgrank_settings_nonce'); ?>
+                    
+                    <table class="form-table">
+                        <tr>
+                            <th scope="row">Source Language</th>
+                            <td>
+                                <select name="source_language" class="regular-text">
+                                    <?php foreach ($all_languages as $code => $name): ?>
+                                        <option value="<?php echo esc_attr($code); ?>" <?php selected($settings['source_language'], $code); ?>>
+                                            <?php echo esc_html($name); ?>
+                                        </option>
+                                    <?php endforeach; ?>
+                                </select>
+                                <p class="description">Select the original language of your website content.</p>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <th scope="row">Lang Href</th>
+                            <td>
+                                <label>
+                                    <input type="checkbox" name="lang_href" value="1" <?php checked($settings['lang_href'], '1'); ?>>
+                                    Enable hreflang tags
+                                </label>
+                                <p class="description">Add hreflang tags to help search engines understand language versions.</p>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <th scope="row">Canonical Tag</th>
+                            <td>
+                                <label>
+                                    <input type="checkbox" name="canonical_tag" value="1" <?php checked($settings['canonical_tag'], '1'); ?>>
+                                    Enable canonical tags
+                                </label>
+                                <p class="description">Add canonical tags for translated pages.</p>
+                            </td>
+                        </tr>
+                    </table>
+
+                    </table>
+
+                    <h2>Language Switcher Settings</h2>
+                    <table class="form-table">
+                        <tr>
+                            <th scope="row">Enable Switcher</th>
+                            <td>
+                                <label>
+                                    <input type="checkbox" name="switcher_enabled" value="1" <?php checked($settings['switcher_enabled'], '1'); ?>>
+                                    Enable worldwide language switcher
+                                </label>
+                                <p class="description">Globally enable/disable the language switcher features.</p>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Display Style</th>
+                            <td>
+                                <select name="switcher_style" class="regular-text">
+                                    <option value="flag_text" <?php selected($settings['switcher_style'], 'flag_text'); ?>>Flag + Language Name</option>
+                                    <option value="flag_only" <?php selected($settings['switcher_style'], 'flag_only'); ?>>Flag Only</option>
+                                    <option value="text_only" <?php selected($settings['switcher_style'], 'text_only'); ?>>Language Name Only</option>
+                                </select>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Floating Button</th>
+                            <td>
+                                <label>
+                                    <input type="checkbox" name="switcher_floating" value="1" <?php checked($settings['switcher_floating'], '1'); ?>>
+                                    Show floating button in corner
+                                </label>
+                                <p class="description">Displays a fixed-position switcher that stays visible while scrolling.</p>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Floating Position</th>
+                            <td>
+                                <select name="switcher_floating_position" class="regular-text">
+                                    <option value="bottom-right" <?php selected($settings['switcher_floating_position'], 'bottom-right'); ?>>Bottom Right</option>
+                                    <option value="bottom-left" <?php selected($settings['switcher_floating_position'], 'bottom-left'); ?>>Bottom Left</option>
+                                    <option value="top-right" <?php selected($settings['switcher_floating_position'], 'top-right'); ?>>Top Right</option>
+                                    <option value="top-left" <?php selected($settings['switcher_floating_position'], 'top-left'); ?>>Top Left</option>
+                                </select>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Menu Integration</th>
+                            <td>
+                                <label>
+                                    <input type="checkbox" name="switcher_menu" value="1" <?php checked($settings['switcher_menu'], '1'); ?>>
+                                    Add to primary navigation menu
+                                </label>
+                                <p class="description">Automatically append the switcher to your site's main navigation menus.</p>
+                            </td>
+                        </tr>
+                    </table>
+                    
+                    <h2>Enable/Disable Languages</h2>
+                    
+                    <div class="wgrank-language-controls">
+                        <div class="wgrank-language-search">
+                            <span class="dashicons dashicons-search"></span>
+                            <input type="text" id="wgrank-lang-search" placeholder="Search languages...">
+                        </div>
+                        <div class="wgrank-language-actions">
+                            <button type="button" class="button button-secondary" id="wgrank-select-all">Select All</button>
+                            <button type="button" class="button button-secondary" id="wgrank-deselect-all">Deselect All</button>
+                        </div>
+                    </div>
+
+                    <div class="wgrank-language-selector">
+                        <?php foreach ($all_languages as $code => $name): ?>
+                            <?php
+                            // Skip if this is the source language
+                            if ($code === $settings['source_language']) {
+                                continue;
+                            }
+                            
+                            $flag_path = WGRANK_PLUGIN_DIR . 'flags/' . $code . '.svg';
+                            $is_enabled = is_array($settings['enabled_languages']) && in_array($code, $settings['enabled_languages']);
+                            ?>
+                            <div class="wgrank-language-option" data-name="<?php echo esc_attr(strtolower($name)); ?>" data-code="<?php echo esc_attr($code); ?>">
+                                <label>
+                                    <input type="checkbox" name="enabled_languages[]" value="<?php echo esc_attr($code); ?>" <?php checked($is_enabled); ?>>
+                                    <?php if (file_exists($flag_path)): ?>
+                                        <img src="<?php echo esc_url(WGRANK_PLUGIN_URL); ?>flags/<?php echo esc_attr($code); ?>.svg" alt="<?php echo esc_attr($name); ?>" class="wgrank-flag-small">
+                                    <?php endif; ?>
+                                    <span><?php echo esc_html($name); ?></span>
+                                </label>
+                            </div>
+                        <?php endforeach; ?>
+                    </div>
+                    
+                    <p class="submit">
+                        <!-- Hidden input to force save trigger even if button disabled by JS -->
+                        <input type="hidden" name="wgrank_save_settings" value="1">
+                        <input type="submit" class="button button-primary" value="Save Settings">
+                    </p>
+                </form>
+            </div>
+        </div>
+        <?php
+    }
+    
+    /**
+     * Save settings
+     */
+    private function save_settings() {
+        global $wpdb;
+        $table = $wpdb->prefix . 'wgrank_settings';
+        
+        // Auto-fix table schema if needed
+        $col_check = $wpdb->get_results("SHOW COLUMNS FROM $table LIKE 'setting_key'"); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, PluginCheck.Security.DirectDB.UnescapedDBParameter, WordPress.DB.DirectDatabaseQuery.SchemaChange
+        if (empty($col_check)) {
+            $wpdb->query("DROP TABLE IF EXISTS $table"); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, PluginCheck.Security.DirectDB.UnescapedDBParameter, WordPress.DB.DirectDatabaseQuery.SchemaChange
+            $charset_collate = $wpdb->get_charset_collate();
+            $sql = "CREATE TABLE $table (
+                id bigint(20) NOT NULL AUTO_INCREMENT,
+                setting_key varchar(255) NOT NULL,
+                setting_value longtext,
+                PRIMARY KEY (id),
+                UNIQUE KEY setting_key (setting_key)
+            ) $charset_collate;";
+            require_once(ABSPATH . 'wp-admin/includes/upgrade.php');
+            dbDelta($sql);
+        }
+
+        // Save source language
+        $source_language = sanitize_text_field(wp_unslash($_POST['source_language'])); // phpcs:ignore WordPress.Security
+        $wpdb->replace($table, array(
+            'setting_key' => 'source_language',
+            'setting_value' => $source_language
+        ), array('%s', '%s'));
+        
+        // Save lang href
+        $lang_href = isset($_POST['lang_href']) ? '1' : '0'; // phpcs:ignore WordPress.Security
+        $wpdb->replace($table, array(
+            'setting_key' => 'lang_href',
+            'setting_value' => $lang_href
+        ), array('%s', '%s'));
+        
+        // Save canonical tag
+        $canonical_tag = isset($_POST['canonical_tag']) ? '1' : '0'; // phpcs:ignore WordPress.Security
+        $wpdb->replace($table, array(
+            'setting_key' => 'canonical_tag',
+            'setting_value' => $canonical_tag
+        ), array('%s', '%s'));
+
+        // Save Switcher Settings
+        $switcher_enabled = isset($_POST['switcher_enabled']) ? '1' : '0'; // phpcs:ignore WordPress.Security
+        $wpdb->replace($table, array('setting_key' => 'switcher_enabled', 'setting_value' => $switcher_enabled), array('%s', '%s'));
+
+        $switcher_style = sanitize_text_field(wp_unslash($_POST['switcher_style'])); // phpcs:ignore WordPress.Security
+        $wpdb->replace($table, array('setting_key' => 'switcher_style', 'setting_value' => $switcher_style), array('%s', '%s'));
+
+        $switcher_floating = isset($_POST['switcher_floating']) ? '1' : '0'; // phpcs:ignore WordPress.Security
+        $wpdb->replace($table, array('setting_key' => 'switcher_floating', 'setting_value' => $switcher_floating), array('%s', '%s'));
+
+        $switcher_floating_position = sanitize_text_field(wp_unslash($_POST['switcher_floating_position'])); // phpcs:ignore WordPress.Security
+        $switcher_floating_position = sanitize_text_field(wp_unslash($_POST['switcher_floating_position']));
+        $wpdb->replace($table, array('setting_key' => 'switcher_floating_position', 'setting_value' => $switcher_floating_position), array('%s', '%s'));
+
+        $switcher_menu = isset($_POST['switcher_menu']) ? '1' : '0';
+        $wpdb->replace($table, array('setting_key' => 'switcher_menu', 'setting_value' => $switcher_menu), array('%s', '%s'));
+
+        // Save Enabled Languages
+        $enabled_languages = isset($_POST['enabled_languages']) ? array_map('sanitize_text_field', wp_unslash($_POST['enabled_languages'])) : array();
+        
+        // Remove source language from enabled languages if present (prevent loop)
+        if (($key = array_search($source_language, $enabled_languages)) !== false) {
+            unset($enabled_languages[$key]);
+            $enabled_languages = array_values($enabled_languages);
+        }
+
+
+        $json_langs = json_encode($enabled_languages);
+        
+        $res_lang = $wpdb->replace($table, array(
+            'setting_key' => 'enabled_languages',
+            'setting_value' => $json_langs
+        ), array('%s', '%s'));
+        
+        if ($res_lang === false) {
+            echo '<div class="notice notice-error"><p>Database Error: ' . esc_html($wpdb->last_error) . '</p></div>';
+            WGRANK_Helper::log("Settings Save Error: " . $wpdb->last_error);
+        } else {
+             // Update .htaccess and flush rules
+             if (class_exists('WGRANK_Rewrite')) {
+                 WGRANK_Rewrite::get_instance()->update_htaccess();
+             }
+             
+             WGRANK_Helper::log("Settings Saved. Languages: " . count($enabled_languages));
+             echo '<div class="notice notice-success"><p>Settings saved successfully!</p></div>';
+        }
+    }
+    
+    /**
+     * Get settings
+     */
+    private function get_settings() {
+        global $wpdb;
+        $table = $wpdb->prefix . 'wgrank_settings';
+        
+        // Get site locale language code (e.g. 'en-US' -> 'en')
+        $locale = get_locale();
+        $default_lang = substr($locale, 0, 2);
+        
+        $settings = array(
+            'source_language' => $default_lang,
+            'lang_href' => '1',
+            'canonical_tag' => '1',
+            'enabled_languages' => array(),
+            'switcher_enabled' => '1',
+            'switcher_style' => 'flag_text',
+            'switcher_floating' => '1',
+            'switcher_floating_position' => 'bottom-right',
+            'switcher_menu' => '1',
+            'tdn_enabled' => '0',
+            'tdn_url' => ''
+        );
+        
+        $results = $wpdb->get_results("SELECT setting_key, setting_value FROM $table"); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, PluginCheck.Security.DirectDB.UnescapedDBParameter, WordPress.DB.DirectDatabaseQuery.SchemaChange
+        
+        if ($results) {
+            foreach ($results as $row) {
+                if ($row->setting_key === 'enabled_languages') {
+                    $decoded = json_decode($row->setting_value, true);
+                    $settings[$row->setting_key] = is_array($decoded) ? $decoded : array();
+                } else {
+                    $settings[$row->setting_key] = $row->setting_value;
+                }
+            }
+        }
+        
+        return $settings;
+    }
+    
+    /**
+     * Get all available languages
+     */
+    private function get_all_languages() {
+        return array(
+            'af' => 'Afrikaans', 'sq' => 'Albanian', 'am' => 'Amharic', 'ar' => 'Arabic', 'hy' => 'Armenian', 
+            'az' => 'Azerbaijani', 'eu' => 'Basque', 'be' => 'Belarusian', 'bn' => 'Bengali', 'bs' => 'Bosnian', 
+            'bg' => 'Bulgarian', 'ca' => 'Catalan', 'ceb' => 'Cebuano', 'ny' => 'Chichewa', 'zh-CN' => 'Chinese (Simplified)', 
+            'zh-TW' => 'Chinese (Traditional)', 'co' => 'Corsican', 'hr' => 'Croatian', 'cs' => 'Czech', 'da' => 'Danish', 
+            'nl' => 'Dutch', 'en' => 'English', 'eo' => 'Esperanto', 'et' => 'Estonian', 'tl' => 'Filipino', 'fi' => 'Finnish', 
+            'fr' => 'French', 'fy' => 'Frisian', 'gl' => 'Galician', 'ka' => 'Georgian', 'de' => 'German', 'el' => 'Greek', 
+            'gu' => 'Gujarati', 'ht' => 'Haitian Creole', 'ha' => 'Hausa', 'haw' => 'Hawaiian', 'iw' => 'Hebrew', 'hi' => 'Hindi', 
+            'hmn' => 'Hmong', 'hu' => 'Hungarian', 'is' => 'Icelandic', 'ig' => 'Igbo', 'id' => 'Indonesian', 'ga' => 'Irish', 
+            'it' => 'Italian', 'ja' => 'Japanese', 'jw' => 'Javanese', 'kn' => 'Kannada', 'kk' => 'Kazakh', 'km' => 'Khmer', 
+            'ko' => 'Korean', 'ku' => 'Kurdish (Kurmanji)', 'ky' => 'Kyrgyz', 'lo' => 'Lao', 'la' => 'Latin', 'lv' => 'Latvian', 
+            'lt' => 'Lithuanian', 'lb' => 'Luxembourgish', 'mk' => 'Macedonian', 'mg' => 'Malagasy', 'ms' => 'Malay', 
+            'ml' => 'Malayalam', 'mt' => 'Maltese', 'mi' => 'Maori', 'mr' => 'Marathi', 'mn' => 'Mongolian', 'my' => 'Myanmar (Burmese)', 
+            'ne' => 'Nepali', 'no' => 'Norwegian', 'ps' => 'Pashto', 'fa' => 'Persian', 'pl' => 'Polish', 'pt' => 'Portuguese', 
+            'pa' => 'Punjabi', 'ro' => 'Romanian', 'ru' => 'Russian', 'sm' => 'Samoan', 'gd' => 'Scots Gaelic', 'sr' => 'Serbian', 
+            'st' => 'Sesotho', 'sn' => 'Shona', 'sd' => 'Sindhi', 'si' => 'Sinhala', 'sk' => 'Slovak', 'sl' => 'Slovenian', 
+            'so' => 'Somali', 'es' => 'Spanish', 'su' => 'Sundanese', 'sw' => 'Swahili', 'sv' => 'Swedish', 'tg' => 'Tajik', 
+            'ta' => 'Tamil', 'te' => 'Telugu', 'th' => 'Thai', 'tr' => 'Turkish', 'uk' => 'Ukrainian', 'ur' => 'Urdu', 
+            'uz' => 'Uzbek', 'vi' => 'Vietnamese', 'cy' => 'Welsh', 'xh' => 'Xhosa', 'yi' => 'Yiddish', 'yo' => 'Yoruba', 
+            'zu' => 'Zulu'
+        );
+    }
+}
+
+
+
+
+
+

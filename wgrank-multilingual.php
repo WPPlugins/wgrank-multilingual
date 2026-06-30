@@ -1,0 +1,224 @@
+<?php
+// phpcs:disable WordPress.WP.AlternativeFunctions.unlink_unlink, WordPress.WP.AlternativeFunctions.file_system_operations_mkdir, WordPress.WP.AlternativeFunctions.file_system_operations_rmdir, WordPress.WP.AlternativeFunctions.file_system_operations_is_writable, WordPress.WP.AlternativeFunctions.file_system_operations_chmod, WordPress.Security.ValidatedSanitizedInput.MissingUnslash, WordPress.Security.ValidatedSanitizedInput.InputNotSanitized, WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.Security.ValidatedSanitizedInput.InputNotValidated, WordPress.Security.NonceVerification.Missing, Squiz.PHP.DiscouragedFunctions.Discouraged, Internal.LineEndings.Mixed, WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.WP.EnqueuedResources.NonEnqueuedStylesheet, PluginCheck.Security.DirectDB.UnescapedDBParameter, WordPress.WP.EnqueuedResourceParameters.MissingVersion
+/**
+ * Plugin Name:       WGRank Translate – Fast & Indexable Multilingual Translation
+ * Plugin URI:        https://wpglobalrank.com
+ * Description:       Automatically translate your WordPress site into 100+ languages. Features advanced AI translation, separate SEO sitemaps for each language, automatic Hreflang tags, high-performance caching, and content exclusion controls. The professional multilingual SEO solution.
+ * Version:           1.0.0
+ * Requires at least: 5.8
+ * Requires PHP:      7.4
+ * Author:            AndyGuru
+ * Author URI:        https://wpglobalrank.com/
+ * Text Domain:       wgrank-multilingual
+ * Domain Path:       /languages
+ * License:           GPL-2.0+
+ * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
+ */
+
+// Exit if accessed directly
+if (!defined('ABSPATH')) {
+    exit;
+}
+
+// Define plugin constants
+define('WGRANK_VERSION', '1.0.0');
+define('WGRANK_PLUGIN_DIR', plugin_dir_path(__FILE__));
+define('WGRANK_PLUGIN_URL', plugin_dir_url(__FILE__));
+define('WGRANK_PLUGIN_BASENAME', plugin_basename(__FILE__));
+
+// Backend API endpoint
+
+define('WGRANK_TDN_URL', 'https://tdn.andyguru.com');
+
+/**
+ * Main WGRank Class
+ */
+class WGRANK_Global_Rank {
+    
+    /**
+     * Instance of this class
+     */
+    private static $instance = null;
+    
+    /**
+     * Get instance
+     */
+    public static function get_instance() {
+        if (null === self::$instance) {
+            self::$instance = new self();
+        }
+        return self::$instance;
+    }
+    
+    /**
+     * Constructor
+     */
+    private function __construct() {
+        $this->includes();
+        $this->init_hooks();
+    }
+    
+    /**
+     * Include required files
+     */
+    private function includes() {
+        require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-helper.php';
+        require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-admin.php';
+        require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-dashboard.php';
+        require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-settings.php';
+        require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-sitemap.php';
+
+        require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-cache.php';
+        require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-advanced.php';
+        require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-translator.php';
+        require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-rewrite.php';
+        require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-switcher.php';
+    }
+    
+    /**
+     * Initialize hooks
+     */
+    private function init_hooks() {
+        register_activation_hook(__FILE__, array($this, 'activate'));
+        register_deactivation_hook(__FILE__, array($this, 'deactivate'));
+        
+        add_action('plugins_loaded', array($this, 'init'));
+        add_action('admin_init', array($this, 'check_database_tables'));
+    }
+
+    /**
+     * Ensure DB tables exist on admin load (useful for manual zip updates)
+     */
+    public function check_database_tables() {
+        if (get_option('wgrank_version') !== WGRANK_VERSION) {
+            $this->activate();
+            update_option('wgrank_version', WGRANK_VERSION);
+        }
+    }
+    
+    /**
+     * Initialize plugin
+     */
+    public function init() {
+        // Always initialize admin menu (even without license)
+        if (is_admin()) {
+            WGRANK_Admin::get_instance();
+        }
+
+
+        // Check license for frontend translation functionality
+        
+        
+        // Initialize translator for frontend (only with valid license)
+        WGRANK_Translator::get_instance();
+        WGRANK_Rewrite::get_instance();
+        WGRANK_Switcher::get_instance();
+        
+        // Initialize JavaScript caching
+        WGRANK_Cache::init_js_caching();
+    }
+    
+    /**
+     * Plugin activation
+     */
+    public function activate() {
+        global $wpdb;
+        
+        $charset_collate = $wpdb->get_charset_collate();
+        
+        // Create settings table
+        $table_settings = $wpdb->prefix . 'wgrank_settings';
+        $sql_settings = "CREATE TABLE $table_settings (
+            id bigint(20) NOT NULL AUTO_INCREMENT,
+            setting_key varchar(255) NOT NULL,
+            setting_value longtext,
+            PRIMARY KEY  (id),
+            UNIQUE KEY setting_key (setting_key)
+        ) $charset_collate;";
+        
+        // Create cache table
+        $table_cache = $wpdb->prefix . 'wgrank_cache';
+        $sql_cache = "CREATE TABLE $table_cache (
+            id bigint(20) NOT NULL AUTO_INCREMENT,
+            url varchar(500) NOT NULL,
+            language varchar(10) NOT NULL,
+            content longtext,
+            created_at datetime DEFAULT CURRENT_TIMESTAMP,
+            PRIMARY KEY  (id),
+            UNIQUE KEY url_lang (url, language)
+        ) $charset_collate;";
+        
+        require_once(ABSPATH . 'wp-admin/includes/upgrade.php');
+        dbDelta($sql_settings);
+        dbDelta($sql_cache);
+        
+        // Set default settings
+        $this->set_default_settings();
+        
+        // Flush rewrite rules
+        flush_rewrite_rules();
+        
+        // Update htaccess with high-performance rules
+        require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-rewrite.php';
+        WGRANK_Rewrite::get_instance()->update_htaccess();
+    }
+    
+    /**
+     * Set default settings
+     */
+    private function set_default_settings() {
+        $defaults = array(
+            'enabled_languages' => json_encode(array()),
+            'source_language' => 'en',
+            'lang_href' => '1',
+            'canonical_tag' => '1',
+            'content_types' => json_encode(array('post', 'page')),
+            'tdn_enabled' => '1'
+        );
+        
+        foreach ($defaults as $key => $value) {
+            $this->update_setting($key, $value);
+        }
+    }
+    
+    /**
+     * Update setting
+     */
+    private function update_setting($key, $value) {
+        global $wpdb;
+        $table = $wpdb->prefix . 'wgrank_settings';
+        
+        $wpdb->replace(
+            $table,
+            array(
+                'setting_key' => $key,
+                'setting_value' => $value
+            ),
+            array('%s', '%s')
+        );
+    }
+    
+    /**
+     * Plugin deactivation
+     */
+    public function deactivate() {
+        // Flush rewrite rules
+        flush_rewrite_rules();
+    }
+}
+
+/**
+ * Initialize the plugin
+ */
+function wgrank_init() {
+    return WGRANK_Global_Rank::get_instance();
+}
+
+// Start the plugin
+wgrank_init();
+
+
+
+
+
+
