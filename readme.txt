@@ -4,7 +4,7 @@ Donate link: https://wpglobalrank.com/
 Tags: translation, multilingual, seo, language, gtranslate
 Requires at least: 5.8
 Tested up to: 7.0
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires PHP: 7.4
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
@@ -66,15 +66,25 @@ Head to [WGRank Official Site](https://wpglobalrank.com/) for setup, API keys, a
 
 = Use of 3rd Party Services =
 This plugin connects to external third-party services to provide translation features.
-* **WGRank Cloud API** (`https://tdn.andyguru.com`) — Securely fetches and manages automatic translations for your website. Website content, source language, and target language requests are sent to our translation processing servers. [Terms of Service](https://wpglobalrank.com/terms) | [Privacy Policy](https://wpglobalrank.com/privacy)
+* **WGRank Cloud API** (`https://tdn.wgrank.com`) — Securely fetches and manages automatic translations for your website. Website content, source language, and target language requests are sent to our translation processing servers. [Terms of Service](https://wpglobalrank.com/terms) | [Privacy Policy](https://wpglobalrank.com/privacy)
 
 == Installation ==
 
 1. Upload the `wgrank-multilingual` folder to the `/wp-content/plugins/` directory.
 2. Activate the plugin through the 'Plugins' menu in WordPress.
 3. Access the plugin via the **WGRank** admin menu.
-4. In **Settings**, select your source language and enable the languages you wish to serve.
-5. The caching engine will dynamically index your user traffic!
+4. Go to **Settings** to configure your multilingual setup:
+   - **Source Language:** Select the original language of your website content.
+   - **SEO Options:** Enable **Lang Href** (hreflang tags) and **Canonical Tag** settings to ensure search engines correctly index your translated pages.
+   - **Language Switcher:** Customize the appearance via **Display Style** (e.g., Flag + Name). You can enable a **Floating Button** for better UX or use **Menu Integration** to automatically add the switcher to your primary navigation.
+   - **Language Selection:** Use the **Enable/Disable Languages** list to select from 103+ available languages. You can use 'Select All' or 'Deselect All' for quick management.
+5. Save your settings. The caching engine will automatically start generating optimized translations based on your visitor traffic!
+
+== Settings Overview ==
+The WGRank settings panel gives you full control over your global presence:
+- **SEO Control:** Granular toggle switches for hreflang and canonical tags to prevent duplicate content issues.
+- **Switcher Customization:** Flexible options for floating buttons (with position settings like Bottom Right) or menu-based integration.
+- **Language Management:** A searchable, comprehensive list of 103+ languages, ensuring you only load the translations you actually need.
 
 == Frequently Asked Questions ==
 
@@ -137,6 +147,11 @@ Storing content in a pre-compressed format reduces server I/O stress natively, s
 5. Settings configuration for SEO tags (hreflang, canonical) and switcher customization.
 
 == Changelog ==
+
+= 1.0.1 =
+* Integrated new dedicated Translation Delivery Network (TDN) for enhanced performance.
+* Strengthened security protocols based on latest vulnerability research[cite: 1].
+* Optimized architecture for faster translation retrieval.
 
 = 1.0.0 =
 * Complete architecture overhaul for lightning execution.
