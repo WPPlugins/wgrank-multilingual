@@ -14,9 +14,22 @@ if ( ! defined( 'ABSPATH' ) ) {
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 // 1. Include cache-config.json (created dynamically by the plugin to store the cache path)
-$upload_dir = __DIR__ . '/../../../uploads';
-if (file_exists($upload_dir . '/wgrank-cache-config.json')) {
-    $config_json = file_get_contents($upload_dir . '/wgrank-cache-config.json');
+$config_found = false;
+$possible_paths = array(
+    __DIR__ . '/../../uploads/wgrank-cache-config.json', // Standard wp-content/plugins/plugin-name -> wp-content/uploads
+    __DIR__ . '/../../../wp-content/uploads/wgrank-cache-config.json', // Fallback
+    __DIR__ . '/../../../uploads/wgrank-cache-config.json' // Old path just in case
+);
+
+foreach ($possible_paths as $path) {
+    if (file_exists($path)) {
+        $config_json = file_get_contents($path);
+        $config_found = true;
+        break;
+    }
+}
+
+if ($config_found) {
     $config = json_decode($config_json, true);
     if ($config && isset($config['WGRANK_CACHE_DIR'])) {
         define('WGRANK_CACHE_DIR', $config['WGRANK_CACHE_DIR']);
