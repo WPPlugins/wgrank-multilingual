@@ -1,10 +1,10 @@
 === WGRank Translate – Fast & Indexable Multilingual Translation ===
 Contributors: singhanilit, AndyGuru
-Donate link: https://wpglobalrank.com/
+Donate link: https://wgrank.com/
 Tags: translation, multilingual, seo, language, gtranslate
 Requires at least: 5.8
 Tested up to: 7.0
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 Requires PHP: 7.4
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
@@ -13,7 +13,7 @@ Translate your WordPress site into 103+ languages automatically. A fast WordPres
 
 == Description ==
 
-**Service Dependent Plugin (SaaS):** WGRank Translate relies on the **WGRank API** to provide automatic translation. By using this WordPress translation plugin, your website's content is sent to our cloud servers for translation. Please review our [Terms of Service](https://wpglobalrank.com/terms) and [Privacy Policy](https://wpglobalrank.com/privacy).
+**Service Dependent Plugin (SaaS):** WGRank Translate relies on the **WGRank API** to provide automatic translation. By using this WordPress translation plugin, your website's content is sent to our cloud servers for translation. Please review our [Terms of Service](https://wgrank.com/terms) and [Privacy Policy](https://wgrank.com/privacy).
 
 **WGRank Translate** is an AI-powered WordPress Translation Plugin that combines AI website translation with high-performance SEO proxy technology. Designed to eliminate database bloat, it translates content seamlessly and compresses pages into static `.html.gz` cache payloads for blazing-fast performance. If you want to translate WordPress website content easily, this website translator is the ideal multilingual website solution.
 
@@ -62,11 +62,11 @@ Translate your WordPress site into 103+ languages automatically. A fast WordPres
 * **Cloudflare Bypass Optimized:** Smart Web Application Firewall (WAF) integration ensuring secure JSON execution under strict firewalls.
 * **Content Shielding:** "Anti-Flash" logic preventing visual glitches (FOUC) while waiting for localization completion.
 
-Head to [WGRank Official Site](https://wpglobalrank.com/) for setup, API keys, and comprehensive documentation.
+Head to [WGRank Official Site](https://wgrank.com/) for setup, API keys, and comprehensive documentation.
 
 = Use of 3rd Party Services =
 This plugin connects to external third-party services to provide translation features.
-* **WGRank Cloud API** (`https://tdn.wgrank.com`) — Securely fetches and manages automatic translations for your website. Website content, source language, and target language requests are sent to our translation processing servers. [Terms of Service](https://wpglobalrank.com/terms) | [Privacy Policy](https://wpglobalrank.com/privacy)
+* **WGRank Cloud API** (`https://tdn.wgrank.com`) — Securely fetches and manages automatic translations for your website. Website content, source language, and target language requests are sent to our translation processing servers. [Terms of Service](https://wgrank.com/terms) | [Privacy Policy](https://wgrank.com/privacy)
 
 == Installation ==
 
@@ -147,6 +147,9 @@ Storing content in a pre-compressed format reduces server I/O stress natively, s
 5. Settings configuration for SEO tags (hreflang, canonical) and switcher customization.
 
 == Changelog ==
+
+= 1.0.3 =
+* Migrated all documentation and support links to the new official website at wgrank.com.
 
 = 1.0.2 =
 * Fixed a 404 page not found issue for non-logged-in users when serving cached translated pages.

@@ -2,13 +2,13 @@
 // phpcs:disable WordPress.WP.AlternativeFunctions.unlink_unlink, WordPress.WP.AlternativeFunctions.file_system_operations_mkdir, WordPress.WP.AlternativeFunctions.file_system_operations_rmdir, WordPress.WP.AlternativeFunctions.file_system_operations_is_writable, WordPress.WP.AlternativeFunctions.file_system_operations_chmod, WordPress.Security.ValidatedSanitizedInput.MissingUnslash, WordPress.Security.ValidatedSanitizedInput.InputNotSanitized, WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.Security.ValidatedSanitizedInput.InputNotValidated, WordPress.Security.NonceVerification.Missing, Squiz.PHP.DiscouragedFunctions.Discouraged, Internal.LineEndings.Mixed, WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.WP.EnqueuedResources.NonEnqueuedStylesheet, PluginCheck.Security.DirectDB.UnescapedDBParameter, WordPress.WP.EnqueuedResourceParameters.MissingVersion
 /**
  * Plugin Name:       WGRank Translate – Fast & Indexable Multilingual Translation
- * Plugin URI:        https://wpglobalrank.com
+ * Plugin URI:        https://wgrank.com/
  * Description:       Automatically translate your WordPress site into 100+ languages. Features advanced AI translation, separate SEO sitemaps for each language, automatic Hreflang tags, high-performance caching, and content exclusion controls. The professional multilingual SEO solution.
- * Version:           1.0.2
+ * Version:           1.0.3
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            AndyGuru
- * Author URI:        https://wpglobalrank.com/
+ * Author URI:        https://wgrank.com/
  * Text Domain:       wgrank-multilingual
  * Domain Path:       /languages
  * License:           GPL-2.0+
@@ -21,7 +21,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Define plugin constants
-define('WGRANK_VERSION', '1.0.2');
+define('WGRANK_VERSION', '1.0.3');
 define('WGRANK_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('WGRANK_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('WGRANK_PLUGIN_BASENAME', plugin_basename(__FILE__));
