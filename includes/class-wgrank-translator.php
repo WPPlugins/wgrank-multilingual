@@ -674,7 +674,7 @@ class WGRANK_Translator {
         $base_url = preg_replace('#/[a-z]{2,3}(-[a-zA-Z]{2,4})?/#i', '/', $current_url);
         
         // Output hreflang tags with comments
-        echo '<!-- Page Translated by WGRank - https://wpglobalrank.com/ -->' . "\n";
+        echo '<!-- Page Translated by WGRank - https://wgrank.com/ -->' . "\n";
         
         // Include source language (site's default language)
         $source_lang = $wpdb->get_var($wpdb->prepare(
@@ -692,7 +692,7 @@ class WGRANK_Translator {
             echo '<link rel="alternate" hreflang="' . esc_attr($lang) . '" href="' . esc_url($lang_url) . '">' . "\n";
         }
         
-        echo '<!-- Page Translated by WGRank - https://wpglobalrank.com/ -->' . "\n";
+        echo '<!-- Page Translated by WGRank - https://wgrank.com/ -->' . "\n";
     }
     /**
      * Process translated HTML (Fix links, canonicals, and basic meta)
