@@ -133,7 +133,7 @@ class WGRANK_Switcher {
                     $url  = $this->get_lang_url($code);
                     $is_active = ($code === $current);
                     ?>
-                    <li class="wgrank-switcher__item notranslate <?php echo $is_active ? 'wgrank-switcher__item--active' : ''; ?>" role="option" translate="no">
+                    <li class="wgrank-switcher__item notranslate <?php echo esc_attr( $is_active ? 'wgrank-switcher__item--active' : '' ); ?>" role="option" translate="no">
                         <a href="<?php echo esc_url($url); ?>" hreflang="<?php echo esc_attr($code); ?>" class="notranslate" translate="no">
                             <?php if (in_array($style, array('flag_text', 'flag_only'))): ?>
                                 <?php echo wp_kses_post($this->flag_img($code)); ?>

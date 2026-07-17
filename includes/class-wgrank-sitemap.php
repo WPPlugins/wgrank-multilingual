@@ -132,7 +132,9 @@ class WGRANK_Sitemap {
         $this->generate_parent_sitemap($enabled_languages, $sitemap_dir);
         
         WGRANK_Helper::log("Sitemap generation completed.");
-        echo '<div class="notice notice-success"><p>Sitemaps generated successfully!</p></div>';
+        ?>
+        <div class="notice notice-success"><p>Sitemaps generated successfully!</p></div>
+        <?php
     }
     
     /**

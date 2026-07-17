@@ -169,7 +169,9 @@ class WGRANK_Debug {
         
         if (file_exists($log_file)) {
             file_put_contents($log_file, '');
-            echo '<div class="notice notice-success"><p>Logs cleared successfully!</p></div>';
+            ?>
+            <div class="notice notice-success"><p>Logs cleared successfully!</p></div>
+            <?php
         }
     }
 }

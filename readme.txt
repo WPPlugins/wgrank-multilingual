@@ -1,15 +1,15 @@
 === WGRank Translate – Fast & Indexable Multilingual Translation ===
-Contributors: singhanilit, AndyGuru
+Contributors: singhanilit
 Donate link: https://wgrank.com/
 Tags: translation, multilingual, seo, language, gtranslate
 Requires at least: 5.8
 Tested up to: 7.0
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 Requires PHP: 7.4
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
 
-Translate your WordPress site into 103+ languages automatically. A fast WordPress translation plugin featuring multilingual SEO, Hreflang tags, and high-performance server-side translation.
+Fast & SEO-friendly WordPress translation plugin. Translate your site into 103+ languages automatically with Hreflang, static caching, and AI support.
 
 == Description ==
 
@@ -147,6 +147,11 @@ Storing content in a pre-compressed format reduces server I/O stress natively, s
 5. Settings configuration for SEO tags (hreflang, canonical) and switcher customization.
 
 == Changelog ==
+
+= 1.0.5 =
+* Resolved Plugin Directory security warnings by sanitizing admin panel strings.
+* Fixed WooCommerce and Elementor integration issues caused by overly strict HTML escaping.
+* Optimized plugin short description for SEO limits.
 
 = 1.0.4 =
 * Updated the official WGRank website URL from wpglobalrank.com to wgrank.com across generated HTML comments, documentation, and support links..

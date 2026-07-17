@@ -17,7 +17,10 @@ class WGRANK_Settings {
      */
     public function google_services_callback() {
         $val = get_option('wgrank_enable_google_services', 0);
-        echo '<input type="checkbox" name="wgrank_enable_google_services" value="1" ' . checked(1, $val, false) . '> <p class="description">Enable Google Fonts and Google Translate widgets on frontend (Required for visual translation but sends external requests to Google. Disabled by default for privacy compliance).</p>';
+        ?>
+        <input type="checkbox" name="wgrank_enable_google_services" value="1" <?php checked(1, $val); ?>> 
+        <p class="description">Enable Google Fonts and Google Translate widgets on frontend (Required for visual translation but sends external requests to Google. Disabled by default for privacy compliance).</p>
+        <?php
     }
 
     public function render() {
@@ -267,7 +270,9 @@ class WGRANK_Settings {
         ), array('%s', '%s'));
         
         if ($res_lang === false) {
-            echo '<div class="notice notice-error"><p>Database Error: ' . esc_html($wpdb->last_error) . '</p></div>';
+            ?>
+            <div class="notice notice-error"><p>Database Error: <?php echo esc_html($wpdb->last_error); ?></p></div>
+            <?php
             WGRANK_Helper::log("Settings Save Error: " . $wpdb->last_error);
         } else {
              // Update .htaccess and flush rules
@@ -276,7 +281,9 @@ class WGRANK_Settings {
              }
              
              WGRANK_Helper::log("Settings Saved. Languages: " . count($enabled_languages));
-             echo '<div class="notice notice-success"><p>Settings saved successfully!</p></div>';
+             ?>
+             <div class="notice notice-success"><p>Settings saved successfully!</p></div>
+             <?php
         }
     }
     
