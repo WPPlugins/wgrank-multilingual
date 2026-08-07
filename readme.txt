@@ -4,7 +4,7 @@ Donate link: https://wgrank.com/
 Tags: translation, multilingual, seo, language, gtranslate
 Requires at least: 5.0
 Tested up to: 7.0
-Stable tag: 1.0.6
+Stable tag: 1.0.7
 Requires PHP: 7.4
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
@@ -147,6 +147,9 @@ Storing content in a pre-compressed format reduces server I/O stress natively, s
 5. Settings configuration for SEO tags (hreflang, canonical) and switcher customization.
 
 == Changelog ==
+
+= 1.0.7 =
+* Visual enhancement: Added smooth hover-zoom animation and rounded shadow effects to language flags for a cleaner, modern interface.
 
 = 1.0.6 =
 * Added `decoding="async"` to language flags for improved page load performance (PageSpeed optimization).
