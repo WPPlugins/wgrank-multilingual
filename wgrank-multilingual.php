@@ -4,7 +4,7 @@
  * Plugin Name:       WGRank Translate – Fast & Indexable Multilingual Translation
  * Plugin URI:        https://wgrank.com/
  * Description:       Automatically translate your WordPress site into 100+ languages. Features advanced AI translation, separate SEO sitemaps for each language, automatic Hreflang tags, high-performance caching, and content exclusion controls. The professional multilingual SEO solution.
- * Version:           1.0.7
+ * Version:           1.0.8
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            AndyGuru
@@ -21,7 +21,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Define plugin constants
-define('WGRANK_VERSION', '1.0.7');
+define('WGRANK_VERSION', '1.0.8');
 define('WGRANK_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('WGRANK_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('WGRANK_PLUGIN_BASENAME', plugin_basename(__FILE__));
@@ -84,6 +84,16 @@ class WGRANK_Global_Rank {
         
         add_action('plugins_loaded', array($this, 'init'));
         add_action('admin_init', array($this, 'check_database_tables'));
+        add_filter('plugin_action_links_' . WGRANK_PLUGIN_BASENAME, array($this, 'add_plugin_action_links'));
+    }
+
+    /**
+     * Add Settings link to plugins page
+     */
+    public function add_plugin_action_links($links) {
+        $settings_link = '<a href="admin.php?page=wgrank-settings">' . __('Settings', 'wgrank-multilingual') . '</a>';
+        array_unshift($links, $settings_link);
+        return $links;
     }
 
     /**

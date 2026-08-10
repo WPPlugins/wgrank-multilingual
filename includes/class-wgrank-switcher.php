@@ -240,7 +240,7 @@ class WGRANK_Switcher {
         $flag_path = WGRANK_PLUGIN_DIR . 'flags/' . $code . '.svg';
         $flag_url  = WGRANK_PLUGIN_URL . 'flags/' . $code . '.svg';
         if (file_exists($flag_path)) {
-            $langs = $this->get_supported_languages();
+            $langs = $this->get_all_languages();
             $name = isset($langs[$code]) ? $langs[$code] : strtoupper($code);
             return '<img src="' . esc_url($flag_url) . '" alt="' . esc_attr($name) . ' Flag" title="' . esc_attr($name) . '" class="wgrank-flag" width="20" height="14" loading="lazy" decoding="async">';
         }
