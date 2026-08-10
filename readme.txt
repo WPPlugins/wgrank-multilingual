@@ -4,7 +4,7 @@ Donate link: https://wgrank.com/
 Tags: translation, multilingual, seo, language, gtranslate
 Requires at least: 5.8
 Tested up to: 7.0
-Stable tag: 1.0.8
+Stable tag: 1.0.9
 Requires PHP: 7.4
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
@@ -147,6 +147,9 @@ Storing content in a pre-compressed format reduces server I/O stress natively, s
 5. Settings configuration for SEO tags (hreflang, canonical) and switcher customization.
 
 == Changelog ==
+
+= 1.0.9 =
+* Hotfix: Resolved a fatal error related to language fetching in the frontend switcher that affected some sites in v1.0.8.
 
 = 1.0.8 =
 * UX Improvement: Added a direct 'Settings' action link on the WordPress Plugins page for faster navigation.
