@@ -123,7 +123,10 @@ class WGRANK_Translator {
             if (strpos($url, '/wp-content/') === false && 
                 strpos($url, '/wp-includes/') === false &&
                 strpos($url, '/wp-admin/') === false &&
-                strpos($url, '/wp-json/') === false) {
+                strpos($url, '/wp-json/') === false &&
+                strpos($url, 'wp-login.php') === false &&
+                strpos($url, 'wp-register.php') === false &&
+                strpos($url, 'wp-signup.php') === false) {
                 
                 $path = str_replace($site_url, '', $url);
                 $path = str_replace('//' . $site_host, '', $path); // in case protocol was missing
@@ -137,7 +140,10 @@ class WGRANK_Translator {
             if (strpos($url, '/wp-content/') === false && 
                 strpos($url, '/wp-includes/') === false &&
                 strpos($url, '/wp-admin/') === false &&
-                strpos($url, '/wp-json/') === false) {
+                strpos($url, '/wp-json/') === false &&
+                strpos($url, 'wp-login.php') === false &&
+                strpos($url, 'wp-register.php') === false &&
+                strpos($url, 'wp-signup.php') === false) {
                 $url = '/' . $lang . '/' . ltrim($url, '/');
             }
         }
@@ -239,6 +245,13 @@ class WGRANK_Translator {
         }
         
         $this->current_language = $language;
+        
+        // NEW: Bypass server-side cache and translation for logged-in users.
+        // This prevents cookie issues, caching private data, and accidental logouts.
+        if (is_user_logged_in()) {
+            WGRANK_Helper::log("Translator: User logged in. Bypassing server translation for security.");
+            return;
+        }
         
         // Check if language is enabled
         if (!$this->is_language_enabled($language)) {

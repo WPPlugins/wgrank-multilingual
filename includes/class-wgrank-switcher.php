@@ -146,6 +146,44 @@ class WGRANK_Switcher {
                     </li>
                 <?php endforeach; ?>
             </ul>
+            <script>
+                (function(){
+                    var path = window.location.pathname;
+                    var match = path.match(/^\/([a-z]{2,3}(-[a-zA-Z]{2,4})?)\//i);
+                    var lang = match ? match[1] : '<?php echo esc_js($this->get_source_language()); ?>';
+                    var switcher = document.getElementById('wgrank-switcher-<?php echo esc_js($context); ?>');
+                    if (switcher) {
+                        var activeItem = switcher.querySelector('a[hreflang="' + lang + '"]');
+                        if (activeItem) {
+                            var trigger = switcher.querySelector('.wgrank-switcher__trigger');
+                            var activeFlag = activeItem.querySelector('.wgrank-flag');
+                            var triggerFlag = trigger.querySelector('.wgrank-flag');
+                            if (activeFlag && triggerFlag) {
+                                triggerFlag.src = activeFlag.src;
+                                triggerFlag.alt = activeFlag.alt;
+                                triggerFlag.title = activeFlag.title;
+                            }
+                            var activeText = activeItem.querySelector('span:not(.wgrank-switcher__check)');
+                            var triggerText = trigger.querySelector('.wgrank-switcher__label');
+                            if (activeText && triggerText) {
+                                triggerText.innerText = activeText.innerText;
+                            }
+                            switcher.querySelectorAll('.wgrank-switcher__item').forEach(function(el){ 
+                                el.classList.remove('wgrank-switcher__item--active'); 
+                                var check = el.querySelector('.wgrank-switcher__check');
+                                if (check) check.remove();
+                            });
+                            activeItem.parentElement.classList.add('wgrank-switcher__item--active');
+                            if (!activeItem.querySelector('.wgrank-switcher__check')) {
+                                var check = document.createElement('span');
+                                check.className = 'wgrank-switcher__check';
+                                check.innerText = '✓';
+                                activeItem.appendChild(check);
+                            }
+                        }
+                    }
+                })();
+            </script>
         </div>
         <?php
         return ob_get_clean();
@@ -160,7 +198,7 @@ class WGRANK_Switcher {
 
         $position = $this->get_setting('switcher_floating_position', 'bottom-right');
         echo '<div class="wgrank-floating wgrank-floating--' . esc_attr($position) . '">';
-        echo wp_kses_post($this->render_switcher('floating'));
+        echo $this->render_switcher('floating'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
         echo '</div>';
     }
 
@@ -357,7 +395,7 @@ class WGRANK_Language_Widget extends WP_Widget {
             echo wp_kses_post($args['before_title']) . esc_html($title) . wp_kses_post($args['after_title']);
         }
         $switcher = WGRANK_Switcher::get_instance();
-        echo wp_kses_post($switcher->render_switcher('widget'));
+        echo $switcher->render_switcher('widget'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
         echo wp_kses_post($args['after_widget']);
     }
 

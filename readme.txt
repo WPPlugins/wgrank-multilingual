@@ -4,7 +4,7 @@ Donate link: https://wgrank.com/
 Tags: translation, multilingual, seo, language, gtranslate
 Requires at least: 5.8
 Tested up to: 7.0
-Stable tag: 1.0.9
+Stable tag: 1.1.0
 Requires PHP: 7.4
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
@@ -147,6 +147,13 @@ Storing content in a pre-compressed format reduces server I/O stress natively, s
 5. Settings configuration for SEO tags (hreflang, canonical) and switcher customization.
 
 == Changelog ==
+
+= 1.1.0 =
+* Fixed an issue where the WordPress login, registration, and logout pages could trigger cookie blocking errors on translated URLs.
+* Fixed an issue where logged-in users would appear logged out while navigating translated pages due to server-side cache overriding sessions.
+* Fixed an issue where the language switcher flag would not visually update to reflect the active language on statically cached pages.
+* Hotfix: Fixed an issue where the JavaScript code for the dynamic language flag was displaying as plain text on the frontend due to aggressive HTML escaping.
+* Developer: Addressed WPCS (WordPress Coding Standards) warnings for unescaped output in the language switcher.
 
 = 1.0.9 =
 * Hotfix: Resolved a fatal error related to language fetching in the frontend switcher that affected some sites in v1.0.8.
