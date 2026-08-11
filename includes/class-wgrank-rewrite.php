@@ -239,7 +239,12 @@ class WGRANK_Rewrite {
      * Parse translated request and map to WordPress rewrite rules
      */
     public function parse_translated_request($vars) {
-        if (!isset($vars['wgrank_lang']) || !isset($vars['wgrank_path']) || empty($vars['wgrank_path'])) {
+        if (!isset($vars['wgrank_lang'])) {
+            return $vars;
+        }
+
+        if (!isset($vars['wgrank_path']) || empty($vars['wgrank_path'])) {
+            $vars['wgrank_is_root'] = true;
             return $vars;
         }
 
@@ -341,13 +346,17 @@ class WGRANK_Rewrite {
             }
 
             // Pages/Posts
-            $post = get_page_by_path($path, OBJECT, array('page', 'post', 'product'));
-            if (!$post && !empty($final_slug)) $post = get_page_by_path($final_slug, OBJECT, array('page', 'post', 'product'));
+            $all_pts = get_post_types(array('public' => true));
+            $post = get_page_by_path($path, OBJECT, $all_pts);
+            if (!$post && !empty($final_slug)) $post = get_page_by_path($final_slug, OBJECT, $all_pts);
             if ($post) {
-                if ($post->post_type === 'product') $vars['product'] = $post->post_name;
-                elseif ($post->post_type === 'page') $vars['pagename'] = $post->post_name;
-                else $vars['name'] = $post->post_name;
-                $vars['post_type'] = $post->post_type; $vars['p'] = $post->ID;
+                if ($post->post_type === 'page') {
+                    $vars['pagename'] = $post->post_name;
+                } else {
+                    $vars['name'] = $post->post_name;
+                }
+                $vars['post_type'] = $post->post_type; 
+                $vars['p'] = $post->ID;
                 unset($vars['wgrank_path']); return $vars;
             }
         }
@@ -364,14 +373,10 @@ class WGRANK_Rewrite {
         if (is_admin() || !$query->is_main_query()) return;
 
         $lang = $query->get('wgrank_lang');
-        $path = $query->get('wgrank_path');
         if (!$lang) return;
 
-        // CASE 1: Language Root
-        if (empty($path)) {
-            $resolved = ($query->get('product') || $query->get('product_cat') || $query->get('pagename') || $query->get('name') || $query->get('p') || $query->get('page_id') || $query->get('category_name') || $query->get('tag') || $query->get('post_type') || $query->get('taxonomy') || $query->get('term'));
-            if ($resolved) return;
-
+        // Force Homepage ONLY if this is the explicit language root (e.g., /ar/)
+        if ($query->get('wgrank_is_root')) {
             $page_on_front = get_option('page_on_front');
             if (get_option('show_on_front') == 'page' && !empty($page_on_front)) {
                 $query->set('page_id', $page_on_front); $query->set('post_type', 'page');
@@ -381,45 +386,6 @@ class WGRANK_Rewrite {
                 $query->is_home = true; $query->is_front_page = true;
             }
             return;
-        }
-
-        // CASE 2: Internal Fallback
-        if (!empty($path) && ($query->is_home || $query->is_404 || empty($query->get('post_type')) || (empty($query->get('name')) && empty($query->get('pagename'))))) {
-            $parts = explode('/', rtrim($path, '/'));
-            $final_slug = urldecode(end($parts));
-            
-            // Check for CPT Archives
-            $post_types = get_post_types(array('has_archive' => true), 'objects');
-            foreach ($post_types as $pt_name => $pt_obj) {
-                $archive_slug = (isset($pt_obj->rewrite['slug'])) ? $pt_obj->rewrite['slug'] : $pt_obj->name;
-                if ($final_slug === $archive_slug) {
-                    $query->set('post_type', $pt_name);
-                    $query->set('name', '');
-                    $query->set('pagename', '');
-                    $query->is_archive = true;
-                    $query->is_post_type_archive = true;
-                    $query->is_singular = false;
-                    $query->is_single = false;
-                    $query->is_page = false;
-                    $query->is_404 = false;
-                    return;
-                }
-            }
-
-            // Pages/Posts
-            $page = get_page_by_path($path, OBJECT, array('page', 'post'));
-            if ($page) {
-                 $query->set('page_id', $page->ID); $query->set('post_type', $page->post_type); $query->set('p', $page->ID);
-                 $query->is_singular = true; $query->is_404 = false; return;
-            }
-            
-            // Taxonomy Terms
-            $taxonomies = get_taxonomies(array('public' => true), 'names');
-            foreach ($taxonomies as $tax) {
-                if (get_term_by('slug', $final_slug, $tax)) {
-                    $query->set($tax, $final_slug); $query->is_archive = true; $query->is_tax = true; $query->is_404 = false; return;
-                }
-            }
         }
     }
 }
