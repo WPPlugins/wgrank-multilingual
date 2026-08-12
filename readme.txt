@@ -4,7 +4,7 @@ Donate link: https://wgrank.com/
 Tags: translation, multilingual, seo, language, gtranslate
 Requires at least: 5.8
 Tested up to: 7.0
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 Requires PHP: 7.4
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
@@ -138,6 +138,12 @@ WGRank helps you reach international audiences by translating and indexing your 
 = Why does it generate .gz instead of .html? =
 Storing content in a pre-compressed format reduces server I/O stress natively, shrinking disk usage and lowering Time to First Byte (TTFB) significantly.
 
+= Is this plugin completely free? =
+Yes! WGRank Translate includes a generous Free Plan that allows you to translate up to 10,000 words automatically. You can monitor your live word usage directly from the plugin dashboard. If your website exceeds this limit, you can easily upgrade to a premium plan for unlimited translations and premium SEO features.
+
+= Do I need to create an account or get an API Key to start? =
+No! WGRank Translate is completely "Plug & Play". Unlike other translation plugins, there is no complex setup, and no API keys are required. Simply install and activate the plugin, and your website is instantly connected to our AI Translation Cloud based on your domain name.
+
 == Screenshots ==
 
 1. Dashboard showing the count of active languages and the total number of cached pages.
@@ -147,6 +153,17 @@ Storing content in a pre-compressed format reduces server I/O stress natively, s
 5. Settings configuration for SEO tags (hreflang, canonical) and switcher customization.
 
 == Changelog ==
+
+= 1.1.2 =
+* Security & Performance: Improved Smart URL filtering and deep pagination protection to reduce unnecessary TDN requests and bot traffic.
+* Performance: Added query-string filtering and clean base URL requests for better caching and reduced TDN load.
+* Hotfix: Fixed fresh-install activation errors, frontend language fetching issues, and 404 errors for cached translated pages.
+* UX: Added a direct Settings link and improved language flag styling and loading performance.
+* Accessibility: Added descriptive `title` and `alt` attributes to language flags.
+* Security & Compatibility: Fixed admin sanitization warnings and WooCommerce/Elementor HTML escaping issues.
+* SEO: Optimized the plugin short description.
+* Branding: Updated all official website, documentation, and support links from `wpglobalrank.com` to `wgrank.com`.
+
 
 = 1.1.1 =
 * Major Bugfix: Fixed a critical routing issue where custom post types and custom permalink structures on translated inner pages would incorrectly fall back to loading the homepage.

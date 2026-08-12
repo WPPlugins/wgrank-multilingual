@@ -18,6 +18,26 @@ class WGRANK_Dashboard {
     public function render() {
         $enabled_languages = $this->get_enabled_languages();
         $site_url = home_url();
+        $domain = wp_parse_url($site_url, PHP_URL_HOST);
+        
+        // Check plan status via API (cache for 15 mins)
+        $wgr_status = get_transient('wgrank_plan_info');
+        if (false === $wgr_status || !is_array($wgr_status)) {
+            $api_url = 'https://tdn.wgrank.com/check?domain=' . urlencode($domain);
+            $response = wp_remote_get($api_url, array('timeout' => 5, 'sslverify' => false));
+            if (!is_wp_error($response) && wp_remote_retrieve_response_code($response) === 200) {
+                $body = json_decode(wp_remote_retrieve_body($response), true);
+                $wgr_status = array(
+                    'plan' => isset($body['plan']) ? $body['plan'] : 'Free',
+                    'words_used' => isset($body['words_used']) ? (int)$body['words_used'] : 0,
+                    'max_words' => isset($body['max_words']) ? (int)$body['max_words'] : 10000
+                );
+                set_transient('wgrank_plan_info', $wgr_status, 15 * MINUTE_IN_SECONDS);
+            } else {
+                $wgr_status = array('plan' => 'Free', 'words_used' => 0, 'max_words' => 10000); // Fallback
+            }
+        }
+        $plan_name = $wgr_status['plan'];
         
         // Get statistics
         global $wpdb;
@@ -29,6 +49,24 @@ class WGRANK_Dashboard {
             <?php WGRANK_Helper::render_header('WGRank', 'wgrank-multilingual'); ?>
             
             <div class="wgrank-content">
+                <?php if ($plan_name === 'Free'): ?>
+                <?php $is_exhausted = ($wgr_status['words_used'] >= $wgr_status['max_words']); ?>
+                <!-- Word Limit Notice -->
+                <div style="background: <?php echo $is_exhausted ? '#fef2f2' : '#fff'; ?>; border-left: 4px solid <?php echo $is_exhausted ? '#ef4444' : '#0284c7'; ?>; padding: 15px 20px; margin-bottom: 25px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); border-radius: 4px;">
+                    <h3 style="margin: 0 0 10px 0; color: <?php echo $is_exhausted ? '#b91c1c' : '#0369a1'; ?>; display: flex; align-items: center; gap: 8px;">
+                        <span class="dashicons dashicons-<?php echo $is_exhausted ? 'warning' : 'info'; ?>"></span> 
+                        <?php echo $is_exhausted ? 'Translation Limit Exhausted!' : 'Free Plan (10,000 Words Limit)'; ?>
+                    </h3>
+                    <p style="margin: 0; color: #334155; font-size: 14px;">
+                        <?php if ($is_exhausted): ?>
+                            Your website has used all <strong>10,000 free translated words</strong> and translations have been temporarily paused. To unlock unlimited words and premium SEO features, please <a href="https://wgrank.com/#pricing" target="_blank" style="color: #ef4444; font-weight: 600; text-decoration: underline;">upgrade your plan</a>.
+                        <?php else: ?>
+                            Free accounts are limited to <strong>10,000 translated words</strong>. You have used <strong><?php echo number_format($wgr_status['words_used']); ?></strong> words. To unlock unlimited words, please <a href="https://wgrank.com/#pricing" target="_blank" style="color: #0284c7; font-weight: 600; text-decoration: none;">upgrade your plan</a>.
+                        <?php endif; ?>
+                    </p>
+                </div>
+                <?php endif; ?>
+
                 <!-- Statistics Cards -->
                 <div class="wgrank-stats-grid">
                     <div class="wgrank-stat-box wgrank-stat-primary">

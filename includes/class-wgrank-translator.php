@@ -246,12 +246,9 @@ class WGRANK_Translator {
         
         $this->current_language = $language;
         
-        // NEW: Bypass server-side cache and translation for logged-in users.
-        // This prevents cookie issues, caching private data, and accidental logouts.
-        if (is_user_logged_in()) {
-            WGRANK_Helper::log("Translator: User logged in. Bypassing server translation for security.");
-            return;
-        }
+        // Logged-in users: skip cache (no-store) but still translate via TDN.
+        // We must NOT cache their pages as they may contain private data (cart, account info).
+        $is_logged_in_user = is_user_logged_in();
         
         // Check if language is enabled
         if (!$this->is_language_enabled($language)) {
@@ -286,8 +283,45 @@ class WGRANK_Translator {
         // Get current URL
         $current_url = $this->get_current_url();
         
-        // Check cache first
-        $cached_content = $this->get_cached_content($current_url, $language);
+        // Smart Query-String + Pagination Filter:
+        // Block TDN for URLs that create infinite variations or are bot-crawled deep pages.
+        $parsed_current = wp_parse_url($current_url);
+        $qs = isset($parsed_current['query']) ? $parsed_current['query'] : '';
+        $path_for_check = isset($parsed_current['path']) ? $parsed_current['path'] : '';
+        $is_junk_query = false;
+        
+        if (!empty($qs)) {
+            $qs_lower = strtolower($qs);
+            // Regex: catch any widget-style pagination like "12345_paged=", "93176_paged=", "94111_paged=" etc.
+            if (preg_match('/\d+_paged=/i', $qs)) {
+                $is_junk_query = true;
+            }
+            // Catch known filter/junk params (substring match)
+            if (!$is_junk_query) {
+                $junk_patterns = array('wlfilter=', 'brand_page=', 'filter_', 'pagespeed=', 'noscript', 'dflip=', 'woolentor_product_cat=', 'filter_pa_', 'filter_custom_', 'pagespec=', 'swoof=');
+                foreach ($junk_patterns as $pat) {
+                    if (strpos($qs_lower, strtolower($pat)) !== false) {
+                        $is_junk_query = true;
+                        break;
+                    }
+                }
+            }
+        }
+        
+        // Block deep pagination (page/N where N > 10) — only bots crawl this deep
+        if (!$is_junk_query && preg_match('#/page/([0-9]+)/?$#i', $path_for_check, $page_matches)) {
+            if ((int) $page_matches[1] > 10) {
+                $is_junk_query = true;
+            }
+        }
+        
+        if ($is_junk_query) {
+            WGRANK_Helper::log("Translator: Skipping TDN for junk/deep-paginated URL. JS fallback.");
+            return; // Fall through to JS translation
+        }
+        
+        // Check cache first (skip for logged-in users - their pages may have private data)
+        $cached_content = (!$is_logged_in_user) ? $this->get_cached_content($current_url, $language) : false;
         
         if ($cached_content) {
             WGRANK_Helper::log("Translator: Cache HIT.");
@@ -299,17 +333,32 @@ class WGRANK_Translator {
         
         WGRANK_Helper::log("Translator: Cache MISS. Calling Managed TDN.");
 
-        // Bots pe instant 503 - TDN se page ready nahi hai abhi
+        // Smart Bot Firewall: Protect TDN from aggressive crawlers
         $user_agent = isset($_SERVER['HTTP_USER_AGENT']) ? sanitize_text_field(wp_unslash($_SERVER['HTTP_USER_AGENT'])) : '';
-        $is_bot = preg_match('/(googlebot|bingbot|yandex|baiduspider|facebookexternalhit|twitterbot)/i', $user_agent);
-        if ($is_bot) {
-            WGRANK_Helper::log("Translator: Bot detected on un-cached page. 503 Retry-After.");
-            header('HTTP/1.1 503 Service Temporarily Unavailable');
-            header('Retry-After: 30');
-            exit('Service Temporarily Unavailable');
+        $ua = strtolower($user_agent);
+        
+        // 1. Is it a recognized Good Bot? (Google, Bing, etc.)
+        $is_good_bot = preg_match('/(googlebot|bingbot|yandex|baiduspider|facebookexternalhit|twitterbot|duckduckbot|slurp)/i', $ua);
+        
+        // 2. Is it a known Bad Bot or generic scraper?
+        $bad_bots = array('ahrefsbot', 'semrushbot', 'mj12bot', 'dotbot', 'petalbot', 'bytespider', 'amazonbot', 'dataforseobot', 'claudebot', 'gptbot', 'anthropic', 'pinterest', 'seznambot', 'megaindex', 'keysso', 'crawler', 'spider', 'scraper', 'python', 'curl', 'wget');
+        $is_bad_bot = false;
+        foreach ($bad_bots as $bot) {
+            if (strpos($ua, $bot) !== false) {
+                $is_bad_bot = true;
+                break;
+            }
+        }
+        
+        if ($is_bad_bot && !$is_good_bot) {
+            WGRANK_Helper::log("Translator: Aggressive Bot ($ua) blocked. 429 Too Many Requests.");
+            header('HTTP/1.1 429 Too Many Requests');
+            header('Retry-After: 3600');
+            exit('Too Many Requests. Rate limited by WGRank Bot Firewall.');
         }
 
         // Server cache bypass (LiteSpeed / Cloudflare)
+        // Always bypass for logged-in users; also bypass on cache miss so the next request can be cached
         if (!headers_sent()) {
             header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
             header('Pragma: no-cache');
@@ -317,7 +366,8 @@ class WGRANK_Translator {
         }
 
         // Try Managed TDN (server-side translation - no FOUC)
-        if ($this->translate_via_tdn($current_url, $language)) {
+        // Pass $is_logged_in_user so TDN skips saving result to cache for logged-in users
+        if ($this->translate_via_tdn($current_url, $language, $is_logged_in_user)) {
             exit;
         }
 
@@ -443,7 +493,7 @@ class WGRANK_Translator {
      * Translate page via self-hosted TDN server
      * Returns true if successful (caller should exit), false to fallback to JS
      */
-    private function translate_via_tdn($current_url, $language) {
+    private function translate_via_tdn($current_url, $language, $skip_cache = false) {
         if (!defined('WGRANK_TDN_URL')) {
             WGRANK_Helper::log("TDN: URL constant not defined.");
             return false;
@@ -451,11 +501,17 @@ class WGRANK_Translator {
 
         $tdn_url = WGRANK_TDN_URL;
 
-        // Build original URL (remove language prefix)
+        // Build original URL (remove language prefix), then STRIP query string.
+        // TDN always translates the base page. Query strings create infinite URL variations
+        // that can never be cached and overload TDN.
         $original_url = preg_replace('#/' . preg_quote($language, '#') . '(/|$)#', '$1', $current_url);
-        if (empty($original_url) || $original_url === home_url()) {
-            $original_url = home_url('/');
+        // Strip query string - send only the clean path to TDN
+        $original_parsed = wp_parse_url($original_url);
+        $original_url_clean = ($original_parsed['scheme'] ?? 'https') . '://' . ($original_parsed['host'] ?? '') . ($original_parsed['path'] ?? '/');
+        if (empty(trim($original_url_clean, '/')) || $original_url_clean === home_url() || $original_url_clean === home_url('/')) {
+            $original_url_clean = home_url('/');
         }
+        $original_url = $original_url_clean;
 
         // Call TDN API with Domain & License Key for Verification
         $site_domain = wp_parse_url(home_url(), PHP_URL_HOST);
@@ -514,10 +570,12 @@ class WGRANK_Translator {
         // NOTE: header names are case-insensitive; server sends lowercase
         $translation_status = strtolower(wp_remote_retrieve_header($response, 'X-WGR-Translation'));
 
-        // Save to file cache ONLY if translation was successful
-        if ($translation_status === 'success') {
+        // Save to file cache ONLY if translation was successful AND user is not logged in
+        if ($translation_status === 'success' && !$skip_cache) {
             $this->save_cache_file($current_url, $language, $html);
             WGRANK_Helper::log("TDN: Translation SUCCESS. Cache saved.");
+        } elseif ($skip_cache) {
+            WGRANK_Helper::log("TDN: Translation SUCCESS (Logged-in user). Serving live, NOT caching.");
         } else {
             WGRANK_Helper::log("TDN: Translation FAILED or partial (API Rate Limit). Serving live but NOT caching. Status: $translation_status");
         }

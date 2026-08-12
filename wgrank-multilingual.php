@@ -4,7 +4,7 @@
  * Plugin Name:       WGRank Translate – Fast & Indexable Multilingual Translation
  * Plugin URI:        https://wgrank.com/
  * Description:       Automatically translate your WordPress site into 100+ languages. Features advanced AI translation, separate SEO sitemaps for each language, automatic Hreflang tags, high-performance caching, and content exclusion controls. The professional multilingual SEO solution.
- * Version:           1.1.1
+ * Version:           1.1.2
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            AndyGuru
@@ -21,7 +21,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Define plugin constants
-define('WGRANK_VERSION', '1.1.1');
+define('WGRANK_VERSION', '1.1.2');
 define('WGRANK_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('WGRANK_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('WGRANK_PLUGIN_BASENAME', plugin_basename(__FILE__));
@@ -177,17 +177,28 @@ class WGRANK_Global_Rank {
      * Set default settings
      */
     private function set_default_settings() {
+        global $wpdb;
+        $table = $wpdb->prefix . 'wgrank_settings';
+        
+        // Safety check: make sure the table exists before querying it
+        if ($wpdb->get_var("SHOW TABLES LIKE '$table'") !== $table) { // phpcs:ignore
+            return;
+        }
+        
         $defaults = array(
             'enabled_languages' => json_encode(array()),
-            'source_language' => 'en',
-            'lang_href' => '1',
-            'canonical_tag' => '1',
-            'content_types' => json_encode(array('post', 'page')),
-            'tdn_enabled' => '1'
+            'source_language'   => 'en',
+            'lang_href'         => '1',
+            'canonical_tag'     => '1',
+            'content_types'     => json_encode(array('post', 'page')),
+            'tdn_enabled'       => '1',
         );
         
         foreach ($defaults as $key => $value) {
-            $this->update_setting($key, $value);
+            $exists = $wpdb->get_var($wpdb->prepare("SELECT COUNT(*) FROM $table WHERE setting_key = %s", $key)); // phpcs:ignore
+            if (!$exists) {
+                $this->update_setting($key, $value);
+            }
         }
     }
     

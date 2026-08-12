@@ -128,12 +128,28 @@ class WGRANK_Rewrite {
      * Update .htaccess file
      */
     public function update_htaccess() {
+        // Guard: Prevent recursive or duplicate calls within the same request.
+        // flush_rewrite_rules() can trigger update_option hooks which would call this again.
+        static $is_running = false;
+        if ($is_running) {
+            return;
+        }
+        $is_running = true;
+
+        // Only run htaccess updates from the admin area or WP-CLI
+        // This prevents frontend performance issues if third-party plugins erroneously flush rules on every page load
+        if (!is_admin() && !defined('WP_CLI')) {
+            $is_running = false;
+            return;
+        }
+        
         $htaccess_file = ABSPATH . '.htaccess';
         
         WGRANK_Helper::log("Update Htaccess triggered.");
         
         if (!file_exists($htaccess_file) || !is_writable($htaccess_file)) { // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_is_writable
             WGRANK_Helper::log("Error: htaccess not found or not writable.");
+            $is_running = false;
             return;
         }
         
@@ -146,6 +162,14 @@ class WGRANK_Rewrite {
             $htaccess_content
         );
         $htaccess_content = preg_replace('/# END WGRank\s*/i', '', $htaccess_content);
+        
+        // Remove old WP Global Rank legacy rules
+        $htaccess_content = preg_replace(
+            '/# BEGIN WP Global Rank.*?(?=# BEGIN WGRank|# BEGIN WordPress|# BEGIN WGRANK_CACHE|$)/is',
+            '',
+            $htaccess_content
+        );
+        $htaccess_content = preg_replace('/# END WP Global Rank\s*/i', '', $htaccess_content);
         
         // Remove the old conflicting WP_Translation_Cacher rules if they exist
         $htaccess_content = preg_replace(
@@ -160,6 +184,7 @@ class WGRANK_Rewrite {
         if (empty($enabled_languages)) {
             file_put_contents($htaccess_file, trim($htaccess_content)); // phpcs:ignore PluginCheck.CodeAnalysis.WriteFile.ABSPATHDetected
             WGRANK_Helper::log("No languages, cleared rules.");
+            $is_running = false;
             return;
         }
         
@@ -233,6 +258,8 @@ class WGRANK_Rewrite {
             flush_rewrite_rules();
             WGRANK_Helper::log("Rewrite rules flushed with new settings.");
         }
+        
+        $is_running = false;
     }
     
     /**
