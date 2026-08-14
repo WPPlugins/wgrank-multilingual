@@ -31,7 +31,7 @@ class WGRANK_Helper {
             ),
 
             'wgrank-cache' => array(
-                'title' => 'Cache',
+                'title' => 'Translations',
                 'icon' => 'dashicons-database'
             ),
             'wgrank-advanced' => array(

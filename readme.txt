@@ -4,7 +4,7 @@ Donate link: https://wgrank.com/
 Tags: translation, multilingual, seo, language, gtranslate
 Requires at least: 5.8
 Tested up to: 7.0
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 Requires PHP: 7.4
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
@@ -153,6 +153,10 @@ No! WGRank Translate is completely "Plug & Play". Unlike other translation plugi
 5. Settings configuration for SEO tags (hreflang, canonical) and switcher customization.
 
 == Changelog ==
+
+= 1.1.3 =
+* Feature: Added Word Limit Tracking and visually enhanced Notification in the Dashboard for Free Tier users.
+* Tweak: Renamed "Cache" tab to "Translations" in the WP Admin UI for better clarity.
 
 = 1.1.2 =
 * Security & Performance: Improved Smart URL filtering and deep pagination protection to reduce unnecessary TDN requests and bot traffic.
