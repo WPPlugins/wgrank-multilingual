@@ -82,12 +82,22 @@ class WGRANK_Translator {
 
         $lang = get_query_var('wgrank_lang');
         
-        if (!$lang) {
+        global $wpdb;
+        $table_settings = $wpdb->prefix . 'wgrank_settings';
+        $excluded_words_raw = $wpdb->get_var($wpdb->prepare(
+             "SELECT setting_value FROM $table_settings WHERE setting_key = %s",
+             'excluded_words'
+        ));
+
+        // Return early if not translating AND no exclusions
+        if (!$lang && empty($excluded_words_raw)) {
             return $template;
         }
 
         // DEBUG: Verify if WP is reaching this code
-        header('X-WGR-Debug: language-' . esc_attr($lang));
+        if ($lang) {
+            header('X-WGR-Debug: language-' . esc_attr($lang));
+        }
         
         ob_start();
         // Load the template in the global scope
@@ -160,15 +170,48 @@ class WGRANK_Translator {
      */
     public function rewrite_all_html($html) {
         $lang = get_query_var('wgrank_lang');
-        if (!$lang) return $html;
         
-        $site_url = home_url();
-        $html = preg_replace('/(<html[^>]*)lang=[\'"][a-zA-Z\-]+[\'"]([^>]*>)/i', '$1lang="' . esc_attr($lang) . '"$2', $html);
+        if ($lang) {
+            $site_url = home_url();
+            $html = preg_replace('/(<html[^>]*)lang=[\'"][a-zA-Z\-]+[\'"]([^>]*>)/i', '$1lang="' . esc_attr($lang) . '"$2', $html);
+            
+            $html = preg_replace_callback('/<a\s+([^>]*href=["\'])([^"\']+)(["\'][^>]*)>/i', function($matches) use ($site_url, $lang) {
+                $url = $this->rewrite_url($matches[2], $lang, $site_url);
+                return '<a ' . $matches[1] . $url . $matches[3] . '>';
+            }, $html);
+        }
+
+        global $wpdb;
+        $table_settings = $wpdb->prefix . 'wgrank_settings';
+        $excluded_words_raw = $wpdb->get_var($wpdb->prepare(
+             "SELECT setting_value FROM $table_settings WHERE setting_key = %s",
+             'excluded_words'
+        ));
         
-        $html = preg_replace_callback('/<a\s+([^>]*href=["\'])([^"\']+)(["\'][^>]*)>/i', function($matches) use ($site_url, $lang) {
-            $url = $this->rewrite_url($matches[2], $lang, $site_url);
-            return '<a ' . $matches[1] . $url . $matches[3] . '>';
-        }, $html);
+        if (!empty($excluded_words_raw)) {
+            $words = array_map('trim', explode(',', $excluded_words_raw));
+            $words = array_filter($words);
+            
+            if (!empty($words)) {
+                usort($words, function($a, $b) {
+                    return mb_strlen($b) - mb_strlen($a);
+                });
+                
+                $escaped_words = array_map(function($w) { return preg_quote($w, '/'); }, $words);
+                $pattern = '/(?<![\p{L}\p{N}])(' . implode('|', $escaped_words) . ')(?![\p{L}\p{N}])/iu';
+                
+                $html = preg_replace_callback(
+                    '/(<script\b[^>]*>.*?<\/script>|<style\b[^>]*>.*?<\/style>|<textarea\b[^>]*>.*?<\/textarea>|<title\b[^>]*>.*?<\/title>|<[^>]*>)|([^<]+)/is',
+                    function($m) use ($pattern) {
+                        if (!empty($m[1])) {
+                            return $m[1];
+                        }
+                        return preg_replace($pattern, '<span class="notranslate" translate="no">$0</span>', $m[2]);
+                    },
+                    $html
+                );
+            }
+        }
 
         return $html;
     }

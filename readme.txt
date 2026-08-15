@@ -4,7 +4,7 @@ Donate link: https://wgrank.com/
 Tags: translation, multilingual, seo, language, gtranslate
 Requires at least: 5.8
 Tested up to: 7.0
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 Requires PHP: 7.4
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
@@ -153,6 +153,10 @@ No! WGRank Translate is completely "Plug & Play". Unlike other translation plugi
 5. Settings configuration for SEO tags (hreflang, canonical) and switcher customization.
 
 == Changelog ==
+
+= 1.1.4 =
+* Feature: Added Translation Exclusions setting. Users can now specify exact words or phrases (like Brand names, Product categories) to exclude from translation.
+* Performance: Exclusion logic uses a lightweight, safe regex engine that does not impact server loading speeds.
 
 = 1.1.3 =
 * Feature: Added Word Limit Tracking and visually enhanced Notification in the Dashboard for Free Tier users.

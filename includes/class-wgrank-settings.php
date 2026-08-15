@@ -144,6 +144,18 @@ class WGRANK_Settings {
                         </tr>
                     </table>
                     
+                    <h2>Exclusion Settings</h2>
+                    <table class="form-table wgrank-form-table">
+                        <tr>
+                            <th scope="row">Exclude Words / Text from Translation</th>
+                            <td>
+                                <?php $excluded_words = isset($settings['excluded_words']) ? $settings['excluded_words'] : ''; ?>
+                                <textarea name="excluded_words" class="large-text" rows="3" placeholder="BrandName, John Doe, New York"><?php echo esc_textarea($excluded_words); ?></textarea>
+                                <p class="description">Enter a comma-separated list of exact words or phrases you do not want to be translated.</p>
+                            </td>
+                        </tr>
+                    </table>
+
                     <h2>Enable/Disable Languages</h2>
                     
                     <div class="wgrank-language-controls">
@@ -251,6 +263,10 @@ class WGRANK_Settings {
 
         $switcher_menu = isset($_POST['switcher_menu']) ? '1' : '0';
         $wpdb->replace($table, array('setting_key' => 'switcher_menu', 'setting_value' => $switcher_menu), array('%s', '%s'));
+
+        // Save Excluded Words
+        $excluded_words = isset($_POST['excluded_words']) ? sanitize_textarea_field(wp_unslash($_POST['excluded_words'])) : ''; // phpcs:ignore WordPress.Security
+        $wpdb->replace($table, array('setting_key' => 'excluded_words', 'setting_value' => $excluded_words), array('%s', '%s'));
 
         // Save Enabled Languages
         $enabled_languages = isset($_POST['enabled_languages']) ? array_map('sanitize_text_field', wp_unslash($_POST['enabled_languages'])) : array();
