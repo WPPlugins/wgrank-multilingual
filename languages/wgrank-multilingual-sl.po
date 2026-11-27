@@ -1,0 +1,477 @@
+# Copyright (C) 2026 WGRank
+# This file is distributed under the same license as the WGRank Multilingual plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WGRank Multilingual 1.1.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wgrank-multilingual\n"
+"POT-Creation-Date: 2026-08-16 18:29:21+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: sl <LL@li.org>\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: D:/wgrank-multilingual/trunk/wgrank-multilingual.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Settings"
+msgstr "nastavitve"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug settings saved!"
+msgstr "Nastavitve odpravljanja napak so shranjene!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug log cleared!"
+msgstr "Dnevnik odpravljanja napak počiščen!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Advanced"
+msgstr "Napredno"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Logging"
+msgstr "Beleženje odpravljanja napak"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"%sEnable Debug Logging%s - Writes activity logs to a text file for "
+"troubleshooting."
+msgstr ""
+"%sOmogoči beleženje odpravljanja napak%s - Zapisuje dnevnike dejavnosti v "
+"besedilno datoteko za odpravljanje težav."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Save Debug Settings"
+msgstr "Shrani nastavitve odpravljanja napak"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Log Viewer"
+msgstr "Pregledovalnik dnevnika odpravljanja napak"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Log file is empty or does not exist."
+msgstr "Dnevniška datoteka je prazna ali ne obstaja."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Writes activity logs to a text file for troubleshooting."
+msgstr ""
+"Zapisuje dnevnike dejavnosti v besedilno datoteko za odpravljanje težav."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Open Raw File"
+msgstr "Odprite datoteko Raw"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Log File"
+msgstr "Počisti dnevniško datoteko"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"Use these options to clean up plugin data. %sWarning:%s These actions cannot"
+" be undone."
+msgstr ""
+"Uporabite te možnosti za čiščenje podatkov vtičnika. %sOpozorilo:%s Teh "
+"dejanj ni mogoče razveljaviti."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Cache"
+msgstr "Počisti predpomnilnik"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove all cached translated pages from the database."
+msgstr "Odstranite vse predpomnjene prevedene strani iz baze podatkov."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to clear all cache?"
+msgstr "Ali ste prepričani, da želite počistiti ves predpomnilnik?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove Sitemaps"
+msgstr "Odstranite zemljevide spletnih mest"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Delete all generated sitemap files."
+msgstr "Izbrišite vse ustvarjene datoteke zemljevidov spletnih mest."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove all sitemaps?"
+msgstr ""
+"Ali ste prepričani, da želite odstraniti vse zemljevide spletnih mest?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove .htaccess Rules"
+msgstr "Odstranite pravila .htaccess"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove WGRank rewrite rules from .htaccess file."
+msgstr "Odstranite pravila prepisovanja WGRank iz datoteke .htaccess."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove .htaccess rules?"
+msgstr "Ali ste prepričani, da želite odstraniti pravila .htaccess?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Cache cleared successfully!"
+msgstr "Predpomnilnik je uspešno počiščen!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Sitemaps removed successfully!"
+msgstr "Zemljevidi spletnih mest so bili uspešno odstranjeni!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ".htaccess rules removed successfully!"
+msgstr "Pravila .htaccess so uspešno odstranjena!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Security check failed."
+msgstr "Varnostni pregled ni uspel."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Translations"
+msgstr "Prevodi"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Total Translated Pages"
+msgstr "Skupno število prevedenih strani"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Storage Size"
+msgstr "Velikost shranjevanja"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Are you sure you want to clear all translated pages?"
+msgstr "Ali ste prepričani, da želite počistiti vse prevedene strani?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Clear Translated Pages"
+msgstr "Počisti prevedene strani"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Translated Pages"
+msgstr "Prevedene strani"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "URL"
+msgstr "URL "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Language"
+msgstr "Jezik"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Created"
+msgstr "Ustvarjeno"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Actions"
+msgstr "Dejanja"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete this cache entry?"
+msgstr "Želite izbrisati ta vnos v predpomnilnik?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete"
+msgstr "Izbriši"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "No cached pages found."
+msgstr "Predpomnjenih strani ni bilo mogoče najti."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "WGRank"
+msgstr "WGRank "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Translation Limit Exhausted!"
+msgstr "Omejitev prevodov je porabljena!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Free Tier (10,000 Words Limit)"
+msgstr "Brezplačna stopnja (omejitev 10.000 besed)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Your website has used all %s10,000 free translated words%s and translations "
+"have been temporarily paused. To unlock unlimited words and premium SEO "
+"features, please %supgrade your plan%s."
+msgstr ""
+"Vaše spletno mesto je uporabilo vseh %s10.000 brezplačnih prevedenih besed%s"
+" in prevodi so bili začasno zaustavljeni. Če želite odkleniti neomejeno "
+"število besed in vrhunske funkcije SEO, %s nadgradite svoj načrt%s."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Free accounts are limited to %s10,000 translated words%s. You have used "
+"%s%s%s words. To unlock unlimited words, please %supgrade your plan%s."
+msgstr ""
+"Brezplačni računi so omejeni na %s10.000 prevedenih besed%s. Uporabili ste "
+"%s%s%s besed. Če želite odkleniti neomejeno število besed, %s nadgradite "
+"svoj načrt%s."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Active Languages"
+msgstr "Aktivni jeziki"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Cached Pages"
+msgstr "Predpomnjene strani"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Plugin Version"
+msgstr "Različica vtičnika"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "No Languages Enabled Yet"
+msgstr "Noben jezik še ni omogočen"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Get started by enabling languages for your website translation."
+msgstr "Začnite tako, da omogočite jezike za prevod vašega spletnega mesta."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Go to Settings"
+msgstr "Pojdite v Nastavitve"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Enabled Languages"
+msgstr "Omogočeni jeziki"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Manage Languages"
+msgstr "Upravljanje jezikov"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Visit Site"
+msgstr "Obiščite spletno mesto"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Dashboard"
+msgstr "Nadzorna plošča"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap"
+msgstr "Zemljevid spletnega mesta"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enable Google Fonts and Google Translate widgets on frontend (Required for "
+"visual translation but sends external requests to Google. Disabled by "
+"default for privacy compliance)."
+msgstr ""
+"Omogoči pripomočke Google Fonts in Google Translate na sprednji strani "
+"(potrebno za vizualno prevajanje, vendar pošilja zunanje zahteve Googlu. "
+"Privzeto onemogočeno zaradi skladnosti z zasebnostjo)."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Source Language"
+msgstr "Izvorni jezik"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select the original language of your website content."
+msgstr "Izberite izvirni jezik vsebine vašega spletnega mesta."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Lang Href"
+msgstr "Lang Href "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable hreflang tags"
+msgstr "Omogoči oznake hreflang"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add hreflang tags to help search engines understand language versions."
+msgstr ""
+"Dodajte oznake hreflang, da bodo iskalniki lažje razumeli jezikovne "
+"različice."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Canonical Tag"
+msgstr "Canonical Tag "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable canonical tags"
+msgstr "Omogoči kanonične oznake"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add canonical tags for translated pages."
+msgstr "Dodajte kanonične oznake za prevedene strani."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Switcher Settings"
+msgstr "Nastavitve preklopnika jezikov"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable Switcher"
+msgstr "Omogoči preklopnik"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable worldwide language switcher"
+msgstr "Omogoči svetovni preklop med jeziki"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Globally enable/disable the language switcher features."
+msgstr "Globalno omogočite/onemogočite funkcije preklopa jezikov."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Display Style"
+msgstr "Slog prikaza"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag + Language Name"
+msgstr "Zastava + ime jezika"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag Only"
+msgstr "Samo zastava"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Name Only"
+msgstr "Samo ime jezika"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Button"
+msgstr "Plavajoči gumb"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Show floating button in corner"
+msgstr "Pokaži plavajoči gumb v kotu"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Displays a fixed-position switcher that stays visible while scrolling."
+msgstr ""
+"Prikaže preklopnik s fiksnim položajem, ki ostane viden med pomikanjem."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Position"
+msgstr "Lebdeči položaj"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Right"
+msgstr "Spodaj desno"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Left"
+msgstr "Spodaj levo"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Right"
+msgstr "Zgoraj desno"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Left"
+msgstr "Zgoraj levo"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Menu Integration"
+msgstr "Integracija menija"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add to primary navigation menu"
+msgstr "Dodaj v primarni navigacijski meni"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Automatically append the switcher to your site's main navigation menus."
+msgstr ""
+"Samodejno dodajte preklopnik v glavne navigacijske menije vašega spletnega "
+"mesta."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclusion Settings"
+msgstr "Nastavitve izključitve"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclude Words / Text from Translation"
+msgstr "Izključi besede / besedilo iz prevoda"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "BrandName, John Doe, New York"
+msgstr "BrandName, John Doe, New York "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enter a comma-separated list of exact words or phrases you do not want to be"
+" translated."
+msgstr ""
+"Vnesite z vejicami ločen seznam natančnih besed ali besednih zvez, za katere"
+" ne želite, da se prevedejo."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable/Disable Languages"
+msgstr "Omogoči/onemogoči jezike"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Search languages..."
+msgstr "Iskanje jezikov ..."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select All"
+msgstr "Izberite Vse"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Deselect All"
+msgstr "Prekliči izbiro vseh"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Save Settings"
+msgstr "Shrani nastavitve"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "No languages enabled. Please enable languages in %sSettings%s."
+msgstr "Noben jezik ni omogočen. Omogočite jezike v %sNastavitve%s."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generate Sitemaps"
+msgstr "Ustvarite zemljevide spletnih mest"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generated Sitemaps"
+msgstr "Ustvarjeni zemljevidi spletnih mest"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Parent Sitemap"
+msgstr "Nadrejeni zemljevid spletnega mesta"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "View"
+msgstr "Pogled"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Child Sitemaps (Language-specific)"
+msgstr "Podrejeni zemljevidi spletnih mest (odvisno od jezika)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap URL"
+msgstr "URL zemljevida spletnega mesta"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemaps generated successfully!"
+msgstr "Zemljevidi spletnih mest uspešno ustvarjeni!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "WGR Language Switcher"
+msgstr "Preklopnik jezikov WGR"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "Displays a language switcher dropdown."
+msgstr "Prikaže spustni meni za preklop jezikov."
+
+msgid "Excluded HTML Tags / CSS Classes"
+msgstr "Izključene oznake HTML/razredi CSS"
+
+msgid ""
+"Enter a comma-separated list of HTML tags (e.g. strong), CSS classes (e.g. "
+".username), or IDs (e.g. #profile) to exclude them from translation."
+msgstr ""
+"Vnesite z vejicami ločen seznam oznak HTML (npr. Strong), razredov CSS (npr."
+" .username) ali ID-jev (npr. #profile), da jih izključite iz prevoda."

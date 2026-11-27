@@ -1,0 +1,476 @@
+# Copyright (C) 2026 WGRank
+# This file is distributed under the same license as the WGRank Multilingual plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WGRank Multilingual 1.1.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wgrank-multilingual\n"
+"POT-Creation-Date: 2026-08-16 18:29:21+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: mt <LL@li.org>\n"
+"Language: mt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: D:/wgrank-multilingual/trunk/wgrank-multilingual.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Settings"
+msgstr "Settings"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug settings saved!"
+msgstr "Issettjar tad-debug issejvjat!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug log cleared!"
+msgstr "Log tad-debug ikklerjat!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Advanced"
+msgstr "Avvanzat"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Logging"
+msgstr "Debug Logging "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"%sEnable Debug Logging%s - Writes activity logs to a text file for "
+"troubleshooting."
+msgstr ""
+"%sEnable Debug Logging%s - Jikteb reġistri tal-attività f'fajl ta' test biex"
+" issolvi l-problemi."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Save Debug Settings"
+msgstr "Save Debug Settings "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Log Viewer"
+msgstr "Iddebug Log Viewer"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Log file is empty or does not exist."
+msgstr "Log file huwa vojt jew ma jeżistix."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Writes activity logs to a text file for troubleshooting."
+msgstr "Jikteb zkuk tal-attività f'fajl test biex issolvi l-problemi."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Open Raw File"
+msgstr "Iftaħ Fajl mhux ipproċessat"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Log File"
+msgstr "Ċar Log File"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"Use these options to clean up plugin data. %sWarning:%s These actions cannot"
+" be undone."
+msgstr ""
+"Uża dawn l-għażliet biex tnaddaf id-dejta tal-plugin. %sTwissija:%s Dawn "
+"l-azzjonijiet ma jistgħux jitneħħew."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Cache"
+msgstr "Ċar Cache"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove all cached translated pages from the database."
+msgstr "Neħħi l-paġni kollha tradotti fil-cache mid-database."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to clear all cache?"
+msgstr "Int żgur li trid tneħħi l-cache kollha?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove Sitemaps"
+msgstr "Neħħi Sitemaps"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Delete all generated sitemap files."
+msgstr "Ħassar il-fajls kollha tal-map tas-sit iġġenerat."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove all sitemaps?"
+msgstr "Int żgur li trid tneħħi l-mapep tas-sit kollha?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove .htaccess Rules"
+msgstr "Neħħi r-Regoli .htaccess"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove WGRank rewrite rules from .htaccess file."
+msgstr "Neħħi r-regoli tal-kitba mill-ġdid WGRank mill-fajl .htaccess."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove .htaccess rules?"
+msgstr "Int żgur li trid tneħħi r-regoli .htaccess?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Cache cleared successfully!"
+msgstr "Il-cache tnaddaf b'suċċess!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Sitemaps removed successfully!"
+msgstr "Sitemaps imneħħija b'suċċess!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ".htaccess rules removed successfully!"
+msgstr "Ir-regoli .htaccess tneħħew b'suċċess!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Security check failed."
+msgstr "Il-kontroll tas-sigurtà falla."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Translations"
+msgstr "Traduzzjonijiet"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Total Translated Pages"
+msgstr "Total ta' Paġni tradotti"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Storage Size"
+msgstr "Daqs tal-Ħażna"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Are you sure you want to clear all translated pages?"
+msgstr "Int żgur li trid tneħħi l-paġni tradotti kollha?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Clear Translated Pages"
+msgstr "Paġni Tradotti ċari"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Translated Pages"
+msgstr "Paġni tradotti"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "URL"
+msgstr "URL "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Language"
+msgstr "Lingwa"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Created"
+msgstr "Maħluq"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Actions"
+msgstr "Azzjonijiet"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete this cache entry?"
+msgstr "Tħassar din l-entrata tal-cache?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete"
+msgstr "Ħassar"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "No cached pages found."
+msgstr "Ma nstabet l-ebda paġni fil-cache."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "WGRank"
+msgstr "WGRank "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Translation Limit Exhausted!"
+msgstr "Limitu tat-Traduzzjoni Eżawrit!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Free Tier (10,000 Words Limit)"
+msgstr "Livell Ħieles (Limitu ta' 10,000 Kelma)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Your website has used all %s10,000 free translated words%s and translations "
+"have been temporarily paused. To unlock unlimited words and premium SEO "
+"features, please %supgrade your plan%s."
+msgstr ""
+"Il-websajt tiegħek uża %s10,000 kelma kollha tradotta b'xejn%s u "
+"t-traduzzjonijiet twaqqfu temporanjament. Biex tiftaħ kliem illimitat u "
+"karatteristiċi premium ta' SEO, jekk jogħġbok %upgrade l-pjan tiegħek%s."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Free accounts are limited to %s10,000 translated words%s. You have used "
+"%s%s%s words. To unlock unlimited words, please %supgrade your plan%s."
+msgstr ""
+"Il-kontijiet b'xejn huma limitati għal %s10,000 kelma tradotta%s. Int użajt "
+"%s%s%s kliem. Biex nisfruttaw kliem illimitat, jekk jogħġbok %upgrade l-pjan"
+" tiegħek%s."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Active Languages"
+msgstr "Lingwi Attivi"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Cached Pages"
+msgstr "Paġni Cached"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Plugin Version"
+msgstr "Verżjoni Plugin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "No Languages Enabled Yet"
+msgstr "S'issa M'hemmx Lingwi Ippermettiet"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Get started by enabling languages for your website translation."
+msgstr "Ibda billi ppermetti lingwi għat-traduzzjoni tal-websajt tiegħek."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Go to Settings"
+msgstr "Mur fil-Settings"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Enabled Languages"
+msgstr "Lingwi Attivati"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Manage Languages"
+msgstr "Immaniġġja l-Lingwi"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Visit Site"
+msgstr "Żur is-Sit"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap"
+msgstr "Mappa tas-sit"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enable Google Fonts and Google Translate widgets on frontend (Required for "
+"visual translation but sends external requests to Google. Disabled by "
+"default for privacy compliance)."
+msgstr ""
+"Ippermetti Google Fonts u Google Translate widgets fuq il-frontend (Meħtieġa"
+" għal traduzzjoni viżwali iżda tibgħat talbiet esterni lil Google. "
+"Diżattivat awtomatikament għall-konformità tal-privatezza)."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Source Language"
+msgstr "Lingwa Sors"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select the original language of your website content."
+msgstr "Agħżel il-lingwa oriġinali tal-kontenut tal-websajt tiegħek."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Lang Href"
+msgstr "Lang Href "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable hreflang tags"
+msgstr "Ippermetti tags hreflang"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add hreflang tags to help search engines understand language versions."
+msgstr ""
+"Żid tags hreflang biex tgħin lill-magni tat-tiftix jifhmu l-verżjonijiet "
+"tal-lingwa."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Canonical Tag"
+msgstr "Tag Kanoniku"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable canonical tags"
+msgstr "Ippermetti tags kanoniċi"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add canonical tags for translated pages."
+msgstr "Żid tags kanoniċi għal paġni tradotti."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Switcher Settings"
+msgstr "Settings tal-Iswiċċ tal-Lingwa"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable Switcher"
+msgstr "Ippermetti Switcher"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable worldwide language switcher"
+msgstr "Ippermetti swiċċjar tal-lingwa madwar id-dinja"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Globally enable/disable the language switcher features."
+msgstr ""
+"Jippermettu/itwaqqaf globalment il-karatteristiċi tal-iswiċċjar tal-lingwa."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Display Style"
+msgstr "Stil tal-Wiri"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag + Language Name"
+msgstr "Bandiera + Isem tal-Lingwa"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag Only"
+msgstr "Bandiera Biss"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Name Only"
+msgstr "Isem tal-Lingwa Biss"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Button"
+msgstr "Buttuna f'wiċċ l-ilma"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Show floating button in corner"
+msgstr "Uri buttuna f'wiċċ l-ilma fil-kantuniera"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Displays a fixed-position switcher that stays visible while scrolling."
+msgstr ""
+"Juri switcher f'pożizzjoni fissa li jibqa' viżibbli waqt li tiskrollja."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Position"
+msgstr "Pożizzjoni f'wiċċ l-ilma"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Right"
+msgstr "Tal-qiegħ Dritt"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Left"
+msgstr "T'isfel Xellug"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Right"
+msgstr "Fuq Lemin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Left"
+msgstr "Fuq Xellug"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Menu Integration"
+msgstr "Integrazzjoni tal-menu"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add to primary navigation menu"
+msgstr "Żid mal-menu primarju tan-navigazzjoni"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Automatically append the switcher to your site's main navigation menus."
+msgstr ""
+"Ehmeż awtomatikament is-switcher mal-menus prinċipali tan-navigazzjoni tas-"
+"sit tiegħek."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclusion Settings"
+msgstr "Settings ta' Esklużjoni"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclude Words / Text from Translation"
+msgstr "Eskludi Kliem / Test mit-Traduzzjoni"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "BrandName, John Doe, New York"
+msgstr "BrandName, John Doe, New York "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enter a comma-separated list of exact words or phrases you do not want to be"
+" translated."
+msgstr ""
+"Daħħal lista separata b'virgola ta' kliem jew frażijiet eżatti li ma tridx "
+"tiġi tradotta."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable/Disable Languages"
+msgstr "Ippermetti/Iżżeb il-Lingwi"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Search languages..."
+msgstr "Fittex lingwi..."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select All"
+msgstr "Agħżel Kollha"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Deselect All"
+msgstr "Agħżel Kollha"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Save Settings"
+msgstr "Ħlief Settings"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "No languages enabled. Please enable languages in %sSettings%s."
+msgstr "Ebda lingwa attivata. Jekk jogħġbok attiva l-lingwi f'%sSettings%s."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generate Sitemaps"
+msgstr "Iġġenera Sitemaps"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generated Sitemaps"
+msgstr "Sitemaps Ġġenerati"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Parent Sitemap"
+msgstr "Mappa tas-sit ġenitur"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "View"
+msgstr "Ara"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Child Sitemaps (Language-specific)"
+msgstr "Mapep tas-sit tat-tfal (speċifiċi għal-Lingwa)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap URL"
+msgstr "URL tal-mappa tas-sit"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemaps generated successfully!"
+msgstr "Sitemaps iġġenerati b'suċċess!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "WGR Language Switcher"
+msgstr "Swiċċjar tal-Lingwa WGR"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "Displays a language switcher dropdown."
+msgstr "Juri dropdown tal-iswiċċjar tal-lingwa."
+
+msgid "Excluded HTML Tags / CSS Classes"
+msgstr "Esklużi HTML Tags / Klassijiet CSS"
+
+msgid ""
+"Enter a comma-separated list of HTML tags (e.g. strong), CSS classes (e.g. "
+".username), or IDs (e.g. #profile) to exclude them from translation."
+msgstr ""
+"Daħħal lista separata b'virgola ta' tags HTML (eż. qawwija), klassijiet CSS "
+"(eż. .username), jew IDs (eż. #profile) biex teskludihom mit-traduzzjoni."

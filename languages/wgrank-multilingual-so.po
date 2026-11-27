@@ -1,0 +1,477 @@
+# Copyright (C) 2026 WGRank
+# This file is distributed under the same license as the WGRank Multilingual plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WGRank Multilingual 1.1.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wgrank-multilingual\n"
+"POT-Creation-Date: 2026-08-16 18:29:21+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: so <LL@li.org>\n"
+"Language: so\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: D:/wgrank-multilingual/trunk/wgrank-multilingual.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Settings"
+msgstr "Dejinta"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug settings saved!"
+msgstr "Dejinta cilladaha waa la keydiyay!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug log cleared!"
+msgstr "Diiwaanka cilladaha waa la tirtiray!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Advanced"
+msgstr "Sareeye"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Logging"
+msgstr "Dejinta Qalitaanka"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"%sEnable Debug Logging%s - Writes activity logs to a text file for "
+"troubleshooting."
+msgstr ""
+"%sEnable Debug Logging%s - Waxay ku qortaa diiwaanka hawlaha faylka qoraalka"
+" ee cilad-baadhista."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Save Debug Settings"
+msgstr "Keydi Settings Debug"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Log Viewer"
+msgstr "Daawaha Gelitaanka Ciribtirka"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Log file is empty or does not exist."
+msgstr "Galka galku wuu maran yahay ama ma jiro."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Writes activity logs to a text file for troubleshooting."
+msgstr ""
+"Wuxuu ku qoraa diiwaannada hawlaha faylka qoraalka si loo xalliyo "
+"dhibaatada."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Open Raw File"
+msgstr "Fur faylka ceeriin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Log File"
+msgstr "Nadiifi File Log"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"Use these options to clean up plugin data. %sWarning:%s These actions cannot"
+" be undone."
+msgstr ""
+"Isticmaal fursadahan si aad u nadiifiso xogta plugin %s Digniin: %s "
+"Ficiladaan dib looma noqon karo."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Cache"
+msgstr "Nadiifi Cache"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove all cached translated pages from the database."
+msgstr "Ka saar dhammaan boggaga la turjumay ee kaydsan kaydka xogta"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to clear all cache?"
+msgstr "Ma hubtaa inaad doonayso inaad tirtirto dhammaan kaydka?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove Sitemaps"
+msgstr "Ka saar khariidadaha bogga"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Delete all generated sitemap files."
+msgstr "Tirtir dhammaan faylalka khariidadda goobta ee la sameeyay"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove all sitemaps?"
+msgstr "Ma hubtaa inaad rabto inaad ka saarto dhammaan khariidadaha goobta?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove .htaccess Rules"
+msgstr "Ka saar .htaccess Xeerarka"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove WGRank rewrite rules from .htaccess file."
+msgstr "Ka saar xeerarka dib u qor WGrank faylka .htaccess."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove .htaccess rules?"
+msgstr "Ma hubtaa inaad rabto inaad meesha ka saarto sharciyada .htaccess?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Cache cleared successfully!"
+msgstr "Cache si guul leh ayaa loo nadiifiyay!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Sitemaps removed successfully!"
+msgstr "Khariidadaha goobta ayaa si guul leh meesha looga saaray!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ".htaccess rules removed successfully!"
+msgstr ".htaccess xeerarka ayaa meesha laga saaray si guul leh!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Security check failed."
+msgstr "Hubinta amniga ayaa guuldareystay."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Translations"
+msgstr "Turjumaada"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Total Translated Pages"
+msgstr "Wadarta boggaga la turjumay"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Storage Size"
+msgstr "Baaxadda Kaydinta"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Are you sure you want to clear all translated pages?"
+msgstr "Ma hubtaa inaad doonayso inaad tirtirto dhammaan boggaga la turjumay?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Clear Translated Pages"
+msgstr "Nadiifi boggaga la turjumay"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Translated Pages"
+msgstr "Bogagga la turjumay"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "URL"
+msgstr "URL "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Language"
+msgstr "Luuqad"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Created"
+msgstr "Abuuray"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Actions"
+msgstr "Ficilada"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete this cache entry?"
+msgstr "Ma tirtirtaa gelitaan khasnaddan?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete"
+msgstr "Tirtir"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "No cached pages found."
+msgstr "Lama helin bogag kaydsan"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "WGRank"
+msgstr "WGrank"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Translation Limit Exhausted!"
+msgstr "Xadka Turjumaada waa daalay!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Free Tier (10,000 Words Limit)"
+msgstr "Heerarka Bilaashka ah (10,000 Erayada xaddidan)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Your website has used all %s10,000 free translated words%s and translations "
+"have been temporarily paused. To unlock unlimited words and premium SEO "
+"features, please %supgrade your plan%s."
+msgstr ""
+"Mareegahaagu waxa uu isticmaalay dhammaan %s10,000 ee ereyada la turjumay ee"
+" bilaashka ah %s , turjumaadahana si ku meel gaadh ah ayaa loo hakiyay. Si "
+"aad u furto ereyo aan xadidnayn iyo sifooyinka SEO ee qiimaha leh, fadlan "
+"%kor u qaad qorshahaaga%s."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Free accounts are limited to %s10,000 translated words%s. You have used "
+"%s%s%s words. To unlock unlimited words, please %supgrade your plan%s."
+msgstr ""
+"Xisaabaadka bilaashka ah waxay ku xaddidan yihiin %s10,000 erayada la "
+"turjumay %s. Waxaad isticmaashay %s%s%s erayada Si loo furo ereyo aan "
+"xadidnayn, fadlan %kor u qaad qorshahaaga%s."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Active Languages"
+msgstr "Luuqadaha Firfircoon"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Cached Pages"
+msgstr "Bogag kaydsan"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Plugin Version"
+msgstr "Nooca Plugin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "No Languages Enabled Yet"
+msgstr "Weli Luqado lama Furin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Get started by enabling languages for your website translation."
+msgstr "Ku bilow adigoo awood u siinaya luqadaha tarjumaada degelkaaga."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Go to Settings"
+msgstr "Tag Settings"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Enabled Languages"
+msgstr "Luqadaha la dajiyay"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Manage Languages"
+msgstr "Maamul Luuqadaha"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Visit Site"
+msgstr "Booqo Goobta"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Dashboard"
+msgstr "Dashboard-ka"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap"
+msgstr "Khariidadda goobta"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enable Google Fonts and Google Translate widgets on frontend (Required for "
+"visual translation but sends external requests to Google. Disabled by "
+"default for privacy compliance)."
+msgstr ""
+"Daar Google Fonts iyo Google Translate widgets dhinaca hore (Waxa loo baahan"
+" yahay tarjumaad muuqaal ah laakiin waxay u soo dirtaa codsiyo dibadeed "
+"Google. Waxa la naafo si toos ah u hoggaansanaanta gaarka ah)."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Source Language"
+msgstr "Source Language "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select the original language of your website content."
+msgstr "Dooro luqadda asalka ah ee macluumaadkaaga mareegahaaga."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Lang Href"
+msgstr "Lang Href "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable hreflang tags"
+msgstr "Daar hreflang tags"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add hreflang tags to help search engines understand language versions."
+msgstr ""
+"Kudar hreflang tags si aad uga caawiso makiinadaha raadinta inay fahmaan "
+"noocyada luqadda."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Canonical Tag"
+msgstr "Canonical Tag "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable canonical tags"
+msgstr "Daar summada canonical"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add canonical tags for translated pages."
+msgstr "Ku dar summada canonical ee boggaga la turjumay."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Switcher Settings"
+msgstr "Hababka beddelka luqadda"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable Switcher"
+msgstr "Daar Switcher"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable worldwide language switcher"
+msgstr "Daar beddelka luqadda adduunka oo dhan"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Globally enable/disable the language switcher features."
+msgstr "Si caalami ah u suurta geli/dami sifooyinka beddelka luqadda."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Display Style"
+msgstr "Qaabka Muujinta"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag + Language Name"
+msgstr "Calanka + Magaca Luuqadda"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag Only"
+msgstr "Calan Kaliya"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Name Only"
+msgstr "Magaca Luuqadda Kaliya"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Button"
+msgstr "Button sabeynaya"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Show floating button in corner"
+msgstr "Tus badhanka sabaynaya geeska"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Displays a fixed-position switcher that stays visible while scrolling."
+msgstr "Wuxuu muujiyaa beddelaha booska go'an ee muuqda inta uu wareegayo."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Position"
+msgstr "Booska Sabaynta"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Right"
+msgstr "Midigta hoose"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Left"
+msgstr "Gunta Bidix"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Right"
+msgstr "Midig sare"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Left"
+msgstr "Bidix sare"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Menu Integration"
+msgstr "Menu Integration "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add to primary navigation menu"
+msgstr "Add to primary navigation menu "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Automatically append the switcher to your site's main navigation menus."
+msgstr ""
+"Si otomaatig ah ugu dheji furaha menu-yada ugu muhiimsan ee goobtaada."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclusion Settings"
+msgstr "Dejinta ka saarida"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclude Words / Text from Translation"
+msgstr "Ka Saar Erayada / Qoraalka Turjumaada"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "BrandName, John Doe, New York"
+msgstr "BrandName, John Doe, New York "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enter a comma-separated list of exact words or phrases you do not want to be"
+" translated."
+msgstr ""
+"Geli liis aan kala go'ay oo kelmado ama weedho sax ah oo aadan rabin in lagu"
+" turjumo."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable/Disable Languages"
+msgstr "Daar/Dami Luqadaha"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Search languages..."
+msgstr "Raadi luqadaha..."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select All"
+msgstr "Dooro Dhammaan"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Deselect All"
+msgstr "Ha dooran Dhammaan"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Save Settings"
+msgstr "Keydi Settings"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "No languages enabled. Please enable languages in %sSettings%s."
+msgstr "Ma jiro luqado la furay Fadlan u oggolow luqadaha %sSettings%s."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generate Sitemaps"
+msgstr "Generate Sitemaps "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generated Sitemaps"
+msgstr "Khariidadaha goobta ee la sameeyay"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Parent Sitemap"
+msgstr "Khariidadda Goobta Waalidka"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "View"
+msgstr "Daawo"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Child Sitemaps (Language-specific)"
+msgstr "Child Sitemaps (Language-specific) "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap URL"
+msgstr "Sitemap URL "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemaps generated successfully!"
+msgstr "Sitemaps generated successfully! "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "WGR Language Switcher"
+msgstr "WGR Language Switcher "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "Displays a language switcher dropdown."
+msgstr "Displays a language switcher dropdown. "
+
+msgid "Excluded HTML Tags / CSS Classes"
+msgstr "Ka Reebay HTML Tags / Fasalada CSS"
+
+msgid ""
+"Enter a comma-separated list of HTML tags (e.g. strong), CSS classes (e.g. "
+".username), or IDs (e.g. #profile) to exclude them from translation."
+msgstr ""
+"Geli liis kooma-kala-saar ah oo HTML tags ah (tusaale xooggan), fasallada "
+"CSS (tusaale .username), ama aqoonsiga (tusaale #profile) si aad uga saarto "
+"turjumaada."

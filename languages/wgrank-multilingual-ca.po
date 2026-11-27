@@ -1,0 +1,479 @@
+# Copyright (C) 2026 WGRank
+# This file is distributed under the same license as the WGRank Multilingual plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WGRank Multilingual 1.1.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wgrank-multilingual\n"
+"POT-Creation-Date: 2026-08-16 18:29:21+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ca <LL@li.org>\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: D:/wgrank-multilingual/trunk/wgrank-multilingual.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Settings"
+msgstr "Configuració"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug settings saved!"
+msgstr "S'ha desat la configuració de depuració!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug log cleared!"
+msgstr "Registre de depuració esborrat!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Advanced"
+msgstr "Avançat"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Logging"
+msgstr "Registre de depuració"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"%sEnable Debug Logging%s - Writes activity logs to a text file for "
+"troubleshooting."
+msgstr ""
+"%sActiva el registre de depuració%s - Escriu els registres d'activitat en un"
+" fitxer de text per resoldre problemes."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Save Debug Settings"
+msgstr "Desa la configuració de depuració"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Log Viewer"
+msgstr "Visualitzador de registres de depuració"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Log file is empty or does not exist."
+msgstr "El fitxer de registre està buit o no existeix."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Writes activity logs to a text file for troubleshooting."
+msgstr ""
+"Escriu registres d'activitat en un fitxer de text per resoldre problemes."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Open Raw File"
+msgstr "Obriu el fitxer Raw"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Log File"
+msgstr "Esborra el fitxer de registre"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"Use these options to clean up plugin data. %sWarning:%s These actions cannot"
+" be undone."
+msgstr ""
+"Utilitzeu aquestes opcions per netejar les dades del connector. %sAvís:%s "
+"Aquestes accions no es poden desfer."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Cache"
+msgstr "Esborra la memòria cau"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove all cached translated pages from the database."
+msgstr ""
+"Elimina totes les pàgines traduïdes a la memòria cau de la base de dades."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to clear all cache?"
+msgstr "Esteu segur que voleu esborrar tota la memòria cau?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove Sitemaps"
+msgstr "Elimina els mapes del lloc"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Delete all generated sitemap files."
+msgstr "Suprimeix tots els fitxers de mapes del lloc generats."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove all sitemaps?"
+msgstr "Esteu segur que voleu eliminar tots els mapes del lloc?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove .htaccess Rules"
+msgstr "Elimina les regles .htaccess"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove WGRank rewrite rules from .htaccess file."
+msgstr "Elimineu les regles de reescriptura WGRank del fitxer .htaccess."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove .htaccess rules?"
+msgstr "Esteu segur que voleu eliminar les regles .htaccess?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Cache cleared successfully!"
+msgstr "La memòria cau s'ha esborrat correctament!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Sitemaps removed successfully!"
+msgstr "Els mapes del lloc s'han eliminat correctament!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ".htaccess rules removed successfully!"
+msgstr "Les regles .htaccess s'han eliminat correctament!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Security check failed."
+msgstr "La comprovació de seguretat ha fallat."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Translations"
+msgstr "Traduccions"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Total Translated Pages"
+msgstr "Total de pàgines traduïdes"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Storage Size"
+msgstr "Mida d'emmagatzematge"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Are you sure you want to clear all translated pages?"
+msgstr "Esteu segur que voleu esborrar totes les pàgines traduïdes?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Clear Translated Pages"
+msgstr "Esborra les pàgines traduïdes"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Translated Pages"
+msgstr "Pàgines traduïdes"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "URL"
+msgstr "URL "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Language"
+msgstr "Llengua"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Created"
+msgstr "Creat"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Actions"
+msgstr "Accions"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete this cache entry?"
+msgstr "Vols suprimir aquesta entrada de memòria cau?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete"
+msgstr "Suprimeix"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "No cached pages found."
+msgstr "No s'han trobat pàgines a la memòria cau."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "WGRank"
+msgstr "WGRank "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Translation Limit Exhausted!"
+msgstr "S'ha esgotat el límit de traducció!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Free Tier (10,000 Words Limit)"
+msgstr "Nivell gratuït (límit de 10.000 paraules)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Your website has used all %s10,000 free translated words%s and translations "
+"have been temporarily paused. To unlock unlimited words and premium SEO "
+"features, please %supgrade your plan%s."
+msgstr ""
+"El vostre lloc web ha utilitzat les %s10.000 paraules traduïdes gratuïtes%s "
+"i les traduccions s'han aturat temporalment. Per desbloquejar paraules "
+"il·limitades i funcions de SEO premium, %actualitza el teu pla%s."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Free accounts are limited to %s10,000 translated words%s. You have used "
+"%s%s%s words. To unlock unlimited words, please %supgrade your plan%s."
+msgstr ""
+"Els comptes gratuïts estan limitats a %s10.000 paraules traduïdes%s. Heu "
+"utilitzat %s%s%s paraules. Per desbloquejar un nombre il·limitat de "
+"paraules, %actualitza el teu pla%s."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Active Languages"
+msgstr "Llengües actives"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Cached Pages"
+msgstr "Pàgines en memòria cau"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Plugin Version"
+msgstr "Versió del connector"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "No Languages Enabled Yet"
+msgstr "Encara no hi ha idiomes activats"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Get started by enabling languages for your website translation."
+msgstr "Comenceu activant els idiomes per a la traducció del vostre lloc web."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Go to Settings"
+msgstr "Vés a Configuració"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Enabled Languages"
+msgstr "Idiomes habilitats"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Manage Languages"
+msgstr "Gestionar idiomes"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Visit Site"
+msgstr "Visiteu el lloc"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Dashboard"
+msgstr "Tauler de control"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap"
+msgstr "Mapa del lloc"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enable Google Fonts and Google Translate widgets on frontend (Required for "
+"visual translation but sends external requests to Google. Disabled by "
+"default for privacy compliance)."
+msgstr ""
+"Activa els ginys de Google Fonts i Google Translate a la interfície "
+"(obligatori per a la traducció visual però envia sol·licituds externes a "
+"Google. Desactivat de manera predeterminada per complir amb la privadesa)."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Source Language"
+msgstr "Llengua font"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select the original language of your website content."
+msgstr "Seleccioneu l'idioma original del contingut del vostre lloc web."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Lang Href"
+msgstr "Idioma Href"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable hreflang tags"
+msgstr "Activa les etiquetes hreflang"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add hreflang tags to help search engines understand language versions."
+msgstr ""
+"Afegiu etiquetes hreflang per ajudar els motors de cerca a entendre les "
+"versions d'idiomes."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Canonical Tag"
+msgstr "Etiqueta canònica"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable canonical tags"
+msgstr "Activa les etiquetes canòniques"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add canonical tags for translated pages."
+msgstr "Afegiu etiquetes canòniques per a les pàgines traduïdes."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Switcher Settings"
+msgstr "Configuració del commutador d'idioma"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable Switcher"
+msgstr "Activa el commutador"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable worldwide language switcher"
+msgstr "Activa el canvi d'idioma a tot el món"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Globally enable/disable the language switcher features."
+msgstr "Activa/desactiva globalment les funcions de canvi d'idioma."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Display Style"
+msgstr "Estil de visualització"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag + Language Name"
+msgstr "Bandera + Nom de l'idioma"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag Only"
+msgstr "Només bandera"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Name Only"
+msgstr "Només el nom de l'idioma"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Button"
+msgstr "Botó flotant"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Show floating button in corner"
+msgstr "Mostra el botó flotant a la cantonada"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Displays a fixed-position switcher that stays visible while scrolling."
+msgstr ""
+"Mostra un selector de posició fixa que es manté visible mentre es desplaça."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Position"
+msgstr "Posició flotant"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Right"
+msgstr "A baix a la dreta"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Left"
+msgstr "A baix a l'esquerra"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Right"
+msgstr "A dalt a la dreta"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Left"
+msgstr "Superior esquerra"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Menu Integration"
+msgstr "Integració de menús"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add to primary navigation menu"
+msgstr "Afegeix al menú de navegació principal"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Automatically append the switcher to your site's main navigation menus."
+msgstr ""
+"Afegiu automàticament el commutador als menús de navegació principals del "
+"vostre lloc."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclusion Settings"
+msgstr "Configuració d'exclusió"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclude Words / Text from Translation"
+msgstr "Exclou paraules/text de la traducció"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "BrandName, John Doe, New York"
+msgstr "BrandName, John Doe, Nova York"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enter a comma-separated list of exact words or phrases you do not want to be"
+" translated."
+msgstr ""
+"Introduïu una llista separada per comes de paraules o frases exactes que no "
+"voleu que es tradueixin."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable/Disable Languages"
+msgstr "Activa/desactiva els idiomes"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Search languages..."
+msgstr "Cerca idiomes..."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select All"
+msgstr "Seleccioneu Tot"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Deselect All"
+msgstr "Desseleccioneu-ho tot"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Save Settings"
+msgstr "Desa la configuració"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "No languages enabled. Please enable languages in %sSettings%s."
+msgstr ""
+"No hi ha idiomes activats. Si us plau, activeu els idiomes a %sSettings%s."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generate Sitemaps"
+msgstr "Generar mapes del lloc"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generated Sitemaps"
+msgstr "Mapes del lloc generats"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Parent Sitemap"
+msgstr "Mapa del lloc principal"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "View"
+msgstr "Veure"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Child Sitemaps (Language-specific)"
+msgstr "Mapes del lloc per a nens (específics de l'idioma)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap URL"
+msgstr "URL del mapa del lloc"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemaps generated successfully!"
+msgstr "Mapes del lloc generats correctament!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "WGR Language Switcher"
+msgstr "Commutador d'idiomes WGR"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "Displays a language switcher dropdown."
+msgstr "Mostra un menú desplegable de canvi d'idioma."
+
+msgid "Excluded HTML Tags / CSS Classes"
+msgstr "Etiquetes HTML / classes CSS excloses"
+
+msgid ""
+"Enter a comma-separated list of HTML tags (e.g. strong), CSS classes (e.g. "
+".username), or IDs (e.g. #profile) to exclude them from translation."
+msgstr ""
+"Introduïu una llista separada per comes d'etiquetes HTML (per exemple, "
+"fortes), classes CSS (per exemple, .username) o identificadors (per exemple,"
+" #profile) per excloure'ls de la traducció."

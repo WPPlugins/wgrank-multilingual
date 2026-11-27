@@ -1,0 +1,477 @@
+# Copyright (C) 2026 WGRank
+# This file is distributed under the same license as the WGRank Multilingual plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WGRank Multilingual 1.1.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wgrank-multilingual\n"
+"POT-Creation-Date: 2026-08-16 18:29:21+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: az <LL@li.org>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: D:/wgrank-multilingual/trunk/wgrank-multilingual.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Settings"
+msgstr "Parametrlər"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug settings saved!"
+msgstr "Sazlama parametrləri yadda saxlanıldı!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug log cleared!"
+msgstr "Sazlama jurnalı təmizləndi!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Advanced"
+msgstr "Qabaqcıl"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Logging"
+msgstr "Sazlama Girişi"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"%sEnable Debug Logging%s - Writes activity logs to a text file for "
+"troubleshooting."
+msgstr ""
+"%sDebug Logging-i Enable%s - Problemləri həll etmək üçün fəaliyyət "
+"qeydlərini mətn faylına yazır."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Save Debug Settings"
+msgstr "Sazlama Parametrlərini yadda saxlayın"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Log Viewer"
+msgstr "Sazlama Jurnalı İzləyicisi"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Log file is empty or does not exist."
+msgstr "Jurnal faylı boşdur və ya mövcud deyil."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Writes activity logs to a text file for troubleshooting."
+msgstr "Problemləri həll etmək üçün fəaliyyət qeydlərini mətn faylına yazır."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Open Raw File"
+msgstr "Raw faylını açın"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Log File"
+msgstr "Giriş faylını silin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"Use these options to clean up plugin data. %sWarning:%s These actions cannot"
+" be undone."
+msgstr ""
+"Plugin məlumatlarını təmizləmək üçün bu seçimlərdən istifadə edin. "
+"%sXəbərdarlıq:%s Bu əməliyyatlar geri qaytarıla bilməz."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Cache"
+msgstr "Keşi təmizləyin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove all cached translated pages from the database."
+msgstr ""
+"Bütün keşlənmiş tərcümə edilmiş səhifələri verilənlər bazasından silin."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to clear all cache?"
+msgstr "Bütün keşi təmizləmək istədiyinizə əminsiniz?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove Sitemaps"
+msgstr "Sayt xəritələrini silin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Delete all generated sitemap files."
+msgstr "Yaradılmış bütün sayt xəritəsi fayllarını silin."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove all sitemaps?"
+msgstr "Bütün sayt xəritələrini silmək istədiyinizə əminsiniz?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove .htaccess Rules"
+msgstr ".htaccess Qaydalarını silin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove WGRank rewrite rules from .htaccess file."
+msgstr ".htaccess faylından WGRank yenidən yazma qaydalarını silin."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove .htaccess rules?"
+msgstr ".htaccess qaydalarını silmək istədiyinizə əminsiniz?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Cache cleared successfully!"
+msgstr "Keş uğurla təmizləndi!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Sitemaps removed successfully!"
+msgstr "Sayt xəritələri uğurla silindi!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ".htaccess rules removed successfully!"
+msgstr ".htaccess qaydaları uğurla silindi!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Security check failed."
+msgstr "Təhlükəsizlik yoxlanışı alınmadı."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Translations"
+msgstr "Tərcümələr"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Total Translated Pages"
+msgstr "Ümumi Tərcümə edilmiş Səhifələr"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Storage Size"
+msgstr "Saxlama Ölçüsü"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Are you sure you want to clear all translated pages?"
+msgstr "Bütün tərcümə edilmiş səhifələri silmək istədiyinizə əminsiniz?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Clear Translated Pages"
+msgstr "Tərcümə edilmiş səhifələri silin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Translated Pages"
+msgstr "Tərcümə edilmiş Səhifələr"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "URL"
+msgstr "URL "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Language"
+msgstr "Dil"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Created"
+msgstr "yaradılmışdır"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Actions"
+msgstr "Fəaliyyətlər"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete this cache entry?"
+msgstr "Bu keş girişi silinsin?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete"
+msgstr "Sil"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "No cached pages found."
+msgstr "Keşlənmiş səhifə tapılmadı."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "WGRank"
+msgstr "WGRank "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Translation Limit Exhausted!"
+msgstr "Tərcümə limiti tükəndi!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Free Tier (10,000 Words Limit)"
+msgstr "Pulsuz səviyyə (10.000 söz limiti)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Your website has used all %s10,000 free translated words%s and translations "
+"have been temporarily paused. To unlock unlimited words and premium SEO "
+"features, please %supgrade your plan%s."
+msgstr ""
+"Veb saytınız bütün %s10,000 pulsuz tərcümə edilmiş sözlərdən%s istifadə edib"
+" və tərcümələr müvəqqəti olaraq dayandırılıb. Limitsiz sözlər və premium SEO"
+" xüsusiyyətlərini açmaq üçün lütfən, %s planınızı təkmilləşdirin."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Free accounts are limited to %s10,000 translated words%s. You have used "
+"%s%s%s words. To unlock unlimited words, please %supgrade your plan%s."
+msgstr ""
+"Pulsuz hesablar %s10,000 tərcümə edilmiş sözlə%s ilə məhdudlaşır. Siz %s%s%s"
+" söz istifadə etmisiniz. Limitsiz sözləri açmaq üçün %s planınızı "
+"təkmilləşdirin."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Active Languages"
+msgstr "Aktiv Dillər"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Cached Pages"
+msgstr "Keşlənmiş Səhifələr"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Plugin Version"
+msgstr "Plugin versiyası"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "No Languages Enabled Yet"
+msgstr "Hələ heç bir dil aktivləşdirilməyib"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Get started by enabling languages for your website translation."
+msgstr "Veb saytınızın tərcüməsi üçün dilləri aktiv etməklə başlayın."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Go to Settings"
+msgstr "Parametrlərə keçin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Enabled Languages"
+msgstr "Aktivləşdirilmiş Dillər"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Manage Languages"
+msgstr "Dilləri idarə edin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Visit Site"
+msgstr "Saytı ziyarət edin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Dashboard"
+msgstr "İdarə paneli"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap"
+msgstr "Saytın xəritəsi"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enable Google Fonts and Google Translate widgets on frontend (Required for "
+"visual translation but sends external requests to Google. Disabled by "
+"default for privacy compliance)."
+msgstr ""
+"Frontenddə Google Şriftləri və Google Tərcümə vidcetlərini aktiv edin "
+"(Vizual tərcümə üçün tələb olunur, lakin Google-a xarici sorğular göndərir. "
+"Məxfiliyə uyğunluq üçün defolt olaraq deaktiv edilib)."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Source Language"
+msgstr "Mənbə Dili"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select the original language of your website content."
+msgstr "Veb saytınızın məzmununun orijinal dilini seçin."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Lang Href"
+msgstr "Dil Href"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable hreflang tags"
+msgstr "hreflang teqlərini aktivləşdirin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add hreflang tags to help search engines understand language versions."
+msgstr ""
+"Axtarış motorlarına dil versiyalarını anlamağa kömək etmək üçün hreflang "
+"teqləri əlavə edin."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Canonical Tag"
+msgstr "Kanonik etiket"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable canonical tags"
+msgstr "Kanonik teqləri aktivləşdirin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add canonical tags for translated pages."
+msgstr "Tərcümə edilmiş səhifələr üçün kanonik teqlər əlavə edin."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Switcher Settings"
+msgstr "Dil dəyişdirici parametrləri"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable Switcher"
+msgstr "Dəyişdiricini aktivləşdirin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable worldwide language switcher"
+msgstr "Ümumdünya dil dəyişdiricisini aktivləşdirin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Globally enable/disable the language switcher features."
+msgstr ""
+"Qlobal olaraq dil dəyişdirici xüsusiyyətlərini aktivləşdirin/deaktiv edin."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Display Style"
+msgstr "Ekran tərzi"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag + Language Name"
+msgstr "Bayraq + Dil Adı"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag Only"
+msgstr "Yalnız Bayraq"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Name Only"
+msgstr "Yalnız Dil Adı"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Button"
+msgstr "Üzən Düymə"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Show floating button in corner"
+msgstr "Küncdə üzən düyməni göstərin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Displays a fixed-position switcher that stays visible while scrolling."
+msgstr "Sürüşmə zamanı görünən sabit mövqe dəyişdiricisini göstərir."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Position"
+msgstr "Üzən Mövqe"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Right"
+msgstr "Aşağı Sağ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Left"
+msgstr "Aşağı Sol"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Right"
+msgstr "Yuxarı Sağ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Left"
+msgstr "Yuxarı Sol"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Menu Integration"
+msgstr "Menyu inteqrasiyası"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add to primary navigation menu"
+msgstr "Əsas naviqasiya menyusuna əlavə edin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Automatically append the switcher to your site's main navigation menus."
+msgstr ""
+"Dəyişdiricini avtomatik olaraq saytınızın əsas naviqasiya menyularına əlavə "
+"edin."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclusion Settings"
+msgstr "İstisna Parametrləri"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclude Words / Text from Translation"
+msgstr "Sözləri / Mətni Tərcümədən Çıxarın"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "BrandName, John Doe, New York"
+msgstr "BrandName, John Doe, Nyu York"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enter a comma-separated list of exact words or phrases you do not want to be"
+" translated."
+msgstr ""
+"Tərcümə edilməsini istəmədiyiniz dəqiq söz və ya ifadələrin vergüllə "
+"ayrılmış siyahısını daxil edin."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable/Disable Languages"
+msgstr "Dilləri aktivləşdirin/deaktiv edin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Search languages..."
+msgstr "Dilləri axtarın..."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select All"
+msgstr "Hamısını seçin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Deselect All"
+msgstr "Hamısının seçimini ləğv edin"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Save Settings"
+msgstr "Parametrləri yadda saxlayın"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "No languages enabled. Please enable languages in %sSettings%s."
+msgstr "Heç bir dil aktivləşdirilməyib. %sSettings%s-də dilləri aktiv edin."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generate Sitemaps"
+msgstr "Sayt Xəritələri yaradın"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generated Sitemaps"
+msgstr "Yaradılmış Sayt Xəritələri"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Parent Sitemap"
+msgstr "Ana Sayt Xəritəsi"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "View"
+msgstr "Baxın"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Child Sitemaps (Language-specific)"
+msgstr "Uşaq Sayt Xəritələri (Dil üçün xüsusi)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap URL"
+msgstr "Sayt xəritəsi URL"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemaps generated successfully!"
+msgstr "Sayt xəritələri uğurla yaradıldı!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "WGR Language Switcher"
+msgstr "WGR dil dəyişdiricisi"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "Displays a language switcher dropdown."
+msgstr "Dil dəyişdiricisi açılan menyunu göstərir."
+
+msgid "Excluded HTML Tags / CSS Classes"
+msgstr "Excluded HTML Tags / CSS Classes "
+
+msgid ""
+"Enter a comma-separated list of HTML tags (e.g. strong), CSS classes (e.g. "
+".username), or IDs (e.g. #profile) to exclude them from translation."
+msgstr ""
+"HTML teqlərinin (məsələn, güclü), CSS siniflərinin (məsələn, .username) və "
+"ya ID-lərin (məsələn, #profile) vergüllə ayrılmış siyahısını tərcümədən "
+"xaric etmək üçün daxil edin."

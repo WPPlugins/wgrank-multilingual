@@ -1,0 +1,67 @@
+/* WGRank Gutenberg Blocks Editor Styles */
+
+.wgrank-block-language-switcher-editor {
+    display: inline-block;
+    min-height: 40px;
+    position: relative;
+    z-index: 10;
+}
+
+/* Ensure the switcher trigger in the editor is clickable / styled nicely */
+.wgrank-block-language-switcher-editor .wgrank-switcher {
+    pointer-events: auto;
+}
+
+/* Center and right alignments in editor */
+.wp-block[data-align="center"] .wgrank-block-language-switcher-editor,
+.wgrank-block-language-switcher-editor.aligncenter {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.wp-block[data-align="right"] .wgrank-block-language-switcher-editor,
+.wgrank-block-language-switcher-editor.alignright {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.wp-block[data-align="left"] .wgrank-block-language-switcher-editor,
+.wgrank-block-language-switcher-editor.alignleft {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+}
+
+/* Do Not Translate Block */
+.wgrank-notranslate-block-editor {
+    border: 2px dashed #f0b849;
+    background: #fffdf5;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 15px 0;
+    position: relative;
+}
+
+.wgrank-notranslate-badge {
+    display: inline-flex;
+    align-items: center;
+    background: #f0b849;
+    color: #493300;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    user-select: none;
+}
+
+.wgrank-notranslate-badge .dashicons {
+    font-size: 14px;
+    width: 14px;
+    height: 14px;
+    line-height: 14px;
+}

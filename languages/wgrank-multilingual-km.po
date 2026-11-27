@@ -1,0 +1,469 @@
+# Copyright (C) 2026 WGRank
+# This file is distributed under the same license as the WGRank Multilingual plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WGRank Multilingual 1.1.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wgrank-multilingual\n"
+"POT-Creation-Date: 2026-08-16 18:29:21+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: km <LL@li.org>\n"
+"Language: km\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: D:/wgrank-multilingual/trunk/wgrank-multilingual.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Settings"
+msgstr "ការកំណត់"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug settings saved!"
+msgstr "ការ​កំណត់​បំបាត់​កំហុស​ត្រូវ​បាន​រក្សា​ទុក!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug log cleared!"
+msgstr "បាន​សម្អាត​កំណត់ហេតុ​បំបាត់​កំហុស!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Advanced"
+msgstr "កម្រិតខ្ពស់"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Logging"
+msgstr "ការ​កត់ត្រា​កំហុស"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"%sEnable Debug Logging%s - Writes activity logs to a text file for "
+"troubleshooting."
+msgstr ""
+"%sEnable Debug Logging %s - "
+"សរសេរកំណត់ហេតុសកម្មភាពទៅកាន់ឯកសារអត្ថបទសម្រាប់ដោះស្រាយបញ្ហា។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Save Debug Settings"
+msgstr "រក្សាទុកការកំណត់បំបាត់កំហុស"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Log Viewer"
+msgstr "កម្មវិធីមើលកំណត់ហេតុបំបាត់កំហុស"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Log file is empty or does not exist."
+msgstr "ឯកសារកំណត់ហេតុគឺទទេ ឬមិនមាន។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Writes activity logs to a text file for troubleshooting."
+msgstr "សរសេរកំណត់ហេតុសកម្មភាពទៅឯកសារអត្ថបទសម្រាប់ការដោះស្រាយបញ្ហា។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Open Raw File"
+msgstr "បើកឯកសារឆៅ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Log File"
+msgstr "ជម្រះឯកសារកំណត់ហេតុ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"Use these options to clean up plugin data. %sWarning:%s These actions cannot"
+" be undone."
+msgstr ""
+"ប្រើជម្រើសទាំងនេះដើម្បីសម្អាតទិន្នន័យកម្មវិធីជំនួយ។ %sWarning:%s "
+"សកម្មភាពទាំងនេះមិនអាចត្រឡប់វិញបានទេ។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Cache"
+msgstr "ជម្រះឃ្លាំងសម្ងាត់"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove all cached translated pages from the database."
+msgstr "លុបទំព័រដែលបានបកប្រែក្នុងឃ្លាំងសម្ងាត់ទាំងអស់ចេញពីមូលដ្ឋានទិន្នន័យ។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to clear all cache?"
+msgstr "តើអ្នកប្រាកដថាចង់សម្អាតឃ្លាំងសម្ងាត់ទាំងអស់មែនទេ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove Sitemaps"
+msgstr "លុបផែនទីគេហទំព័រ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Delete all generated sitemap files."
+msgstr "លុបឯកសារផែនទីគេហទំព័រដែលបានបង្កើតទាំងអស់។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove all sitemaps?"
+msgstr "តើ​អ្នក​ប្រាកដ​ជា​ចង់​លុប​ផែនទី​គេហទំព័រ​ទាំងអស់​ឬ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove .htaccess Rules"
+msgstr "លុបច្បាប់ .htaccess"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove WGRank rewrite rules from .htaccess file."
+msgstr "លុបច្បាប់សរសេរឡើងវិញ WGRank ចេញពីឯកសារ .htaccess ។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove .htaccess rules?"
+msgstr "តើ​អ្នក​ប្រាកដ​ជា​ចង់​លុប​ច្បាប់ .htaccess ចេញ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Cache cleared successfully!"
+msgstr "សម្អាតឃ្លាំងសម្ងាត់ដោយជោគជ័យ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Sitemaps removed successfully!"
+msgstr "ផែនទីគេហទំព័រត្រូវបានដកចេញដោយជោគជ័យ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ".htaccess rules removed successfully!"
+msgstr "ច្បាប់ .htaccess ត្រូវបានដកចេញដោយជោគជ័យ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Security check failed."
+msgstr "ការត្រួតពិនិត្យសុវត្ថិភាពបានបរាជ័យ។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Translations"
+msgstr "ការបកប្រែ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Total Translated Pages"
+msgstr "ទំព័របកប្រែសរុប"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Storage Size"
+msgstr "ទំហំផ្ទុក"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Are you sure you want to clear all translated pages?"
+msgstr "តើអ្នកប្រាកដថាចង់សម្អាតទំព័រដែលបានបកប្រែទាំងអស់មែនទេ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Clear Translated Pages"
+msgstr "សម្អាតទំព័រដែលបានបកប្រែ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Translated Pages"
+msgstr "ទំព័រដែលបានបកប្រែ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "URL"
+msgstr "URL "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Language"
+msgstr "ភាសា"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Created"
+msgstr "បានបង្កើត"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Actions"
+msgstr "សកម្មភាព"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete this cache entry?"
+msgstr "លុបធាតុឃ្លាំងសម្ងាត់នេះ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete"
+msgstr "លុប"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "No cached pages found."
+msgstr "រកមិនឃើញទំព័រក្នុងឃ្លាំងសម្ងាត់ទេ។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "WGRank"
+msgstr "WGRank "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Translation Limit Exhausted!"
+msgstr "ដែនកំណត់ការបកប្រែអស់ហើយ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Free Tier (10,000 Words Limit)"
+msgstr "កម្រិតឥតគិតថ្លៃ (ចំនួនកំណត់ពាក្យ 10,000)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Your website has used all %s10,000 free translated words%s and translations "
+"have been temporarily paused. To unlock unlimited words and premium SEO "
+"features, please %supgrade your plan%s."
+msgstr ""
+"គេហទំព័ររបស់អ្នកបានប្រើពាក្យបកប្រែឥតគិតថ្លៃ %s10,000 ទាំងអស់ "
+"ហើយការបកប្រែត្រូវបានផ្អាកជាបណ្តោះអាសន្ន។ ដើម្បីដោះសោពាក្យគ្មានដែនកំណត់ "
+"និងលក្ខណៈពិសេស SEO លំដាប់ខ្ពស់ សូម %supgrade ផែនការរបស់អ្នក %s ។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Free accounts are limited to %s10,000 translated words%s. You have used "
+"%s%s%s words. To unlock unlimited words, please %supgrade your plan%s."
+msgstr ""
+"គណនីឥតគិតថ្លៃត្រូវបានកំណត់ត្រឹម %s10,000 ពាក្យដែលបានបកប្រែ %s។ "
+"អ្នកបានប្រើពាក្យ %s%s%s។ ដើម្បីដោះសោពាក្យគ្មានដែនកំណត់ សូម %supgrade "
+"ផែនការរបស់អ្នក %s ។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Active Languages"
+msgstr "ភាសាសកម្ម"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Cached Pages"
+msgstr "ទំព័រដែលលាក់ទុក"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Plugin Version"
+msgstr "កំណែកម្មវិធីជំនួយ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "No Languages Enabled Yet"
+msgstr "មិនទាន់បើកភាសានៅឡើយទេ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Get started by enabling languages for your website translation."
+msgstr "ចាប់ផ្តើមដោយការបើកភាសាសម្រាប់ការបកប្រែគេហទំព័ររបស់អ្នក។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Go to Settings"
+msgstr "ចូលទៅកាន់ការកំណត់"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Enabled Languages"
+msgstr "ភាសាដែលបានបើក"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Manage Languages"
+msgstr "គ្រប់គ្រងភាសា"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Visit Site"
+msgstr "ទស្សនាគេហទំព័រ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Dashboard"
+msgstr "ផ្ទាំងគ្រប់គ្រង"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap"
+msgstr "ផែនទីគេហទំព័រ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enable Google Fonts and Google Translate widgets on frontend (Required for "
+"visual translation but sends external requests to Google. Disabled by "
+"default for privacy compliance)."
+msgstr ""
+"បើកដំណើរការ Google Fonts និង Google Translate widget នៅលើ frontend "
+"(ទាមទារសម្រាប់ការបកប្រែដែលមើលឃើញ ប៉ុន្តែផ្ញើសំណើខាងក្រៅទៅ Google។ "
+"ត្រូវបានបិទតាមលំនាំដើមសម្រាប់ការអនុលោមភាពឯកជនភាព)។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Source Language"
+msgstr "ភាសាប្រភព"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select the original language of your website content."
+msgstr "ជ្រើសរើសភាសាដើមនៃមាតិកាគេហទំព័ររបស់អ្នក។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Lang Href"
+msgstr "ឡាង ហេហ្វ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable hreflang tags"
+msgstr "បើកដំណើរការស្លាក hreflang"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add hreflang tags to help search engines understand language versions."
+msgstr "បន្ថែមស្លាក hreflang ដើម្បីជួយម៉ាស៊ីនស្វែងរកយល់អំពីកំណែភាសា។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Canonical Tag"
+msgstr "ស្លាក Canonical"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable canonical tags"
+msgstr "បើកដំណើរការស្លាក Canonical"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add canonical tags for translated pages."
+msgstr "បន្ថែមស្លាក Canonical សម្រាប់ទំព័រដែលបានបកប្រែ។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Switcher Settings"
+msgstr "ការកំណត់ឧបករណ៍ប្តូរភាសា"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable Switcher"
+msgstr "បើកដំណើរការ Switcher"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable worldwide language switcher"
+msgstr "បើកកម្មវិធីប្តូរភាសាទូទាំងពិភពលោក"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Globally enable/disable the language switcher features."
+msgstr "បើក/បិទមុខងារប្តូរភាសាជាសកល។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Display Style"
+msgstr "រចនាប័ទ្មបង្ហាញ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag + Language Name"
+msgstr "ទង់ជាតិ + ឈ្មោះភាសា"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag Only"
+msgstr "ទង់ជាតិតែប៉ុណ្ណោះ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Name Only"
+msgstr "ឈ្មោះភាសាតែប៉ុណ្ណោះ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Button"
+msgstr "ប៊ូតុងអណ្តែត"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Show floating button in corner"
+msgstr "បង្ហាញប៊ូតុងអណ្តែតនៅជ្រុង"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Displays a fixed-position switcher that stays visible while scrolling."
+msgstr "បង្ហាញឧបករណ៍ប្តូរទីតាំងថេរដែលអាចមើលឃើញនៅពេលរមូរ។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Position"
+msgstr "ទីតាំងអណ្តែត"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Right"
+msgstr "បាតស្តាំ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Left"
+msgstr "បាតខាងឆ្វេង"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Right"
+msgstr "ខាងលើស្តាំ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Left"
+msgstr "កំពូលឆ្វេង"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Menu Integration"
+msgstr "ការរួមបញ្ចូលម៉ឺនុយ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add to primary navigation menu"
+msgstr "បន្ថែមទៅម៉ឺនុយរុករកចម្បង"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Automatically append the switcher to your site's main navigation menus."
+msgstr ""
+"បន្ថែមឧបករណ៍ប្តូរដោយស្វ័យប្រវត្តិទៅម៉ឺនុយរុករកសំខាន់នៃគេហទំព័ររបស់អ្នក។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclusion Settings"
+msgstr "ការកំណត់ការលើកលែង"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclude Words / Text from Translation"
+msgstr "មិនរាប់បញ្ចូលពាក្យ/អត្ថបទពីការបកប្រែ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "BrandName, John Doe, New York"
+msgstr "BrandName, John Doe, ញូវយ៉ក"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enter a comma-separated list of exact words or phrases you do not want to be"
+" translated."
+msgstr "បញ្ចូលបញ្ជីពាក្យ ឬឃ្លាដែលបំបែកដោយសញ្ញាក្បៀស ដែលអ្នកមិនចង់បកប្រែ។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable/Disable Languages"
+msgstr "បើក/បិទភាសា"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Search languages..."
+msgstr "ស្វែងរកភាសា..."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select All"
+msgstr "ជ្រើសរើសទាំងអស់។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Deselect All"
+msgstr "ដកការជ្រើសរើសទាំងអស់។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Save Settings"
+msgstr "រក្សាទុកការកំណត់"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "No languages enabled. Please enable languages in %sSettings%s."
+msgstr "គ្មានភាសាត្រូវបានបើកទេ។ សូមបើកភាសានៅក្នុង %sSettings%s។"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generate Sitemaps"
+msgstr "បង្កើតផែនទីគេហទំព័រ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generated Sitemaps"
+msgstr "បង្កើតផែនទីគេហទំព័រ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Parent Sitemap"
+msgstr "ផែនទីគេហទំព័រមេ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "View"
+msgstr "មើល"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Child Sitemaps (Language-specific)"
+msgstr "ផែនទីគេហទំព័រកុមារ (ភាសាជាក់លាក់)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap URL"
+msgstr "ផែនទីគេហទំព័រ URL"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemaps generated successfully!"
+msgstr "បង្កើតផែនទីគេហទំព័រដោយជោគជ័យ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "WGR Language Switcher"
+msgstr "ឧបករណ៍ប្តូរភាសា WGR"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "Displays a language switcher dropdown."
+msgstr "បង្ហាញបញ្ជីទម្លាក់ចុះកម្មវិធីប្តូរភាសា។"
+
+msgid "Excluded HTML Tags / CSS Classes"
+msgstr "មិនរាប់បញ្ចូលស្លាក HTML / ថ្នាក់ CSS"
+
+msgid ""
+"Enter a comma-separated list of HTML tags (e.g. strong), CSS classes (e.g. "
+".username), or IDs (e.g. #profile) to exclude them from translation."
+msgstr ""
+"បញ្ចូលបញ្ជីស្លាក HTML ដែលបំបែកដោយសញ្ញាក្បៀស (ឧ. ខ្លាំង) ថ្នាក់ CSS (ឧ. "
+"ឈ្មោះអ្នកប្រើប្រាស់) ឬលេខសម្គាល់ (ឧ. #profile) ដើម្បីដកពួកវាពីការបកប្រែ។"

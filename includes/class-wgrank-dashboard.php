@@ -32,7 +32,7 @@ class WGRANK_Dashboard {
                     'words_used' => isset($body['words_used']) ? (int)$body['words_used'] : 0,
                     'max_words' => isset($body['max_words']) ? (int)$body['max_words'] : 10000
                 );
-                set_transient('wgrank_plan_info', $wgr_status, 15 * MINUTE_IN_SECONDS);
+                set_transient('wgrank_plan_info', $wgr_status, 10 * MINUTE_IN_SECONDS);
             } else {
                 $wgr_status = array('plan' => 'Free', 'words_used' => 0, 'max_words' => 10000); // Fallback
             }
@@ -46,7 +46,7 @@ class WGRANK_Dashboard {
         
         ?>
         <div class="wrap wgrank-dashboard">
-            <?php WGRANK_Helper::render_header('WGRank', 'wgrank-multilingual'); ?>
+            <?php WGRANK_Helper::render_header(__('WGRank', 'wgrank-multilingual'), 'wgrank-multilingual'); ?>
             
             <div class="wgrank-content">
                 <?php if ($plan_name === 'Free'): ?>
@@ -55,13 +55,19 @@ class WGRANK_Dashboard {
                 <div style="background: <?php echo $is_exhausted ? '#fef2f2' : '#fff'; ?>; border-left: 4px solid <?php echo $is_exhausted ? '#ef4444' : '#0284c7'; ?>; padding: 15px 20px; margin-bottom: 25px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); border-radius: 4px;">
                     <h3 style="margin: 0 0 10px 0; color: <?php echo $is_exhausted ? '#b91c1c' : '#0369a1'; ?>; display: flex; align-items: center; gap: 8px;">
                         <span class="dashicons dashicons-<?php echo $is_exhausted ? 'warning' : 'info'; ?>"></span> 
-                        <?php echo $is_exhausted ? 'Translation Limit Exhausted!' : 'Free Plan (10,000 Words Limit)'; ?>
+                        <?php echo $is_exhausted ? esc_html__('Translation Limit Exhausted!', 'wgrank-multilingual') : esc_html__('Free Tier (10,000 Words Limit)', 'wgrank-multilingual'); ?>
                     </h3>
                     <p style="margin: 0; color: #334155; font-size: 14px;">
                         <?php if ($is_exhausted): ?>
-                            Your website has used all <strong>10,000 free translated words</strong> and translations have been temporarily paused. To unlock unlimited words and premium SEO features, please <a href="https://wgrank.com/#pricing" target="_blank" style="color: #ef4444; font-weight: 600; text-decoration: underline;">upgrade your plan</a>.
+                            <?php 
+                                /* translators: 1: opening strong tag, 2: closing strong tag, 3: opening link tag, 4: closing link tag */
+                                echo sprintf(esc_html__('Your website has used all %1$s10,000 free translated words%2$s and translations have been temporarily paused. To unlock unlimited words and premium SEO features, please %3$supgrade your plan%4$s.', 'wgrank-multilingual'), '<strong>', '</strong>', '<a href="https://wgrank.com/#pricing" target="_blank" style="color: #ef4444; font-weight: 600; text-decoration: underline;">', '</a>'); 
+                            ?>
                         <?php else: ?>
-                            Free accounts are limited to <strong>10,000 translated words</strong>. You have used <strong><?php echo number_format($wgr_status['words_used']); ?></strong> words. To unlock unlimited words, please <a href="https://wgrank.com/#pricing" target="_blank" style="color: #0284c7; font-weight: 600; text-decoration: none;">upgrade your plan</a>.
+                            <?php 
+                                /* translators: 1: opening strong tag, 2: closing strong tag, 3: opening strong tag for count, 4: words count, 5: closing strong tag for count, 6: opening link tag, 7: closing link tag */
+                                echo sprintf(esc_html__('Free accounts are limited to %1$s10,000 translated words%2$s. You have used %3$s%4$s%5$s words. To unlock unlimited words, please %6$supgrade your plan%7$s.', 'wgrank-multilingual'), '<strong>', '</strong>', '<strong>', number_format($wgr_status['words_used']), '</strong>', '<a href="https://wgrank.com/#pricing" target="_blank" style="color: #0284c7; font-weight: 600; text-decoration: none;">', '</a>'); 
+                            ?>
                         <?php endif; ?>
                     </p>
                 </div>
@@ -75,7 +81,7 @@ class WGRANK_Dashboard {
                         </div>
                         <div class="wgrank-stat-details">
                             <h3><?php echo esc_html($total_languages); ?></h3>
-                            <p>Active Languages</p>
+                            <p><?php esc_html_e('Active Languages', 'wgrank-multilingual'); ?></p>
                         </div>
                     </div>
                     
@@ -85,7 +91,7 @@ class WGRANK_Dashboard {
                         </div>
                         <div class="wgrank-stat-details">
                             <h3><?php echo esc_html($cache_count); ?></h3>
-                            <p>Cached Pages</p>
+                            <p><?php esc_html_e('Cached Pages', 'wgrank-multilingual'); ?></p>
                         </div>
                     </div>
                     
@@ -95,7 +101,7 @@ class WGRANK_Dashboard {
                         </div>
                         <div class="wgrank-stat-details">
                             <h3>v<?php echo esc_attr(WGRANK_VERSION); ?></h3>
-                            <p>Plugin Version</p>
+                            <p><?php esc_html_e('Plugin Version', 'wgrank-multilingual'); ?></p>
                         </div>
                     </div>
                 </div>
@@ -105,10 +111,10 @@ class WGRANK_Dashboard {
                         <div class="wgrank-empty-icon">
                             <span class="dashicons dashicons-admin-settings"></span>
                         </div>
-                        <h2>No Languages Enabled Yet</h2>
-                        <p>Get started by enabling languages for your website translation.</p>
+                        <h2><?php esc_html_e('No Languages Enabled Yet', 'wgrank-multilingual'); ?></h2>
+                        <p><?php esc_html_e('Get started by enabling languages for your website translation.', 'wgrank-multilingual'); ?></p>
                         <a href="<?php echo esc_url(admin_url('admin.php?page=wgrank-settings')); ?>" class="button button-primary button-hero">
-                            <span class="dashicons dashicons-admin-settings"></span> Go to Settings
+                            <span class="dashicons dashicons-admin-settings"></span> <?php esc_html_e('Go to Settings', 'wgrank-multilingual'); ?>
                         </a>
                     </div>
                 <?php else: ?>
@@ -116,10 +122,10 @@ class WGRANK_Dashboard {
                         <div class="wgrank-section-header">
                             <h2>
                                 <span class="dashicons dashicons-translation"></span>
-                                Enabled Languages
+                                <?php esc_html_e('Enabled Languages', 'wgrank-multilingual'); ?>
                             </h2>
                             <a href="<?php echo esc_url(admin_url('admin.php?page=wgrank-settings')); ?>" class="button">
-                                <span class="dashicons dashicons-admin-generic"></span> Manage Languages
+                                <span class="dashicons dashicons-admin-generic"></span> <?php esc_html_e('Manage Languages', 'wgrank-multilingual'); ?>
                             </a>
                         </div>
                         
@@ -147,7 +153,7 @@ class WGRANK_Dashboard {
                                     </div>
                                     <div class="wgrank-card-footer">
                                         <a href="<?php echo esc_url($lang_url); ?>" target="_blank" class="wgrank-btn-visit">
-                                            <span class="dashicons dashicons-external"></span> Visit Site
+                                            <span class="dashicons dashicons-external"></span> <?php esc_html_e('Visit Site', 'wgrank-multilingual'); ?>
                                         </a>
                                     </div>
                                 </div>
@@ -205,7 +211,6 @@ class WGRANK_Dashboard {
             'uz' => 'Uzbek', 'vi' => 'Vietnamese', 'cy' => 'Welsh', 'xh' => 'Xhosa', 'yi' => 'Yiddish', 'yo' => 'Yoruba', 
             'zu' => 'Zulu'
         );
-        
         return isset($languages[$code]) ? $languages[$code] : ucfirst($code);
     }
 }

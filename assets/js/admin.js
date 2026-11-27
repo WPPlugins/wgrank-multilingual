@@ -123,6 +123,110 @@
             }
         });
 
+        // ==========================================
+        // Toast Notification System
+        // ==========================================
+        window.showWgrankToast = function (message, type, title) {
+            type = type || 'success';
+            title = title || (type === 'success' ? 'Cache successfully purged' : 'Notice');
+
+            var $container = $('.wgrank-toast-container');
+            if ($container.length === 0) {
+                $container = $('<div class="wgrank-toast-container"></div>');
+                $('body').append($container);
+            }
+
+            var icon = type === 'success' ? '✓' : '!';
+            var $toast = $(
+                '<div class="wgrank-toast wgrank-toast--' + type + '">' +
+                    '<span class="wgrank-toast__icon">' + icon + '</span>' +
+                    '<div class="wgrank-toast__content">' +
+                        '<div class="wgrank-toast__title">' + title + '</div>' +
+                        (message ? '<div class="wgrank-toast__desc">' + message + '</div>' : '') +
+                    '</div>' +
+                    '<button type="button" class="wgrank-toast__close" aria-label="Close">&times;</button>' +
+                '</div>'
+            );
+
+            $container.append($toast);
+
+            var removeToast = function () {
+                $toast.addClass('wgrank-toast--hiding');
+                setTimeout(function () {
+                    $toast.remove();
+                }, 300);
+            };
+
+            $toast.find('.wgrank-toast__close').on('click', removeToast);
+            setTimeout(removeToast, 4500);
+        };
+
+        // Auto-dismiss server-rendered toast if present
+        var $existingToast = $('#wgrank-cache-toast');
+        if ($existingToast.length > 0) {
+            $existingToast.find('.wgrank-toast__close').on('click', function () {
+                $existingToast.addClass('wgrank-toast--hiding');
+                setTimeout(function () { $existingToast.remove(); }, 300);
+            });
+            setTimeout(function () {
+                $existingToast.addClass('wgrank-toast--hiding');
+                setTimeout(function () { $existingToast.remove(); }, 300);
+            }, 4500);
+        }
+
+        // ==========================================
+        // AJAX Purge URL Cache Form Handler
+        // ==========================================
+        $('#wgrank-purge-url-form').on('submit', function (e) {
+            e.preventDefault();
+            var $form = $(this);
+            var $btn = $form.find('#wgrank-purge-url-btn');
+            var $urlInput = $form.find('#wgrank-purge-url-input');
+            var $langSelect = $form.find('#wgrank-purge-lang-select');
+            var urlVal = $urlInput.val().trim();
+            var langVal = $langSelect.val();
+
+            if (!urlVal) {
+                showWgrankToast('Please enter a valid URL or path.', 'error', 'Error');
+                return;
+            }
+
+            var origBtnText = $btn.val();
+            $btn.prop('disabled', true).val('Purging Cache...');
+
+            var ajaxEndpoint = (window.wgrAdmin && window.wgrAdmin.ajaxUrl) ? window.wgrAdmin.ajaxUrl : (window.ajaxurl || '/wp-admin/admin-ajax.php');
+            var nonceVal = (window.wgrAdmin && window.wgrAdmin.nonce) ? window.wgrAdmin.nonce : '';
+
+            $.ajax({
+                url: ajaxEndpoint,
+                type: 'POST',
+                data: {
+                    action: 'wgrank_purge_url_cache',
+                    nonce: nonceVal,
+                    url: urlVal,
+                    lang: langVal
+                },
+                success: function (res) {
+                    if (res && res.success) {
+                        var title = (res.data && res.data.title) ? res.data.title : 'Cache successfully purged';
+                        var desc = (res.data && res.data.message) ? res.data.message : 'Cache files removed successfully.';
+                        showWgrankToast(desc, 'success', title);
+                        $urlInput.val('');
+                    } else {
+                        var errMsg = (res && res.data && res.data.message) ? res.data.message : 'Could not clear cache for the specified URL.';
+                        showWgrankToast(errMsg, 'error', 'Error');
+                    }
+                },
+                error: function () {
+                    // Fallback to normal form submit if AJAX is unreachable
+                    $form.off('submit').submit();
+                },
+                complete: function () {
+                    $btn.prop('disabled', false).val(origBtnText);
+                }
+            });
+        });
+
     });
 
 })(jQuery);

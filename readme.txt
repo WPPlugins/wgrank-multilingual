@@ -1,15 +1,15 @@
 === WGRank Translate – Fast & Indexable Multilingual Translation ===
 Contributors: singhanilit
 Donate link: https://wgrank.com/
-Tags: translation, multilingual, seo, language, gtranslate
+Tags: automatic translate, google translate, language switcher, multilingual, translation
 Requires at least: 5.8
-Tested up to: 7.0
-Stable tag: 1.1.4
+Tested up to: 7.1
+Stable tag: 1.2.8
 Requires PHP: 7.4
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
 
-Fast & SEO-friendly WordPress translation plugin. Translate your site into 103+ languages automatically with Hreflang, static caching, and AI support.
+Fast & SEO-friendly WordPress translation plugin with Elementor & Gutenberg widgets. Translate into 104+ languages with Hreflang and static cache.
 
 == Description ==
 
@@ -17,8 +17,12 @@ Fast & SEO-friendly WordPress translation plugin. Translate your site into 103+ 
 
 **WGRank Translate** is an AI-powered WordPress Translation Plugin that combines AI website translation with high-performance SEO proxy technology. Designed to eliminate database bloat, it translates content seamlessly and compresses pages into static `.html.gz` cache payloads for blazing-fast performance. If you want to translate WordPress website content easily, this website translator is the ideal multilingual website solution.
 
+### ⚡ Try Live Demo Online (No Installation Needed)
+Want to see how your WordPress site looks in 104 languages right now? Test your real website in real time using our live cloud translator:
+👉 **[Test Live Website Translation Demo](https://wgrank.com/translate/)**
+
 ### AI Website Translation & Core Technology
-* **AI-Powered:** As a modern AI translation plugin, it translates your WordPress site into 103+ languages using advanced Neural AI Machine Translation via WGRank Cloud TDN.
+* **AI-Powered:** As a modern AI translation plugin, it translates your WordPress site into 104+ languages using advanced Neural AI Machine Translation via WGRank Cloud TDN.
 * **Server-side Translation:** Instant website localization as users browse, with no waiting.
 * **Full DOM Interception:** Captures everything from header to footer, ensuring a consistent WordPress language plugin experience.
 * **Zero Database Bloat:** Translations are stored as static files, which stores little or no translated content in your WordPress database, keeping it lean and fast.
@@ -41,9 +45,14 @@ Fast & SEO-friendly WordPress translation plugin. Translate your site into 103+ 
 * **E-commerce Ready:** A robust WordPress translation plugin for WooCommerce. Fully compatible with WooCommerce products, categories, and reviews.
 * **Secure Checkout:** The cart, payment flow, and user sessions remain fully functional post-translation.
 
-### Language Switcher & Customization
-* **Flexible UI:** A beautiful language switcher with floating options, menu integration, or shortcode `[wgrank_switcher]`.
-* **Multiple Styles:** Display as Flag + Name, Flag only, or Name only.
+### 🎨 Elementor & Gutenberg Language Switcher
+* **Native Elementor Widget:** Easily add a language switcher to your Elementor pages, headers, footers, popups, and archives with the dedicated **WGRank Language Switcher** widget.
+* **Responsive Alignment:** Left, center, or right alignment with separate controls for desktop, tablet, and mobile devices in Elementor.
+* **Custom Display Styles:** Choose between Flag + Name, Flag Only, or Name Only styles directly in Elementor and Gutenberg inspector settings.
+* **Gutenberg Block Editor Support:** Includes native block editor support:
+  - **Language Switcher Block (`wgrank/language-switcher`):** Easily place, align (left/center/right), and customize the switcher anywhere in Gutenberg pages, posts, or Full Site Editing (FSE) templates.
+  - **Do Not Translate Block (`wgrank/notranslate`):** Protect any section, paragraph, code, or custom block from being translated by wrapping it in the Do Not Translate container.
+* **Flexible Display Options:** Floating switcher, navigation menu item, widget, or `[wgrank_switcher]` shortcode.
 * **Native Names:** Languages displayed in their native script (e.g., العربية, हिंदी, 日本語).
 
 = Perfect For =
@@ -56,7 +65,7 @@ Fast & SEO-friendly WordPress translation plugin. Translate your site into 103+ 
 * Agency Websites
 
 = Why Build with WGRank Translate? =
-* **103+ Languages Supported:** Instantly provide your content natively to a worldwide audience with accurate automatic translation.
+* **104+ Languages Supported:** Instantly provide your content natively to a worldwide audience with accurate automatic translation.
 * **Auto-Sitemap Generation:** Complete language-based `wp-sitemap` hooks built natively for efficient Google Indexing.
 * **Performance Caching:** Fully static `.html.gz` payload caching for efficient, lightning-fast delivery globally.
 * **Cloudflare Bypass Optimized:** Smart Web Application Firewall (WAF) integration ensuring secure JSON execution under strict firewalls.
@@ -77,22 +86,22 @@ This plugin connects to external third-party services to provide translation fea
    - **Source Language:** Select the original language of your website content.
    - **SEO Options:** Enable **Lang Href** (hreflang tags) and **Canonical Tag** settings to ensure search engines correctly index your translated pages.
    - **Language Switcher:** Customize the appearance via **Display Style** (e.g., Flag + Name). You can enable a **Floating Button** for better UX or use **Menu Integration** to automatically add the switcher to your primary navigation.
-   - **Language Selection:** Use the **Enable/Disable Languages** list to select from 103+ available languages. You can use 'Select All' or 'Deselect All' for quick management.
+   - **Language Selection:** Use the **Enable/Disable Languages** list to select from 104+ available languages. You can use 'Select All' or 'Deselect All' for quick management.
 5. Save your settings. The caching engine will automatically start generating optimized translations based on your visitor traffic!
 
 == Settings Overview ==
 The WGRank settings panel gives you full control over your global presence:
 - **SEO Control:** Granular toggle switches for hreflang and canonical tags to prevent duplicate content issues.
 - **Switcher Customization:** Flexible options for floating buttons (with position settings like Bottom Right) or menu-based integration.
-- **Language Management:** A searchable, comprehensive list of 103+ languages, ensuring you only load the translations you actually need.
+- **Language Management:** A searchable, comprehensive list of 104+ languages, ensuring you only load the translations you actually need.
 
 == Frequently Asked Questions ==
 
 = What is WGRank? =
-WGRank is a fast WordPress translation plugin that translates your website into 103+ languages. It creates SEO-friendly URLs, uses server-side translation, and keeps your database clean by storing translations as static cache files.
+WGRank is a fast WordPress translation plugin that translates your website into 104+ languages. It creates SEO-friendly URLs, uses server-side translation, and keeps your database clean by storing translations as static cache files.
 
 = Which languages are supported? =
-WGRank Translate supports 103+ languages, allowing you to reach a truly global audience. Our supported languages include:
+WGRank Translate supports 104+ languages, allowing you to reach a truly global audience. Our supported languages include:
 
 **A-E:** Afrikaans, Albanian, Amharic, Arabic, Armenian, Azerbaijani, Basque, Belarusian, Bengali, Bosnian, Bulgarian, Catalan, Cebuano, Chichewa, Chinese (Simplified), Chinese (Traditional), Corsican, Croatian, Czech, Danish, Dutch, English, Esperanto, Estonian.
 
@@ -114,8 +123,8 @@ Absolutely. Because WGRank executes at the `pre_get_posts` edge, standard ecomme
 = Does it work with caching plugins? =
 Yes. WGRank bypasses traditional PHP execution trees using custom `.htaccess` modifications for `.html.gz`. If using an aggressive caching engine (like WP Rocket or LiteSpeed), simply exclude the `wp-content/uploads/wgrank-cache/` directory rules to prevent conflict.
 
-= What about RTL support? =
-WGRank fully supports Right-to-Left (RTL) languages like Arabic, Hebrew, and Urdu, automatically adjusting the layout.
+= Does the plugin automatically switch my website from English LTR to Arabic, Hebrew, or Urdu RTL? =
+Yes. When your website is translated into an RTL language like Arabic, Hebrew, or Urdu, the plugin automatically applies the correct RTL (right-to-left) layout, including text alignment and page direction, so your pages display properly.
 
 = Will visitors see original text first? =
 No. Our "Anti-Flash" logic prevents Flash of Untranslated Content (FOUC), showing the translated version instantly.
@@ -144,15 +153,94 @@ Yes! WGRank Translate includes a generous Free Plan that allows you to translate
 = Do I need to create an account or get an API Key to start? =
 No! WGRank Translate is completely "Plug & Play". Unlike other translation plugins, there is no complex setup, and no API keys are required. Simply install and activate the plugin, and your website is instantly connected to our AI Translation Cloud based on your domain name.
 
+= Is WGRank Translate compatible with Elementor? =
+Yes! WGRank Translate provides native Elementor Page Builder compatibility with a dedicated **Language Switcher** widget. You can drag and drop it anywhere into headers, footers, popups, archives, and pages created with Elementor. You can also customize display styles (Flag + Name, Flag Only, Name Only) and responsive alignment directly from the Elementor visual panel.
+
 == Screenshots ==
 
 1. Dashboard showing the count of active languages and the total number of cached pages.
 2. Advanced settings panel for clearing cache, removing sitemaps, and debug logging.
-3. Language management interface showing the list of 103+ supported languages.
+3. Language management interface showing the list of 104+ supported languages.
 4. Sitemap management screen displaying automatically generated language-specific XML sitemaps.
 5. Settings configuration for SEO tags (hreflang, canonical) and switcher customization.
 
 == Changelog ==
+
+= 1.2.8 =
+* Feature: Added native **Elementor Widget** support (`WGRANK_Elementor_Widget`):
+  - **Language Switcher Widget:** Dedicated drag-and-drop Elementor widget located under the "WGRank Multilingual" panel category.
+  - **Customizable Display Styles:** Supports Flag + Language Name, Flag Only, and Language Name Only display options.
+  - **Responsive Alignment Controls:** Full responsive alignment (left, center, right) for Desktop, Tablet, and Mobile.
+  - **Elementor Visual Canvas Live Preview:** Switcher styles and layout render seamlessly inside Elementor visual editor.
+  - **Theme Builder Compatibility:** Works seamlessly in Elementor headers, footers, popups, and archive templates.
+* SEO & Discovery: Enhanced plugin documentation, keywords, and metadata for Elementor multilingual search optimization.
+* Compatibility: Fully compatible with Elementor 3.x and legacy versions.
+
+= 1.2.7 =
+* Feature: Added native Gutenberg Blocks support:
+  - **Language Switcher Block (`wgrank/language-switcher`):** Easily place, align (left/center/right), and customize the language switcher dropdown in Gutenberg pages, posts, and Full Site Editing (FSE) block templates. Includes live editor preview and inspector settings.
+  - **Do Not Translate Block (`wgrank/notranslate`):** Block container that shields and exempts any nested blocks/content from AI translation.
+* SEO & Sitemaps: Internationalized XML sitemaps overhaul with native `<xhtml:link rel="alternate" hreflang="..." href="..."/>` and `xmlns:xhtml` namespace support for full Google Search Console multiregional indexing compliance.
+* UX: Added AJAX Purge URL Cache with an instant, modern toast notification ("Cache successfully purged") on the Translations/Cache screen.
+* Fix: Handled per-instance unique switcher IDs and per-block style overrides.
+
+= 1.2.6 =
+* SEO: Excluded XML sitemaps, robots.txt, and feed endpoints from language prefix rewriting to eliminate search crawler indexing loops.
+* Performance: Optimized homepage URL routing to be handled directly via web server .htaccess rules.
+* Fix: Added failsafe permission checks and silent error suppression to file logging and cache storage.
+* SEO: Added automated 301 canonical redirects for legacy ?page_id= parameterized URLs.
+
+= 1.2.5 =
+* Feature: Added direct Live Online Translation Preview tool link (https://wgrank.com/translate/) in plugin dashboard, allowing website owners to preview their real website in 104 languages instantly.
+* SEO: Enhanced hreflang alternate link canonicalization and eliminated redundant redirect loops.
+* Compatibility: Fully verified and optimized for WordPress 7.1 and PHP 8.2+.
+
+= 1.2.4 =
+* Fix: Resolved language switcher base language link overwrite on translated pages (e.g., /ar/), ensuring default language (English) consistently points to clean origin URL with correct hreflang.
+* Fix: Excluded language switcher elements and alternate language links from client-side dynamic link rewriting.
+* Fix: Added language switcher link protection in server-side menu, content, and AJAX URL rewriting.
+
+= 1.2.3 =
+* Fix: Resolved single-slash protocol corruption (https:/ and http:/) in canonical and og:url meta tags on default/non-translated pages.
+
+= 1.2.2 =
+* Fix: Whitelisted all search engine crawlers (Googlebot, Google-InspectionTool, Bingbot, Yandex, Applebot) and CLI tools (cURL, WP-CLI, warmup scripts) from bot firewall, preventing false-positive 429 Too Many Requests on uncached translation pages.
+
+= 1.2.1 =
+* Fix: Preserved distinct language links across all 104 languages in language switcher, preventing URL overwrite on inner pages.
+* Fix: Preserved URL hash/anchor fragments (#features, #pricing) across all rewritten internal links.
+* Fix: Enforced trailing slash consistency on canonical link tags and hreflang alternate links to eliminate redundant redirects.
+* Feature: Added automatic Open Graph (og:locale, og:url, og:site_name) and Twitter card meta tags for translated pages when third-party SEO plugins are absent.
+* Fix: Enhanced HTML tag attribute replacement regex to prevent stripping of opening `<a ` anchor tags.
+* Improvement: Cleaned up protocol normalization and removed redundant base href injection from translation delivery network.
+
+= 1.2.0 =
+* Fix: Enhanced AJAX handling and dynamic content loading compatibility.
+* Fix: Improved WooCommerce shop archive and pagination on translated URLs.
+* Optimization: Performance optimizations for client-side and server-side request routing.
+
+= 1.1.9 =
+* Security & Performance: Added real client IP forwarding headers (`X-WGR-Client-IP` and `X-WGR-Client-UA`) to TDN requests for improved bot protection and accurate rate-limiting.
+* Enhancement: Added native support for Cloudflare (`HTTP_CF_CONNECTING_IP`) and reverse proxy forwarders (`HTTP_X_FORWARDED_FOR`) to ensure reliable origin tracking.
+* Optimization: Improved TDN communication security to shield customer websites and translation APIs from aggressive scrapers.
+
+= 1.1.8 =
+* Enhancement: Upgraded translation API backend to a high-availability architecture with multiple redundant edge workers. Requests now automatically failover across multiple nodes ensuring maximum uptime and guaranteed translation delivery.
+
+= 1.1.7 =
+* Fix: WooCommerce AJAX Load More compatibility for translated pagination.
+* Fix: Prevented caching conflicts and improved static cache clearance functionality.
+* Tweak: Sitemap file naming updated for better compatibility (`wgrank_{lang}.xml`).
+* Security: Fixed PHPCS NonceVerification.Recommended warnings in translator module.
+
+= 1.1.6 =
+* Tweak: Minor performance and core stability improvements.
+
+= 1.1.5 =
+* Feature: Added HTML Classes, Tags, and IDs translation exclusion support for precise content control.
+* Enhancement: Restored server-side translation support for logged-in users, providing a consistent multilingual experience across the board.
+* Enhancement: Expanded language support to 104 native languages, including comprehensive localization for backend admin menus and strings.
+* Compatibility: Fully tested and verified compatibility with WordPress 7.1.
 
 = 1.1.4 =
 * Feature: Added Translation Exclusions setting. Users can now specify exact words or phrases (like Brand names, Product categories) to exclude from translation.

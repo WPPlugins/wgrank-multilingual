@@ -586,3 +586,106 @@ select:focus {
         grid-template-columns: 1fr;
     }
 }
+
+/* WGRank Toast Notification */
+.wgrank-toast-container {
+    position: fixed;
+    top: 45px;
+    right: 25px;
+    z-index: 999999;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    pointer-events: none;
+}
+
+.wgrank-toast {
+    pointer-events: auto;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 300px;
+    max-width: 440px;
+    background: #0f172a;
+    color: #fff;
+    padding: 14px 18px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.25), 0 8px 10px -6px rgba(0, 0, 0, 0.2);
+    border-left: 5px solid #10b981;
+    font-family: var(--wgrank-font, sans-serif);
+    animation: wgrankSlideIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.wgrank-toast.wgrank-toast--hiding {
+    opacity: 0;
+    transform: translateX(30px);
+}
+
+.wgrank-toast__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: rgba(16, 185, 129, 0.2);
+    color: #10b981;
+    font-size: 16px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.wgrank-toast--error .wgrank-toast__icon {
+    background: rgba(239, 68, 68, 0.2);
+    color: #ef4444;
+}
+
+.wgrank-toast--error {
+    border-left-color: #ef4444;
+}
+
+.wgrank-toast__content {
+    flex: 1;
+}
+
+.wgrank-toast__title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #f8fafc;
+    line-height: 1.3;
+}
+
+.wgrank-toast__desc {
+    font-size: 12px;
+    color: #94a3b8;
+    margin-top: 3px;
+    line-height: 1.3;
+}
+
+.wgrank-toast__close {
+    background: none;
+    border: none;
+    color: #94a3b8;
+    cursor: pointer;
+    font-size: 20px;
+    line-height: 1;
+    padding: 2px 4px;
+    border-radius: 4px;
+    transition: color 0.15s ease;
+}
+
+.wgrank-toast__close:hover {
+    color: #fff;
+}
+
+@keyframes wgrankSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}

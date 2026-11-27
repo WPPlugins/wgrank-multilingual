@@ -4,10 +4,10 @@
  * Plugin Name:       WGRank Translate – Fast & Indexable Multilingual Translation
  * Plugin URI:        https://wgrank.com/
  * Description:       Automatically translate your WordPress site into 100+ languages. Features advanced AI translation, separate SEO sitemaps for each language, automatic Hreflang tags, high-performance caching, and content exclusion controls. The professional multilingual SEO solution.
- * Version:           1.1.4
+ * Version:           1.2.8
  * Requires at least: 5.8
  * Requires PHP:      7.4
- * Author:            AndyGuru
+ * Author:            Anil Singh
  * Author URI:        https://wgrank.com/
  * Text Domain:       wgrank-multilingual
  * Domain Path:       /languages
@@ -21,7 +21,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Define plugin constants
-define('WGRANK_VERSION', '1.1.4');
+define('WGRANK_VERSION', '1.2.8');
 define('WGRANK_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('WGRANK_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('WGRANK_PLUGIN_BASENAME', plugin_basename(__FILE__));
@@ -73,6 +73,8 @@ class WGRANK_Global_Rank {
         require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-translator.php';
         require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-rewrite.php';
         require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-switcher.php';
+        require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-blocks.php';
+        require_once WGRANK_PLUGIN_DIR . 'includes/class-wgrank-elementor.php';
     }
     
     /**
@@ -85,6 +87,22 @@ class WGRANK_Global_Rank {
         add_action('plugins_loaded', array($this, 'init'));
         add_action('admin_init', array($this, 'check_database_tables'));
         add_filter('plugin_action_links_' . WGRANK_PLUGIN_BASENAME, array($this, 'add_plugin_action_links'));
+        add_filter('load_textdomain_mofile', array($this, 'fallback_to_two_letter_mofile'), 10, 2);
+    }
+
+    /**
+     * Fallback to 2-letter language code .mo file if WP locale file is not found
+     */
+    public function fallback_to_two_letter_mofile($mofile, $domain) {
+        if ($domain === 'wgrank-multilingual' && !file_exists($mofile)) {
+            $locale = determine_locale();
+            $lang_code = substr($locale, 0, 2);
+            $fallback_mofile = WGRANK_PLUGIN_DIR . 'languages/wgrank-multilingual-' . $lang_code . '.mo';
+            if (file_exists($fallback_mofile)) {
+                return $fallback_mofile;
+            }
+        }
+        return $mofile;
     }
 
     /**
@@ -110,6 +128,8 @@ class WGRANK_Global_Rank {
      * Initialize plugin
      */
     public function init() {
+        // Translations are automatically loaded by WordPress 4.6+ 
+        
         // Always initialize admin menu (even without license)
         if (is_admin()) {
             WGRANK_Admin::get_instance();
@@ -124,8 +144,18 @@ class WGRANK_Global_Rank {
         WGRANK_Rewrite::get_instance();
         WGRANK_Switcher::get_instance();
         
-        // Initialize JavaScript caching
+        // Initialize Gutenberg blocks
+        WGRANK_Blocks::get_instance();
+
+        // Initialize Elementor widgets
+        WGRANK_Elementor::get_instance();
+        
+        // Initialize caching and automatic invalidation
         WGRANK_Cache::init_js_caching();
+        WGRANK_Cache::init_hooks();
+
+        // Initialize automatic sitemap generation on content updates
+        WGRANK_Sitemap::init_hooks();
     }
     
     /**

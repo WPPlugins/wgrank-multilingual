@@ -212,6 +212,10 @@ class WGRANK_Rewrite {
         // 0. Force trailing slash on language root (e.g. /es -> /es/)
         $wgrank_rules .= "RewriteRule ^(" . $lang_pattern . ")$ /$1/ [R=301,L]\n\n";
 
+        // Redirect /lang/home or /lang/home/ -> /lang/ and /home -> /
+        $wgrank_rules .= "RewriteRule ^(" . $lang_pattern . ")/home/?$ /$1/ [R=301,L,NC]\n";
+        $wgrank_rules .= "RewriteRule ^home/?$ / [R=301,L,NC]\n\n";
+
         // CACHE SERVING RULES (Via lightweight serve-cache.php to ensure correct headers)
         // Bypass cache for logged-in users to prevent admin bar leakage
         $wgrank_rules .= "RewriteCond %{REQUEST_METHOD} GET\n";
@@ -402,15 +406,35 @@ class WGRANK_Rewrite {
         $lang = $query->get('wgrank_lang');
         if (!$lang) return;
 
-        // Force Homepage ONLY if this is the explicit language root (e.g., /ar/)
-        if ($query->get('wgrank_is_root')) {
+        $is_root = $query->get('wgrank_is_root');
+        $paged = $query->get('paged');
+        $pagename = $query->get('pagename');
+        $name = $query->get('name');
+        $post_type = $query->get('post_type');
+
+        // Check if this is the language root (e.g., /ar/) OR pagination of root (/ar/page/2/)
+        if ($is_root || (!empty($paged) && empty($pagename) && empty($name) && empty($post_type))) {
             $page_on_front = get_option('page_on_front');
             if (get_option('show_on_front') == 'page' && !empty($page_on_front)) {
-                $query->set('page_id', $page_on_front); $query->set('post_type', 'page');
-                $query->is_page = true; $query->is_home = false; $query->is_front_page = true; $query->is_singular = true;
-                $query->set('pagename', ''); $query->set('name', '');
+                $query->set('page_id', $page_on_front);
+                $query->set('post_type', 'page');
+                $query->is_page = true;
+                $query->is_home = false;
+                $query->is_front_page = empty($paged);
+                $query->is_singular = true;
+                $query->set('pagename', '');
+                $query->set('name', '');
+                if (!empty($paged)) {
+                    $query->set('paged', $paged);
+                    $query->is_paged = true;
+                }
             } else {
-                $query->is_home = true; $query->is_front_page = true;
+                $query->is_home = true;
+                $query->is_front_page = empty($paged);
+                if (!empty($paged)) {
+                    $query->set('paged', $paged);
+                    $query->is_paged = true;
+                }
             }
             return;
         }

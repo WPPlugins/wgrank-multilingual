@@ -55,8 +55,8 @@ class WGRANK_Admin {
         // Dashboard submenu
         add_submenu_page(
             'wgrank-multilingual',
-            'Dashboard',
-            'Dashboard',
+            __('Dashboard', 'wgrank-multilingual'),
+            __('Dashboard', 'wgrank-multilingual'),
             'manage_options',
             'wgrank-multilingual',
             array($this, 'dashboard_page')
@@ -65,8 +65,8 @@ class WGRANK_Admin {
         // Settings submenu
         add_submenu_page(
             'wgrank-multilingual',
-            'Settings',
-            'Settings',
+            __('Settings', 'wgrank-multilingual'),
+            __('Settings', 'wgrank-multilingual'),
             'manage_options',
             'wgrank-settings',
             array($this, 'settings_page')
@@ -75,8 +75,8 @@ class WGRANK_Admin {
         // Sitemap submenu
         add_submenu_page(
             'wgrank-multilingual',
-            'Sitemap',
-            'Sitemap',
+            __('Sitemap', 'wgrank-multilingual'),
+            __('Sitemap', 'wgrank-multilingual'),
             'manage_options',
             'wgrank-sitemap',
             array($this, 'sitemap_page')
@@ -86,8 +86,8 @@ class WGRANK_Admin {
         // Cache submenu
         add_submenu_page(
             'wgrank-multilingual',
-            'Translations',
-            'Translations',
+            __('Translations', 'wgrank-multilingual'),
+            __('Translations', 'wgrank-multilingual'),
             'manage_options',
             'wgrank-cache',
             array($this, 'cache_page')
@@ -96,8 +96,8 @@ class WGRANK_Admin {
         // Advanced submenu
         add_submenu_page(
             'wgrank-multilingual',
-            'Advanced',
-            'Advanced',
+            __('Advanced', 'wgrank-multilingual'),
+            __('Advanced', 'wgrank-multilingual'),
             'manage_options',
             'wgrank-advanced',
             array($this, 'advanced_page')

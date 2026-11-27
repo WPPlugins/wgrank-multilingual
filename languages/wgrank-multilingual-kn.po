@@ -1,0 +1,480 @@
+# Copyright (C) 2026 WGRank
+# This file is distributed under the same license as the WGRank Multilingual plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WGRank Multilingual 1.1.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wgrank-multilingual\n"
+"POT-Creation-Date: 2026-08-16 18:29:21+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: kn <LL@li.org>\n"
+"Language: kn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: D:/wgrank-multilingual/trunk/wgrank-multilingual.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Settings"
+msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug settings saved!"
+msgstr "ಡೀಬಗ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug log cleared!"
+msgstr "ಡೀಬಗ್ ಲಾಗ್ ತೆರವುಗೊಳಿಸಲಾಗಿದೆ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Advanced"
+msgstr "ಸುಧಾರಿತ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Logging"
+msgstr "ಡೀಬಗ್ ಲಾಗಿಂಗ್"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"%sEnable Debug Logging%s - Writes activity logs to a text file for "
+"troubleshooting."
+msgstr ""
+"%sಡೀಬಗ್ ಲಾಗಿಂಗ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ%s - ದೋಷನಿವಾರಣೆಗಾಗಿ ಪಠ್ಯ ಫೈಲ್‌ಗೆ ಚಟುವಟಿಕೆ "
+"ಲಾಗ್‌ಗಳನ್ನು ಬರೆಯುತ್ತದೆ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Save Debug Settings"
+msgstr "ಡೀಬಗ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Log Viewer"
+msgstr "ಡೀಬಗ್ ಲಾಗ್ ವೀಕ್ಷಕ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Log file is empty or does not exist."
+msgstr "ಲಾಗ್ ಫೈಲ್ ಖಾಲಿಯಾಗಿದೆ ಅಥವಾ ಅಸ್ತಿತ್ವದಲ್ಲಿಲ್ಲ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Writes activity logs to a text file for troubleshooting."
+msgstr "ದೋಷನಿವಾರಣೆಗಾಗಿ ಪಠ್ಯ ಫೈಲ್‌ಗೆ ಚಟುವಟಿಕೆ ಲಾಗ್‌ಗಳನ್ನು ಬರೆಯುತ್ತದೆ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Open Raw File"
+msgstr "ರಾ ಫೈಲ್ ತೆರೆಯಿರಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Log File"
+msgstr "ಲಾಗ್ ಫೈಲ್ ಅನ್ನು ತೆರವುಗೊಳಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"Use these options to clean up plugin data. %sWarning:%s These actions cannot"
+" be undone."
+msgstr ""
+"ಪ್ಲಗಿನ್ ಡೇಟಾವನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಲು ಈ ಆಯ್ಕೆಗಳನ್ನು ಬಳಸಿ. %sಎಚ್ಚರಿಕೆ:%s ಈ "
+"ಕ್ರಿಯೆಗಳನ್ನು ರದ್ದುಗೊಳಿಸಲಾಗುವುದಿಲ್ಲ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Cache"
+msgstr "ಸಂಗ್ರಹವನ್ನು ತೆರವುಗೊಳಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove all cached translated pages from the database."
+msgstr "ಡೇಟಾಬೇಸ್‌ನಿಂದ ಎಲ್ಲಾ ಕ್ಯಾಶ್ ಮಾಡಿದ ಅನುವಾದಿತ ಪುಟಗಳನ್ನು ತೆಗೆದುಹಾಕಿ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to clear all cache?"
+msgstr "ಎಲ್ಲಾ ಸಂಗ್ರಹವನ್ನು ತೆರವುಗೊಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove Sitemaps"
+msgstr "ಸೈಟ್‌ಮ್ಯಾಪ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Delete all generated sitemap files."
+msgstr "ರಚಿಸಲಾದ ಎಲ್ಲಾ ಸೈಟ್‌ಮ್ಯಾಪ್ ಫೈಲ್‌ಗಳನ್ನು ಅಳಿಸಿ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove all sitemaps?"
+msgstr "ಎಲ್ಲಾ ಸೈಟ್‌ಮ್ಯಾಪ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove .htaccess Rules"
+msgstr ".htaccess ನಿಯಮಗಳನ್ನು ತೆಗೆದುಹಾಕಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove WGRank rewrite rules from .htaccess file."
+msgstr ".htaccess ಫೈಲ್‌ನಿಂದ WGRank ಪುನಃ ಬರೆಯುವ ನಿಯಮಗಳನ್ನು ತೆಗೆದುಹಾಕಿ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove .htaccess rules?"
+msgstr ".htaccess ನಿಯಮಗಳನ್ನು ತೆಗೆದುಹಾಕಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Cache cleared successfully!"
+msgstr "ಸಂಗ್ರಹವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ತೆರವುಗೊಳಿಸಲಾಗಿದೆ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Sitemaps removed successfully!"
+msgstr "ಸೈಟ್‌ಮ್ಯಾಪ್‌ಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ತೆಗೆದುಹಾಕಲಾಗಿದೆ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ".htaccess rules removed successfully!"
+msgstr ".htaccess ನಿಯಮಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ತೆಗೆದುಹಾಕಲಾಗಿದೆ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Security check failed."
+msgstr "ಭದ್ರತಾ ಪರಿಶೀಲನೆ ವಿಫಲವಾಗಿದೆ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Translations"
+msgstr "ಅನುವಾದಗಳು"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Total Translated Pages"
+msgstr "ಒಟ್ಟು ಅನುವಾದಿತ ಪುಟಗಳು"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Storage Size"
+msgstr "ಶೇಖರಣಾ ಗಾತ್ರ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Are you sure you want to clear all translated pages?"
+msgstr "ಅನುವಾದಿಸಿದ ಎಲ್ಲಾ ಪುಟಗಳನ್ನು ತೆರವುಗೊಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Clear Translated Pages"
+msgstr "ಅನುವಾದಿತ ಪುಟಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Translated Pages"
+msgstr "ಅನುವಾದಿತ ಪುಟಗಳು"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "URL"
+msgstr "URL "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Language"
+msgstr "ಭಾಷೆ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Created"
+msgstr "ರಚಿಸಲಾಗಿದೆ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Actions"
+msgstr "ಕ್ರಿಯೆಗಳು"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete this cache entry?"
+msgstr "ಈ ಸಂಗ್ರಹ ನಮೂದನ್ನು ಅಳಿಸುವುದೇ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete"
+msgstr "ಅಳಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "No cached pages found."
+msgstr "ಯಾವುದೇ ಕ್ಯಾಶ್ ಮಾಡಿದ ಪುಟಗಳು ಕಂಡುಬಂದಿಲ್ಲ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "WGRank"
+msgstr "WGRank "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Translation Limit Exhausted!"
+msgstr "ಅನುವಾದ ಮಿತಿ ಮುಗಿದಿದೆ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Free Tier (10,000 Words Limit)"
+msgstr "ಉಚಿತ ಶ್ರೇಣಿ (10,000 ಪದಗಳ ಮಿತಿ)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Your website has used all %s10,000 free translated words%s and translations "
+"have been temporarily paused. To unlock unlimited words and premium SEO "
+"features, please %supgrade your plan%s."
+msgstr ""
+"ನಿಮ್ಮ ವೆಬ್‌ಸೈಟ್ ಎಲ್ಲಾ %s10,000 ಉಚಿತ ಅನುವಾದಿತ ಪದಗಳನ್ನು %s ಬಳಸಿದೆ ಮತ್ತು "
+"ಅನುವಾದಗಳನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ. ಅನಿಯಮಿತ ಪದಗಳು ಮತ್ತು ಪ್ರೀಮಿಯಂ "
+"ಎಸ್‌ಇಒ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡಲು, ದಯವಿಟ್ಟು ನಿಮ್ಮ ಪ್ಲಾನ್%s ಅನ್ನು "
+"ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Free accounts are limited to %s10,000 translated words%s. You have used "
+"%s%s%s words. To unlock unlimited words, please %supgrade your plan%s."
+msgstr ""
+"ಉಚಿತ ಖಾತೆಗಳು %s10,000 ಅನುವಾದಿತ ಪದಗಳು%s ಗೆ ಸೀಮಿತವಾಗಿವೆ. ನೀವು %s%s%s ಪದಗಳನ್ನು "
+"ಬಳಸಿದ್ದೀರಿ. ಅನಿಯಮಿತ ಪದಗಳನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡಲು, ದಯವಿಟ್ಟು ನಿಮ್ಮ ಯೋಜನೆಯನ್ನು %s "
+"ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Active Languages"
+msgstr "ಸಕ್ರಿಯ ಭಾಷೆಗಳು"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Cached Pages"
+msgstr "ಸಂಗ್ರಹಿಸಲಾದ ಪುಟಗಳು"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Plugin Version"
+msgstr "ಪ್ಲಗಿನ್ ಆವೃತ್ತಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "No Languages Enabled Yet"
+msgstr "ಇನ್ನೂ ಯಾವುದೇ ಭಾಷೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿಲ್ಲ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Get started by enabling languages for your website translation."
+msgstr ""
+"ನಿಮ್ಮ ವೆಬ್‌ಸೈಟ್ ಅನುವಾದಕ್ಕಾಗಿ ಭಾಷೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವ ಮೂಲಕ ಪ್ರಾರಂಭಿಸಿ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Go to Settings"
+msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಹೋಗಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Enabled Languages"
+msgstr "ಸಕ್ರಿಯಗೊಳಿಸಿದ ಭಾಷೆಗಳು"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Manage Languages"
+msgstr "ಭಾಷೆಗಳನ್ನು ನಿರ್ವಹಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Visit Site"
+msgstr "ಸೈಟ್ಗೆ ಭೇಟಿ ನೀಡಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Dashboard"
+msgstr "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap"
+msgstr "ಸೈಟ್ಮ್ಯಾಪ್"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enable Google Fonts and Google Translate widgets on frontend (Required for "
+"visual translation but sends external requests to Google. Disabled by "
+"default for privacy compliance)."
+msgstr ""
+"ಮುಂಭಾಗದಲ್ಲಿ Google ಫಾಂಟ್‌ಗಳು ಮತ್ತು Google ಅನುವಾದ ವಿಜೆಟ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ "
+"(ದೃಶ್ಯ ಅನುವಾದಕ್ಕಾಗಿ ಅಗತ್ಯವಿದೆ ಆದರೆ ಬಾಹ್ಯ ವಿನಂತಿಗಳನ್ನು Google ಗೆ "
+"ಕಳುಹಿಸುತ್ತದೆ. ಗೌಪ್ಯತೆ ಅನುಸರಣೆಗಾಗಿ ಡೀಫಾಲ್ಟ್ ಆಗಿ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ)."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Source Language"
+msgstr "ಮೂಲ ಭಾಷೆ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select the original language of your website content."
+msgstr "ನಿಮ್ಮ ವೆಬ್‌ಸೈಟ್ ವಿಷಯದ ಮೂಲ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Lang Href"
+msgstr "ಲ್ಯಾಂಗ್ ಹ್ರೆಫ್"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable hreflang tags"
+msgstr "hreflang ಟ್ಯಾಗ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add hreflang tags to help search engines understand language versions."
+msgstr ""
+"ಹುಡುಕಾಟ ಇಂಜಿನ್‌ಗಳು ಭಾಷಾ ಆವೃತ್ತಿಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡಲು hreflang "
+"ಟ್ಯಾಗ್‌ಗಳನ್ನು ಸೇರಿಸಿ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Canonical Tag"
+msgstr "ಅಂಗೀಕೃತ ಟ್ಯಾಗ್"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable canonical tags"
+msgstr "ಅಂಗೀಕೃತ ಟ್ಯಾಗ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add canonical tags for translated pages."
+msgstr "ಅನುವಾದಿಸಿದ ಪುಟಗಳಿಗೆ ಅಂಗೀಕೃತ ಟ್ಯಾಗ್‌ಗಳನ್ನು ಸೇರಿಸಿ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Switcher Settings"
+msgstr "ಭಾಷೆ ಸ್ವಿಚರ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable Switcher"
+msgstr "ಸ್ವಿಚರ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable worldwide language switcher"
+msgstr "ವಿಶ್ವಾದ್ಯಂತ ಭಾಷಾ ಸ್ವಿಚರ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Globally enable/disable the language switcher features."
+msgstr "ಭಾಷಾ ಸ್ವಿಚರ್ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಜಾಗತಿಕವಾಗಿ ಸಕ್ರಿಯಗೊಳಿಸಿ/ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Display Style"
+msgstr "ಪ್ರದರ್ಶನ ಶೈಲಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag + Language Name"
+msgstr "ಧ್ವಜ + ಭಾಷೆಯ ಹೆಸರು"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag Only"
+msgstr "ಧ್ವಜ ಮಾತ್ರ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Name Only"
+msgstr "ಭಾಷೆಯ ಹೆಸರು ಮಾತ್ರ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Button"
+msgstr "ತೇಲುವ ಬಟನ್"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Show floating button in corner"
+msgstr "ಮೂಲೆಯಲ್ಲಿ ತೇಲುವ ಬಟನ್ ತೋರಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Displays a fixed-position switcher that stays visible while scrolling."
+msgstr ""
+"ಸ್ಕ್ರೋಲಿಂಗ್ ಮಾಡುವಾಗ ಗೋಚರಿಸುವ ಸ್ಥಿರ ಸ್ಥಾನದ ಸ್ವಿಚರ್ ಅನ್ನು ಪ್ರದರ್ಶಿಸುತ್ತದೆ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Position"
+msgstr "ತೇಲುವ ಸ್ಥಾನ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Right"
+msgstr "ಕೆಳಗಿನ ಬಲ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Left"
+msgstr "ಕೆಳಗೆ ಎಡ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Right"
+msgstr "ಮೇಲಿನ ಬಲ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Left"
+msgstr "ಮೇಲಿನ ಎಡ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Menu Integration"
+msgstr "ಮೆನು ಏಕೀಕರಣ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add to primary navigation menu"
+msgstr "ಪ್ರಾಥಮಿಕ ನ್ಯಾವಿಗೇಷನ್ ಮೆನುಗೆ ಸೇರಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Automatically append the switcher to your site's main navigation menus."
+msgstr ""
+"ನಿಮ್ಮ ಸೈಟ್‌ನ ಮುಖ್ಯ ನ್ಯಾವಿಗೇಷನ್ ಮೆನುಗಳಿಗೆ ಸ್ವಿಚರ್ ಅನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ "
+"ಸೇರಿಸಿ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclusion Settings"
+msgstr "ಹೊರಗಿಡುವ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclude Words / Text from Translation"
+msgstr "ಅನುವಾದದಿಂದ ಪದಗಳು / ಪಠ್ಯವನ್ನು ಹೊರತುಪಡಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "BrandName, John Doe, New York"
+msgstr "ಬ್ರಾಂಡ್ ನೇಮ್, ಜಾನ್ ಡೋ, ನ್ಯೂಯಾರ್ಕ್"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enter a comma-separated list of exact words or phrases you do not want to be"
+" translated."
+msgstr ""
+"ನೀವು ಅನುವಾದಿಸಲು ಬಯಸದ ನಿಖರವಾದ ಪದಗಳು ಅಥವಾ ಪದಗುಚ್ಛಗಳ ಅಲ್ಪವಿರಾಮದಿಂದ ಬೇರ್ಪಡಿಸಿದ "
+"ಪಟ್ಟಿಯನ್ನು ನಮೂದಿಸಿ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable/Disable Languages"
+msgstr "ಭಾಷೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ/ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Search languages..."
+msgstr "ಭಾಷೆಗಳನ್ನು ಹುಡುಕಿ..."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select All"
+msgstr "ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Deselect All"
+msgstr "ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆ ರದ್ದುಮಾಡಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Save Settings"
+msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "No languages enabled. Please enable languages in %sSettings%s."
+msgstr ""
+"ಯಾವುದೇ ಭಾಷೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿಲ್ಲ. ದಯವಿಟ್ಟು %sSettings%s ನಲ್ಲಿ ಭಾಷೆಗಳನ್ನು"
+" ಸಕ್ರಿಯಗೊಳಿಸಿ."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generate Sitemaps"
+msgstr "ಸೈಟ್ಮ್ಯಾಪ್ಗಳನ್ನು ರಚಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generated Sitemaps"
+msgstr "ರಚಿಸಿದ ಸೈಟ್‌ಮ್ಯಾಪ್‌ಗಳು"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Parent Sitemap"
+msgstr "ಪೋಷಕ ಸೈಟ್ಮ್ಯಾಪ್"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "View"
+msgstr "ವೀಕ್ಷಿಸಿ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Child Sitemaps (Language-specific)"
+msgstr "ಮಕ್ಕಳ ಸೈಟ್‌ಮ್ಯಾಪ್‌ಗಳು (ಭಾಷೆ-ನಿರ್ದಿಷ್ಟ)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap URL"
+msgstr "ಸೈಟ್‌ಮ್ಯಾಪ್ URL"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemaps generated successfully!"
+msgstr "ಸೈಟ್‌ಮ್ಯಾಪ್‌ಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ರಚಿಸಲಾಗಿದೆ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "WGR Language Switcher"
+msgstr "WGR ಭಾಷಾ ಸ್ವಿಚರ್"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "Displays a language switcher dropdown."
+msgstr "ಭಾಷಾ ಸ್ವಿಚರ್ ಡ್ರಾಪ್‌ಡೌನ್ ಅನ್ನು ಪ್ರದರ್ಶಿಸುತ್ತದೆ."
+
+msgid "Excluded HTML Tags / CSS Classes"
+msgstr "HTML ಟ್ಯಾಗ್‌ಗಳು / CSS ತರಗತಿಗಳನ್ನು ಹೊರತುಪಡಿಸಲಾಗಿದೆ"
+
+msgid ""
+"Enter a comma-separated list of HTML tags (e.g. strong), CSS classes (e.g. "
+".username), or IDs (e.g. #profile) to exclude them from translation."
+msgstr ""
+"ಅನುವಾದದಿಂದ ಹೊರಗಿಡಲು ಅಲ್ಪವಿರಾಮದಿಂದ ಬೇರ್ಪಡಿಸಿದ HTML ಟ್ಯಾಗ್‌ಗಳ ಪಟ್ಟಿಯನ್ನು "
+"ನಮೂದಿಸಿ (ಉದಾ. ಪ್ರಬಲ), CSS ತರಗತಿಗಳು (ಉದಾ. ಬಳಕೆದಾರಹೆಸರು), ಅಥವಾ ID ಗಳು (ಉದಾ. "
+"#ಪ್ರೊಫೈಲ್)."

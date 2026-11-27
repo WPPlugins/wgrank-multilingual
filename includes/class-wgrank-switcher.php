@@ -83,8 +83,8 @@ class WGRANK_Switcher {
      * Renders the full switcher HTML
      * @param string $context 'floating' | 'menu' | 'widget' | 'shortcode'
      */
-    public function render_switcher($context = 'header', $style = 'flag_text') {
-        if (!$this->is_enabled()) return '';
+    public function render_switcher($context = 'header', $style = 'default') {
+        if (!$this->is_enabled() && $context !== 'block' && $context !== 'elementor' && !is_admin()) return '';
 
         // Fetch enabled languages with fallback to prevent empty dropdowns
         $languages = $this->get_enabled_languages();
@@ -97,7 +97,9 @@ class WGRANK_Switcher {
         
         $source_lang   = $this->get_source_language();
         $all_langs     = $this->get_all_languages();
-        $style         = $this->get_setting('switcher_style', 'flag_text');
+        if (empty($style) || $style === 'default') {
+            $style = $this->get_setting('switcher_style', 'flag_text');
+        }
         $current       = $this->get_current_lang();
 
         // Build display list: Source language + others
@@ -113,9 +115,11 @@ class WGRANK_Switcher {
         $current_name = isset($all_langs[$current]) ? $all_langs[$current] : strtoupper($current);
         $current_flag = $this->flag_img($current);
 
+        $unique_id = 'wgrank-switcher-' . sanitize_html_class($context) . '-' . wp_rand(1000, 9999);
+
         ob_start();
         ?>
-        <div class="wgrank-switcher wgrank-switcher--<?php echo esc_attr($style); ?> wgrank-switcher--<?php echo esc_attr($context); ?> notranslate" id="wgrank-switcher-<?php echo esc_attr($context); ?>" translate="no">
+        <div class="wgrank-switcher wgrank-switcher--<?php echo esc_attr($style); ?> wgrank-switcher--<?php echo esc_attr($context); ?> notranslate" id="<?php echo esc_attr($unique_id); ?>" translate="no">
             <button class="wgrank-switcher__trigger notranslate" type="button" aria-haspopup="listbox" aria-expanded="false" translate="no">
                 <?php if (in_array($style, array('flag_text', 'flag_only'))): ?>
                     <?php echo wp_kses_post($current_flag); ?>
@@ -134,7 +138,7 @@ class WGRANK_Switcher {
                     $is_active = ($code === $current);
                     ?>
                     <li class="wgrank-switcher__item notranslate <?php echo esc_attr( $is_active ? 'wgrank-switcher__item--active' : '' ); ?>" role="option" translate="no">
-                        <a href="<?php echo esc_url($url); ?>" hreflang="<?php echo esc_attr($code); ?>" class="notranslate" translate="no">
+                        <a href="<?php echo esc_url($url); ?>" hreflang="<?php echo esc_attr($code); ?>" data-wgr-lang="<?php echo esc_attr($code); ?>" class="notranslate" translate="no">
                             <?php if (in_array($style, array('flag_text', 'flag_only'))): ?>
                                 <?php echo wp_kses_post($this->flag_img($code)); ?>
                             <?php endif; ?>
@@ -149,22 +153,22 @@ class WGRANK_Switcher {
             <script>
                 (function(){
                     var path = window.location.pathname;
-                    var match = path.match(/^\/([a-z]{2,3}(-[a-zA-Z]{2,4})?)\//i);
-                    var lang = match ? match[1] : '<?php echo esc_js($this->get_source_language()); ?>';
-                    var switcher = document.getElementById('wgrank-switcher-<?php echo esc_js($context); ?>');
+                    var match = path.match(/^\/([a-z]{2,3}(-[a-zA-Z]{2,4})?)(\/|$)/i);
+                    var lang = match ? match[1].toLowerCase() : '<?php echo esc_js($this->get_source_language()); ?>';
+                    var switcher = document.getElementById('<?php echo esc_js($unique_id); ?>');
                     if (switcher) {
-                        var activeItem = switcher.querySelector('a[hreflang="' + lang + '"]');
+                        var activeItem = switcher.querySelector('a[data-wgr-lang="' + lang + '"]') || switcher.querySelector('a[hreflang="' + lang + '"]');
                         if (activeItem) {
                             var trigger = switcher.querySelector('.wgrank-switcher__trigger');
                             var activeFlag = activeItem.querySelector('.wgrank-flag');
-                            var triggerFlag = trigger.querySelector('.wgrank-flag');
+                            var triggerFlag = trigger ? trigger.querySelector('.wgrank-flag') : null;
                             if (activeFlag && triggerFlag) {
                                 triggerFlag.src = activeFlag.src;
                                 triggerFlag.alt = activeFlag.alt;
                                 triggerFlag.title = activeFlag.title;
                             }
                             var activeText = activeItem.querySelector('span:not(.wgrank-switcher__check)');
-                            var triggerText = trigger.querySelector('.wgrank-switcher__label');
+                            var triggerText = trigger ? trigger.querySelector('.wgrank-switcher__label') : null;
                             if (activeText && triggerText) {
                                 triggerText.innerText = activeText.innerText;
                             }
@@ -218,7 +222,10 @@ class WGRANK_Switcher {
     // SHORTCODE
     // ─────────────────────────────────────────────
     public function shortcode_output($atts) {
-        return $this->render_switcher('shortcode');
+        $atts = shortcode_atts(array(
+            'style' => 'default',
+        ), $atts, 'wgrank_switcher');
+        return $this->render_switcher('shortcode', $atts['style']);
     }
 
     // ─────────────────────────────────────────────
@@ -291,15 +298,15 @@ class WGRANK_Switcher {
         $path = wp_parse_url($uri, PHP_URL_PATH);
 
         // Match language prefix: /ar/, /hi/, /zh-CN/, /pt-br/, etc.
-        if ($path && preg_match('#^/([a-z]{2,3}(-[a-zA-Z]{2,4})?)(/|$)#', $path, $matches)) {
-            $detected = $matches[1];
-            $source   = $this->get_source_language();
+        if ($path && preg_match('#^/([a-z]{2,3}(-[a-zA-Z]{2,4})?)(/|$)#i', $path, $matches)) {
+            $detected = strtolower($matches[1]);
+            $source   = strtolower($this->get_source_language());
 
             // Make sure it's not a real page slug (e.g. /to/ might be a page)
             // Only return it if it exists in enabled languages OR is a known lang code
-            $all_langs = $this->get_all_languages();
+            $all_langs = array_change_key_case($this->get_all_languages(), CASE_LOWER);
             if (isset($all_langs[$detected])) {
-                return $detected;
+                return $matches[1];
             }
         }
 

@@ -174,3 +174,52 @@
     margin-left: 0;
     margin-right: auto;
 }
+
+/* Gutenberg Block Alignment */
+.wgrank-block-language-switcher {
+    display: block;
+    margin: 10px 0;
+}
+
+.wgrank-block-language-switcher.aligncenter {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.wgrank-block-language-switcher.alignright {
+    display: flex;
+    justify-content: flex-end;
+    text-align: right;
+}
+
+.wgrank-block-language-switcher.alignleft {
+    display: flex;
+    justify-content: flex-start;
+    text-align: left;
+}
+
+/* Elementor Widget Alignment */
+.wgrank-elementor-switcher-wrapper {
+    display: block;
+    width: 100%;
+}
+
+.wgrank-elementor-switcher-wrapper.wgrank-align-center {
+    text-align: center;
+}
+
+.wgrank-elementor-switcher-wrapper.wgrank-align-right {
+    text-align: right;
+}
+
+.wgrank-elementor-switcher-wrapper.wgrank-align-left {
+    text-align: left;
+}
+
+.wgrank-elementor-switcher-wrapper .wgrank-switcher {
+    display: inline-block;
+    position: relative;
+}
+
+

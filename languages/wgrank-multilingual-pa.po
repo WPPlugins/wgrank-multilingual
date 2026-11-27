@@ -1,0 +1,478 @@
+# Copyright (C) 2026 WGRank
+# This file is distributed under the same license as the WGRank Multilingual plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WGRank Multilingual 1.1.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wgrank-multilingual\n"
+"POT-Creation-Date: 2026-08-16 18:29:21+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: pa <LL@li.org>\n"
+"Language: pa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: D:/wgrank-multilingual/trunk/wgrank-multilingual.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Settings"
+msgstr "ਸੈਟਿੰਗਾਂ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug settings saved!"
+msgstr "ਡੀਬੱਗ ਸੈਟਿੰਗਾਂ ਸੁਰੱਖਿਅਤ ਕੀਤੀਆਂ ਗਈਆਂ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug log cleared!"
+msgstr "ਡੀਬੱਗ ਲੌਗ ਕਲੀਅਰ ਕੀਤਾ ਗਿਆ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Advanced"
+msgstr "ਉੱਨਤ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Logging"
+msgstr "ਡੀਬੱਗ ਲੌਗਿੰਗ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"%sEnable Debug Logging%s - Writes activity logs to a text file for "
+"troubleshooting."
+msgstr ""
+"%s ਡੀਬੱਗ ਲੌਗਿੰਗ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ %s - ਸਮੱਸਿਆ ਨਿਪਟਾਰੇ ਲਈ ਇੱਕ ਟੈਕਸਟ ਫਾਈਲ ਵਿੱਚ "
+"ਗਤੀਵਿਧੀ ਲੌਗ ਲਿਖਦਾ ਹੈ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Save Debug Settings"
+msgstr "ਡੀਬੱਗ ਸੈਟਿੰਗਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Debug Log Viewer"
+msgstr "ਡੀਬੱਗ ਲੌਗ ਦਰਸ਼ਕ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Log file is empty or does not exist."
+msgstr "ਲੌਗ ਫਾਈਲ ਖਾਲੀ ਹੈ ਜਾਂ ਮੌਜੂਦ ਨਹੀਂ ਹੈ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Writes activity logs to a text file for troubleshooting."
+msgstr "ਸਮੱਸਿਆ-ਨਿਪਟਾਰਾ ਕਰਨ ਲਈ ਇੱਕ ਟੈਕਸਟ ਫਾਈਲ ਵਿੱਚ ਗਤੀਵਿਧੀ ਲੌਗਸ ਲਿਖਦਾ ਹੈ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Open Raw File"
+msgstr "ਰਾਅ ਫਾਈਲ ਖੋਲ੍ਹੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Log File"
+msgstr "ਲੌਗ ਫਾਈਲ ਸਾਫ਼ ਕਰੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ""
+"Use these options to clean up plugin data. %sWarning:%s These actions cannot"
+" be undone."
+msgstr ""
+"ਪਲੱਗਇਨ ਡੇਟਾ ਨੂੰ ਸਾਫ਼ ਕਰਨ ਲਈ ਇਹਨਾਂ ਵਿਕਲਪਾਂ ਦੀ ਵਰਤੋਂ ਕਰੋ। %s ਚੇਤਾਵਨੀ: %s ਇਹਨਾਂ"
+" ਕਾਰਵਾਈਆਂ ਨੂੰ ਅਨਡੂ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Clear Cache"
+msgstr "ਕੈਸ਼ ਸਾਫ਼ ਕਰੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove all cached translated pages from the database."
+msgstr "ਡੇਟਾਬੇਸ ਤੋਂ ਸਾਰੇ ਕੈਸ਼ ਕੀਤੇ ਅਨੁਵਾਦ ਕੀਤੇ ਪੰਨਿਆਂ ਨੂੰ ਹਟਾਓ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to clear all cache?"
+msgstr "ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ 'ਤੇ ਸਾਰਾ ਕੈਸ਼ ਸਾਫ਼ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove Sitemaps"
+msgstr "ਸਾਈਟਮੈਪ ਹਟਾਓ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Delete all generated sitemap files."
+msgstr "ਸਾਰੀਆਂ ਤਿਆਰ ਕੀਤੀਆਂ ਸਾਈਟਮੈਪ ਫਾਈਲਾਂ ਨੂੰ ਮਿਟਾਓ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove all sitemaps?"
+msgstr "ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ 'ਤੇ ਸਾਰੇ ਸਾਈਟਮੈਪ ਨੂੰ ਹਟਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove .htaccess Rules"
+msgstr ".htaccess ਨਿਯਮਾਂ ਨੂੰ ਹਟਾਓ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Remove WGRank rewrite rules from .htaccess file."
+msgstr ".htaccess ਫਾਈਲ ਤੋਂ WGRank ਰੀਰਾਈਟ ਨਿਯਮਾਂ ਨੂੰ ਹਟਾਓ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Are you sure you want to remove .htaccess rules?"
+msgstr "ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ 'ਤੇ .htaccess ਨਿਯਮਾਂ ਨੂੰ ਹਟਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Cache cleared successfully!"
+msgstr "ਕੈਸ਼ ਸਫਲਤਾਪੂਰਵਕ ਕਲੀਅਰ ਕੀਤਾ ਗਿਆ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid "Sitemaps removed successfully!"
+msgstr "ਸਾਈਟਮੈਪ ਸਫਲਤਾਪੂਰਵਕ ਹਟਾਏ ਗਏ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-advanced.php
+msgid ".htaccess rules removed successfully!"
+msgstr ".htaccess ਨਿਯਮ ਸਫਲਤਾਪੂਰਵਕ ਹਟਾਏ ਗਏ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Security check failed."
+msgstr "ਸੁਰੱਖਿਆ ਜਾਂਚ ਅਸਫਲ ਰਹੀ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Translations"
+msgstr "ਅਨੁਵਾਦ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Total Translated Pages"
+msgstr "ਕੁੱਲ ਅਨੁਵਾਦਿਤ ਪੰਨੇ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Storage Size"
+msgstr "ਸਟੋਰੇਜ ਦਾ ਆਕਾਰ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Are you sure you want to clear all translated pages?"
+msgstr ""
+"ਕੀ ਤੁਸੀਂ ਯਕੀਨੀ ਤੌਰ 'ਤੇ ਸਾਰੇ ਅਨੁਵਾਦ ਕੀਤੇ ਪੰਨਿਆਂ ਨੂੰ ਸਾਫ਼ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Clear Translated Pages"
+msgstr "ਅਨੁਵਾਦਿਤ ਪੰਨੇ ਸਾਫ਼ ਕਰੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Translated Pages"
+msgstr "ਅਨੁਵਾਦਿਤ ਪੰਨੇ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "URL"
+msgstr "URL "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Language"
+msgstr "ਭਾਸ਼ਾ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Created"
+msgstr "ਬਣਾਇਆ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Actions"
+msgstr "ਕਾਰਵਾਈਆਂ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete this cache entry?"
+msgstr "ਕੀ ਇਸ ਕੈਸ਼ ਐਂਟਰੀ ਨੂੰ ਮਿਟਾਉਣਾ ਹੈ?"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "Delete"
+msgstr "ਮਿਟਾਓ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-cache.php
+msgid "No cached pages found."
+msgstr "ਕੋਈ ਕੈਸ਼ ਕੀਤੇ ਪੰਨੇ ਨਹੀਂ ਮਿਲੇ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "WGRank"
+msgstr "WGRank "
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Translation Limit Exhausted!"
+msgstr "ਅਨੁਵਾਦ ਸੀਮਾ ਖਤਮ ਹੋ ਗਈ ਹੈ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Free Tier (10,000 Words Limit)"
+msgstr "ਮੁਫਤ ਟੀਅਰ (10,000 ਸ਼ਬਦਾਂ ਦੀ ਸੀਮਾ)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Your website has used all %s10,000 free translated words%s and translations "
+"have been temporarily paused. To unlock unlimited words and premium SEO "
+"features, please %supgrade your plan%s."
+msgstr ""
+"ਤੁਹਾਡੀ ਵੈੱਬਸਾਈਟ ਨੇ ਸਾਰੇ %s10,000 ਮੁਫ਼ਤ ਅਨੁਵਾਦ ਕੀਤੇ ਸ਼ਬਦਾਂ%s ਦੀ ਵਰਤੋਂ ਕੀਤੀ ਹੈ"
+" ਅਤੇ ਅਨੁਵਾਦਾਂ ਨੂੰ ਅਸਥਾਈ ਤੌਰ 'ਤੇ ਰੋਕ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਅਸੀਮਤ ਸ਼ਬਦਾਂ ਅਤੇ ਪ੍ਰੀਮੀਅਮ "
+"ਐਸਈਓ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਨੂੰ ਅਨਲੌਕ ਕਰਨ ਲਈ, ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਯੋਜਨਾ%s ਨੂੰ %ਸਪਗ੍ਰੇਡ "
+"ਕਰੋ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid ""
+"Free accounts are limited to %s10,000 translated words%s. You have used "
+"%s%s%s words. To unlock unlimited words, please %supgrade your plan%s."
+msgstr ""
+"ਮੁਫਤ ਖਾਤੇ %s10,000 ਅਨੁਵਾਦ ਕੀਤੇ ਸ਼ਬਦਾਂ%s ਤੱਕ ਸੀਮਿਤ ਹਨ। ਤੁਸੀਂ %s%s%s ਸ਼ਬਦਾਂ ਦੀ"
+" ਵਰਤੋਂ ਕੀਤੀ ਹੈ। ਅਸੀਮਤ ਸ਼ਬਦਾਂ ਨੂੰ ਅਨਲੌਕ ਕਰਨ ਲਈ, ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਯੋਜਨਾ%s ਨੂੰ "
+"%ਸਪਗ੍ਰੇਡ ਕਰੋ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Active Languages"
+msgstr "ਕਿਰਿਆਸ਼ੀਲ ਭਾਸ਼ਾਵਾਂ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Cached Pages"
+msgstr "ਕੈਸ਼ ਕੀਤੇ ਪੰਨੇ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Plugin Version"
+msgstr "ਪਲੱਗਇਨ ਸੰਸਕਰਣ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "No Languages Enabled Yet"
+msgstr "ਅਜੇ ਤੱਕ ਕੋਈ ਭਾਸ਼ਾਵਾਂ ਯੋਗ ਨਹੀਂ ਹਨ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Get started by enabling languages for your website translation."
+msgstr "ਆਪਣੀ ਵੈੱਬਸਾਈਟ ਅਨੁਵਾਦ ਲਈ ਭਾਸ਼ਾਵਾਂ ਨੂੰ ਸਮਰੱਥ ਬਣਾ ਕੇ ਸ਼ੁਰੂਆਤ ਕਰੋ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Go to Settings"
+msgstr "ਸੈਟਿੰਗਾਂ 'ਤੇ ਜਾਓ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Enabled Languages"
+msgstr "ਸਮਰਥਿਤ ਭਾਸ਼ਾਵਾਂ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Manage Languages"
+msgstr "ਭਾਸ਼ਾਵਾਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-dashboard.php
+msgid "Visit Site"
+msgstr "ਸਾਈਟ 'ਤੇ ਜਾਓ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+msgid "Dashboard"
+msgstr "ਡੈਸ਼ਬੋਰਡ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-helper.php
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap"
+msgstr "ਸਾਈਟਮੈਪ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enable Google Fonts and Google Translate widgets on frontend (Required for "
+"visual translation but sends external requests to Google. Disabled by "
+"default for privacy compliance)."
+msgstr ""
+"ਫਰੰਟਐਂਡ 'ਤੇ Google ਫੌਂਟਸ ਅਤੇ Google ਅਨੁਵਾਦ ਵਿਜੇਟਸ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ (ਵਿਜ਼ੂਅਲ "
+"ਅਨੁਵਾਦ ਲਈ ਲੋੜੀਂਦਾ ਹੈ ਪਰ Google ਨੂੰ ਬਾਹਰੀ ਬੇਨਤੀਆਂ ਭੇਜਦਾ ਹੈ। ਗੋਪਨੀਯਤਾ ਦੀ ਪਾਲਣਾ"
+" ਲਈ ਡਿਫੌਲਟ ਤੌਰ 'ਤੇ ਅਯੋਗ)।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Source Language"
+msgstr "ਸਰੋਤ ਭਾਸ਼ਾ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select the original language of your website content."
+msgstr "ਆਪਣੀ ਵੈੱਬਸਾਈਟ ਸਮੱਗਰੀ ਦੀ ਮੂਲ ਭਾਸ਼ਾ ਚੁਣੋ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Lang Href"
+msgstr "ਲੈਂਗ ਹਰਫ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable hreflang tags"
+msgstr "hreflang ਟੈਗਸ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add hreflang tags to help search engines understand language versions."
+msgstr ""
+"ਖੋਜ ਇੰਜਣਾਂ ਨੂੰ ਭਾਸ਼ਾ ਦੇ ਸੰਸਕਰਣਾਂ ਨੂੰ ਸਮਝਣ ਵਿੱਚ ਮਦਦ ਕਰਨ ਲਈ hreflang ਟੈਗ ਸ਼ਾਮਲ"
+" ਕਰੋ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Canonical Tag"
+msgstr "ਕੈਨੋਨੀਕਲ ਟੈਗ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable canonical tags"
+msgstr "ਕੈਨੋਨੀਕਲ ਟੈਗਸ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add canonical tags for translated pages."
+msgstr "ਅਨੁਵਾਦ ਕੀਤੇ ਪੰਨਿਆਂ ਲਈ ਕੈਨੋਨੀਕਲ ਟੈਗ ਸ਼ਾਮਲ ਕਰੋ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Switcher Settings"
+msgstr "ਭਾਸ਼ਾ ਸਵਿੱਚਰ ਸੈਟਿੰਗਾਂ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable Switcher"
+msgstr "ਸਵਿੱਚਰ ਨੂੰ ਚਾਲੂ ਕਰੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable worldwide language switcher"
+msgstr "ਵਿਸ਼ਵਵਿਆਪੀ ਭਾਸ਼ਾ ਸਵਿੱਚਰ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Globally enable/disable the language switcher features."
+msgstr "ਭਾਸ਼ਾ ਸਵਿੱਚਰ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਨੂੰ ਵਿਸ਼ਵ ਪੱਧਰ 'ਤੇ ਸਮਰੱਥ/ਅਯੋਗ ਕਰੋ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Display Style"
+msgstr "ਡਿਸਪਲੇ ਸ਼ੈਲੀ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag + Language Name"
+msgstr "ਫਲੈਗ + ਭਾਸ਼ਾ ਦਾ ਨਾਮ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Flag Only"
+msgstr "ਸਿਰਫ਼ ਝੰਡਾ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Language Name Only"
+msgstr "ਸਿਰਫ਼ ਭਾਸ਼ਾ ਦਾ ਨਾਮ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Button"
+msgstr "ਫਲੋਟਿੰਗ ਬਟਨ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Show floating button in corner"
+msgstr "ਕੋਨੇ ਵਿੱਚ ਫਲੋਟਿੰਗ ਬਟਨ ਦਿਖਾਓ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Displays a fixed-position switcher that stays visible while scrolling."
+msgstr ""
+"ਇੱਕ ਸਥਿਰ-ਸਥਿਤੀ ਸਵਿੱਚਰ ਪ੍ਰਦਰਸ਼ਿਤ ਕਰਦਾ ਹੈ ਜੋ ਸਕ੍ਰੌਲਿੰਗ ਦੌਰਾਨ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Floating Position"
+msgstr "ਫਲੋਟਿੰਗ ਸਥਿਤੀ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Right"
+msgstr "ਹੇਠਾਂ ਸੱਜੇ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Bottom Left"
+msgstr "ਹੇਠਾਂ ਖੱਬੇ ਪਾਸੇ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Right"
+msgstr "ਉੱਪਰ ਸੱਜੇ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Top Left"
+msgstr "ਉੱਪਰ ਖੱਬੇ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Menu Integration"
+msgstr "ਮੀਨੂ ਏਕੀਕਰਣ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Add to primary navigation menu"
+msgstr "ਪ੍ਰਾਇਮਰੀ ਨੈਵੀਗੇਸ਼ਨ ਮੀਨੂ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Automatically append the switcher to your site's main navigation menus."
+msgstr "ਸਵਿਚਰ ਨੂੰ ਆਪਣੀ ਸਾਈਟ ਦੇ ਮੁੱਖ ਨੈਵੀਗੇਸ਼ਨ ਮੀਨੂ ਵਿੱਚ ਆਟੋਮੈਟਿਕਲੀ ਜੋੜੋ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclusion Settings"
+msgstr "ਬੇਦਖਲੀ ਸੈਟਿੰਗਾਂ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Exclude Words / Text from Translation"
+msgstr "ਅਨੁਵਾਦ ਤੋਂ ਸ਼ਬਦਾਂ/ਪਾਠ ਨੂੰ ਬਾਹਰ ਕੱਢੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "BrandName, John Doe, New York"
+msgstr "ਬ੍ਰਾਂਡਨੇਮ, ਜੌਨ ਡੋ, ਨਿਊਯਾਰਕ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid ""
+"Enter a comma-separated list of exact words or phrases you do not want to be"
+" translated."
+msgstr ""
+"ਸਹੀ ਸ਼ਬਦਾਂ ਜਾਂ ਵਾਕਾਂਸ਼ਾਂ ਦੀ ਕੌਮੇ ਨਾਲ ਵੱਖ ਕੀਤੀ ਸੂਚੀ ਦਾਖਲ ਕਰੋ ਜਿਨ੍ਹਾਂ ਦਾ ਤੁਸੀਂ"
+" ਅਨੁਵਾਦ ਨਹੀਂ ਕਰਨਾ ਚਾਹੁੰਦੇ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Enable/Disable Languages"
+msgstr "ਭਾਸ਼ਾਵਾਂ ਨੂੰ ਸਮਰੱਥ/ਅਯੋਗ ਕਰੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Search languages..."
+msgstr "ਭਾਸ਼ਾਵਾਂ ਖੋਜੋ..."
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Select All"
+msgstr "ਸਭ ਚੁਣੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Deselect All"
+msgstr "ਸਭ ਨੂੰ ਅਣਚੁਣਿਆ ਕਰੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-settings.php
+msgid "Save Settings"
+msgstr "ਸੈਟਿੰਗਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "No languages enabled. Please enable languages in %sSettings%s."
+msgstr ""
+"ਕੋਈ ਭਾਸ਼ਾਵਾਂ ਯੋਗ ਨਹੀਂ ਹਨ। ਕਿਰਪਾ ਕਰਕੇ %s ਸੈਟਿੰਗਾਂ%s ਵਿੱਚ ਭਾਸ਼ਾਵਾਂ ਨੂੰ ਚਾਲੂ "
+"ਕਰੋ।"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generate Sitemaps"
+msgstr "ਸਾਈਟਮੈਪ ਬਣਾਓ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Generated Sitemaps"
+msgstr "ਤਿਆਰ ਕੀਤੇ ਸਾਈਟਮੈਪ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Parent Sitemap"
+msgstr "ਪੇਰੈਂਟ ਸਾਈਟਮੈਪ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "View"
+msgstr "ਦੇਖੋ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Child Sitemaps (Language-specific)"
+msgstr "ਬਾਲ ਸਾਈਟਮੈਪ (ਭਾਸ਼ਾ-ਵਿਸ਼ੇਸ਼)"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemap URL"
+msgstr "ਸਾਈਟਮੈਪ URL"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-sitemap.php
+msgid "Sitemaps generated successfully!"
+msgstr "ਸਾਈਟਮੈਪ ਸਫਲਤਾਪੂਰਵਕ ਤਿਆਰ ਕੀਤੇ ਗਏ ਹਨ!"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "WGR Language Switcher"
+msgstr "WGR ਭਾਸ਼ਾ ਸਵਿੱਚਰ"
+
+#: D:/wgrank-multilingual/trunk/includes/class-wgrank-switcher.php
+msgid "Displays a language switcher dropdown."
+msgstr "ਇੱਕ ਭਾਸ਼ਾ ਸਵਿੱਚਰ ਡ੍ਰੌਪਡਾਉਨ ਪ੍ਰਦਰਸ਼ਿਤ ਕਰਦਾ ਹੈ।"
+
+msgid "Excluded HTML Tags / CSS Classes"
+msgstr "HTML ਟੈਗਸ / CSS ਕਲਾਸਾਂ ਨੂੰ ਬਾਹਰ ਰੱਖਿਆ ਗਿਆ ਹੈ"
+
+msgid ""
+"Enter a comma-separated list of HTML tags (e.g. strong), CSS classes (e.g. "
+".username), or IDs (e.g. #profile) to exclude them from translation."
+msgstr ""
+"ਉਹਨਾਂ ਨੂੰ ਅਨੁਵਾਦ ਤੋਂ ਬਾਹਰ ਕਰਨ ਲਈ HTML ਟੈਗਸ (ਉਦਾਹਰਨ ਲਈ ਮਜ਼ਬੂਤ), CSS ਕਲਾਸਾਂ "
+"(ਉਦਾਹਰਨ ਲਈ .username), ਜਾਂ ID (ਉਦਾਹਰਨ ਲਈ #profile) ਦੀ ਕੌਮੇ ਨਾਲ ਵੱਖ ਕੀਤੀ ਸੂਚੀ"
+" ਦਾਖਲ ਕਰੋ।"

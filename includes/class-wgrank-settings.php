@@ -19,7 +19,7 @@ class WGRANK_Settings {
         $val = get_option('wgrank_enable_google_services', 0);
         ?>
         <input type="checkbox" name="wgrank_enable_google_services" value="1" <?php checked(1, $val); ?>> 
-        <p class="description">Enable Google Fonts and Google Translate widgets on frontend (Required for visual translation but sends external requests to Google. Disabled by default for privacy compliance).</p>
+        <p class="description"><?php esc_html_e('Enable Google Fonts and Google Translate widgets on frontend (Required for visual translation but sends external requests to Google. Disabled by default for privacy compliance).', 'wgrank-multilingual'); ?></p>
         <?php
     }
 
@@ -39,7 +39,7 @@ class WGRANK_Settings {
         
         ?>
         <div class="wrap wgrank-settings">
-            <?php WGRANK_Helper::render_header('Settings', 'wgrank-settings'); ?>
+            <?php WGRANK_Helper::render_header(__('Settings', 'wgrank-multilingual'), 'wgrank-settings'); ?>
             
             <div class="wgrank-content" style="margin-top: 20px;">
                 <form method="post" action="" id="wgrank-settings-form">
@@ -47,7 +47,7 @@ class WGRANK_Settings {
                     
                     <table class="form-table">
                         <tr>
-                            <th scope="row">Source Language</th>
+                            <th scope="row"><?php esc_html_e('Source Language', 'wgrank-multilingual'); ?></th>
                             <td>
                                 <select name="source_language" class="regular-text">
                                     <?php foreach ($all_languages as $code => $name): ?>
@@ -56,116 +56,124 @@ class WGRANK_Settings {
                                         </option>
                                     <?php endforeach; ?>
                                 </select>
-                                <p class="description">Select the original language of your website content.</p>
+                                <p class="description"><?php esc_html_e('Select the original language of your website content.', 'wgrank-multilingual'); ?></p>
                             </td>
                         </tr>
                         
                         <tr>
-                            <th scope="row">Lang Href</th>
+                            <th scope="row"><?php esc_html_e('Lang Href', 'wgrank-multilingual'); ?></th>
                             <td>
                                 <label>
                                     <input type="checkbox" name="lang_href" value="1" <?php checked($settings['lang_href'], '1'); ?>>
-                                    Enable hreflang tags
+                                    <?php esc_html_e('Enable hreflang tags', 'wgrank-multilingual'); ?>
                                 </label>
-                                <p class="description">Add hreflang tags to help search engines understand language versions.</p>
+                                <p class="description"><?php esc_html_e('Add hreflang tags to help search engines understand language versions.', 'wgrank-multilingual'); ?></p>
                             </td>
                         </tr>
                         
                         <tr>
-                            <th scope="row">Canonical Tag</th>
+                            <th scope="row"><?php esc_html_e('Canonical Tag', 'wgrank-multilingual'); ?></th>
                             <td>
                                 <label>
                                     <input type="checkbox" name="canonical_tag" value="1" <?php checked($settings['canonical_tag'], '1'); ?>>
-                                    Enable canonical tags
+                                    <?php esc_html_e('Enable canonical tags', 'wgrank-multilingual'); ?>
                                 </label>
-                                <p class="description">Add canonical tags for translated pages.</p>
+                                <p class="description"><?php esc_html_e('Add canonical tags for translated pages.', 'wgrank-multilingual'); ?></p>
                             </td>
                         </tr>
                     </table>
 
                     </table>
 
-                    <h2>Language Switcher Settings</h2>
+                    <h2><?php esc_html_e('Language Switcher Settings', 'wgrank-multilingual'); ?></h2>
                     <table class="form-table">
                         <tr>
-                            <th scope="row">Enable Switcher</th>
+                            <th scope="row"><?php esc_html_e('Enable Switcher', 'wgrank-multilingual'); ?></th>
                             <td>
                                 <label>
                                     <input type="checkbox" name="switcher_enabled" value="1" <?php checked($settings['switcher_enabled'], '1'); ?>>
-                                    Enable worldwide language switcher
+                                    <?php esc_html_e('Enable worldwide language switcher', 'wgrank-multilingual'); ?>
                                 </label>
-                                <p class="description">Globally enable/disable the language switcher features.</p>
+                                <p class="description"><?php esc_html_e('Globally enable/disable the language switcher features.', 'wgrank-multilingual'); ?></p>
                             </td>
                         </tr>
 
                         <tr>
-                            <th scope="row">Display Style</th>
+                            <th scope="row"><?php esc_html_e('Display Style', 'wgrank-multilingual'); ?></th>
                             <td>
                                 <select name="switcher_style" class="regular-text">
-                                    <option value="flag_text" <?php selected($settings['switcher_style'], 'flag_text'); ?>>Flag + Language Name</option>
-                                    <option value="flag_only" <?php selected($settings['switcher_style'], 'flag_only'); ?>>Flag Only</option>
-                                    <option value="text_only" <?php selected($settings['switcher_style'], 'text_only'); ?>>Language Name Only</option>
+                                    <option value="flag_text" <?php selected($settings['switcher_style'], 'flag_text'); ?>><?php esc_html_e('Flag + Language Name', 'wgrank-multilingual'); ?></option>
+                                    <option value="flag_only" <?php selected($settings['switcher_style'], 'flag_only'); ?>><?php esc_html_e('Flag Only', 'wgrank-multilingual'); ?></option>
+                                    <option value="text_only" <?php selected($settings['switcher_style'], 'text_only'); ?>><?php esc_html_e('Language Name Only', 'wgrank-multilingual'); ?></option>
                                 </select>
                             </td>
                         </tr>
 
                         <tr>
-                            <th scope="row">Floating Button</th>
+                            <th scope="row"><?php esc_html_e('Floating Button', 'wgrank-multilingual'); ?></th>
                             <td>
                                 <label>
                                     <input type="checkbox" name="switcher_floating" value="1" <?php checked($settings['switcher_floating'], '1'); ?>>
-                                    Show floating button in corner
+                                    <?php esc_html_e('Show floating button in corner', 'wgrank-multilingual'); ?>
                                 </label>
-                                <p class="description">Displays a fixed-position switcher that stays visible while scrolling.</p>
+                                <p class="description"><?php esc_html_e('Displays a fixed-position switcher that stays visible while scrolling.', 'wgrank-multilingual'); ?></p>
                             </td>
                         </tr>
 
                         <tr>
-                            <th scope="row">Floating Position</th>
+                            <th scope="row"><?php esc_html_e('Floating Position', 'wgrank-multilingual'); ?></th>
                             <td>
                                 <select name="switcher_floating_position" class="regular-text">
-                                    <option value="bottom-right" <?php selected($settings['switcher_floating_position'], 'bottom-right'); ?>>Bottom Right</option>
-                                    <option value="bottom-left" <?php selected($settings['switcher_floating_position'], 'bottom-left'); ?>>Bottom Left</option>
-                                    <option value="top-right" <?php selected($settings['switcher_floating_position'], 'top-right'); ?>>Top Right</option>
-                                    <option value="top-left" <?php selected($settings['switcher_floating_position'], 'top-left'); ?>>Top Left</option>
+                                    <option value="bottom-right" <?php selected($settings['switcher_floating_position'], 'bottom-right'); ?>><?php esc_html_e('Bottom Right', 'wgrank-multilingual'); ?></option>
+                                    <option value="bottom-left" <?php selected($settings['switcher_floating_position'], 'bottom-left'); ?>><?php esc_html_e('Bottom Left', 'wgrank-multilingual'); ?></option>
+                                    <option value="top-right" <?php selected($settings['switcher_floating_position'], 'top-right'); ?>><?php esc_html_e('Top Right', 'wgrank-multilingual'); ?></option>
+                                    <option value="top-left" <?php selected($settings['switcher_floating_position'], 'top-left'); ?>><?php esc_html_e('Top Left', 'wgrank-multilingual'); ?></option>
                                 </select>
                             </td>
                         </tr>
 
                         <tr>
-                            <th scope="row">Menu Integration</th>
+                            <th scope="row"><?php esc_html_e('Menu Integration', 'wgrank-multilingual'); ?></th>
                             <td>
                                 <label>
                                     <input type="checkbox" name="switcher_menu" value="1" <?php checked($settings['switcher_menu'], '1'); ?>>
-                                    Add to primary navigation menu
+                                    <?php esc_html_e('Add to primary navigation menu', 'wgrank-multilingual'); ?>
                                 </label>
-                                <p class="description">Automatically append the switcher to your site's main navigation menus.</p>
+                                <p class="description"><?php esc_html_e("Automatically append the switcher to your site's main navigation menus.", 'wgrank-multilingual'); ?></p>
                             </td>
                         </tr>
                     </table>
                     
-                    <h2>Exclusion Settings</h2>
+                    <h2><?php esc_html_e('Exclusion Settings', 'wgrank-multilingual'); ?></h2>
                     <table class="form-table wgrank-form-table">
                         <tr>
-                            <th scope="row">Exclude Words / Text from Translation</th>
+                            <th scope="row"><label><?php esc_html_e('Excluded Words', 'wgrank-multilingual'); ?></label></th>
                             <td>
                                 <?php $excluded_words = isset($settings['excluded_words']) ? $settings['excluded_words'] : ''; ?>
-                                <textarea name="excluded_words" class="large-text" rows="3" placeholder="BrandName, John Doe, New York"><?php echo esc_textarea($excluded_words); ?></textarea>
-                                <p class="description">Enter a comma-separated list of exact words or phrases you do not want to be translated.</p>
+                                <textarea name="excluded_words" class="large-text" rows="3" placeholder="<?php esc_attr_e('BrandName, John Doe, New York', 'wgrank-multilingual'); ?>"><?php echo esc_textarea($excluded_words); ?></textarea>
+                                <p class="description"><?php esc_html_e('Enter a comma-separated list of exact words or phrases you do not want to be translated.', 'wgrank-multilingual'); ?></p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><label><?php esc_html_e('Excluded HTML Tags / CSS Classes', 'wgrank-multilingual'); ?></label></th>
+                            <td>
+                                <?php $excluded_selectors = isset($settings['excluded_selectors']) ? $settings['excluded_selectors'] : ''; ?>
+                                <textarea name="excluded_selectors" class="large-text" rows="3" placeholder="<?php esc_attr_e('span.username, .location, strong, #user-profile', 'wgrank-multilingual'); ?>"><?php echo esc_textarea($excluded_selectors); ?></textarea>
+                                <p class="description"><?php esc_html_e('Enter a comma-separated list of HTML tags (e.g. strong), CSS classes (e.g. .username), or IDs (e.g. #profile) to exclude them from translation.', 'wgrank-multilingual'); ?></p>
                             </td>
                         </tr>
                     </table>
 
-                    <h2>Enable/Disable Languages</h2>
+                    <h2><?php esc_html_e('Enable/Disable Languages', 'wgrank-multilingual'); ?></h2>
                     
                     <div class="wgrank-language-controls">
                         <div class="wgrank-language-search">
                             <span class="dashicons dashicons-search"></span>
-                            <input type="text" id="wgrank-lang-search" placeholder="Search languages...">
+                            <input type="text" id="wgrank-lang-search" placeholder="<?php esc_attr_e('Search languages...', 'wgrank-multilingual'); ?>">
                         </div>
                         <div class="wgrank-language-actions">
-                            <button type="button" class="button button-secondary" id="wgrank-select-all">Select All</button>
-                            <button type="button" class="button button-secondary" id="wgrank-deselect-all">Deselect All</button>
+                            <button type="button" class="button button-secondary" id="wgrank-select-all"><?php esc_html_e('Select All', 'wgrank-multilingual'); ?></button>
+                            <button type="button" class="button button-secondary" id="wgrank-deselect-all"><?php esc_html_e('Deselect All', 'wgrank-multilingual'); ?></button>
                         </div>
                     </div>
 
@@ -195,7 +203,7 @@ class WGRANK_Settings {
                     <p class="submit">
                         <!-- Hidden input to force save trigger even if button disabled by JS -->
                         <input type="hidden" name="wgrank_save_settings" value="1">
-                        <input type="submit" class="button button-primary" value="Save Settings">
+                        <input type="submit" class="button button-primary" value="<?php esc_attr_e('Save Settings', 'wgrank-multilingual'); ?>">
                     </p>
                 </form>
             </div>
@@ -267,6 +275,10 @@ class WGRANK_Settings {
         // Save Excluded Words
         $excluded_words = isset($_POST['excluded_words']) ? sanitize_textarea_field(wp_unslash($_POST['excluded_words'])) : ''; // phpcs:ignore WordPress.Security
         $wpdb->replace($table, array('setting_key' => 'excluded_words', 'setting_value' => $excluded_words), array('%s', '%s'));
+
+        // Save Excluded Selectors
+        $excluded_selectors = isset($_POST['excluded_selectors']) ? sanitize_textarea_field(wp_unslash($_POST['excluded_selectors'])) : ''; // phpcs:ignore WordPress.Security
+        $wpdb->replace($table, array('setting_key' => 'excluded_selectors', 'setting_value' => $excluded_selectors), array('%s', '%s'));
 
         // Save Enabled Languages
         $enabled_languages = isset($_POST['enabled_languages']) ? array_map('sanitize_text_field', wp_unslash($_POST['enabled_languages'])) : array();

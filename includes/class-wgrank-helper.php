@@ -18,24 +18,24 @@ class WGRANK_Helper {
     public static function render_tabs($current_page = 'wgrank-multilingual') {
         $tabs = array(
             'wgrank-multilingual' => array(
-                'title' => 'Dashboard',
+                'title' => esc_html__('Dashboard', 'wgrank-multilingual'),
                 'icon' => 'dashicons-dashboard'
             ),
             'wgrank-settings' => array(
-                'title' => 'Settings',
+                'title' => esc_html__('Settings', 'wgrank-multilingual'),
                 'icon' => 'dashicons-admin-settings'
             ),
             'wgrank-sitemap' => array(
-                'title' => 'Sitemap',
+                'title' => esc_html__('Sitemap', 'wgrank-multilingual'),
                 'icon' => 'dashicons-location'
             ),
 
             'wgrank-cache' => array(
-                'title' => 'Translations',
+                'title' => esc_html__('Translations', 'wgrank-multilingual'),
                 'icon' => 'dashicons-database'
             ),
             'wgrank-advanced' => array(
-                'title' => 'Advanced',
+                'title' => esc_html__('Advanced', 'wgrank-multilingual'),
                 'icon' => 'dashicons-admin-tools'
             ),
             
@@ -115,29 +115,41 @@ class WGRANK_Helper {
         }
         $entry = "[$timestamp] " . $message . PHP_EOL;
         
-        // Append new log entry
-        file_put_contents($log_file, $entry, FILE_APPEND);
+        // Check if directory is writable or file is writable
+        $log_dir = dirname($log_file);
+        if (!is_dir($log_dir) || !is_writable($log_dir)) {
+            if (!file_exists($log_file) || !is_writable($log_file)) {
+                return;
+            }
+        }
+
+        // Append new log entry safely
+        @file_put_contents($log_file, $entry, FILE_APPEND);
 
         // Auto-rotation / Truncation
         // Limit to 1500 lines and strictly keep size under 5MB
+        if (!file_exists($log_file)) {
+            return;
+        }
         clearstatcache(true, $log_file);
-        $size = filesize($log_file);
+        $size = @filesize($log_file);
         
         // Failsafe if file balloons unexpectedly above 5MB
-        if ($size > 5 * 1024 * 1024) {
+        if ($size && $size > 5 * 1024 * 1024) {
             // Read only last ~1MB to avoid memory limits and extract the last 1500 lines
-            $content = file_get_contents($log_file, false, null, -1000000); 
-            $lines = explode("\n", trim($content));
-            if(count($lines) > 1500) {
-                $lines = array_slice($lines, -1500);
+            $content = @file_get_contents($log_file, false, null, -1000000); 
+            if ($content !== false) {
+                $lines = explode("\n", trim($content));
+                if (count($lines) > 1500) {
+                    $lines = array_slice($lines, -1500);
+                }
+                @file_put_contents($log_file, implode("\n", $lines) . "\n");
             }
-            file_put_contents($log_file, implode("\n", $lines) . "\n");
-        } else if ($size > 150 * 1024 || wp_rand(1, 15) === 1) {
+        } else if ($size && ($size > 150 * 1024 || wp_rand(1, 15) === 1)) {
             // For normal file growth, run array slice check periodically to maintain strictly max 1500 lines.
-            // (If size > 150KB it runs consistently, if smaller runs 1 in 15 times to save I/O overhead)
             $lines = @file($log_file);
             if (is_array($lines) && count($lines) > 1500) {
-                file_put_contents($log_file, implode('', array_slice($lines, -1500)));
+                @file_put_contents($log_file, implode('', array_slice($lines, -1500)));
             }
         }
     }
